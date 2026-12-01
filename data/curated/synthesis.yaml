@@ -1,0 +1,76 @@
+# Editorial synthesis: the shortest useful reading of the whole corpus.
+#
+# Written by Claude Opus 5.5 after reading every curated stance in
+# data/papers.csv (abstract level). Every thesis cites papers that make the
+# argument; build_readme.py fails if an id is missing from the public CSV.
+# Keep each thesis falsifiable by the linked papers: if a reader opens them
+# and they do not support the sentence, the sentence is wrong.
+
+theses:
+  - claim: "Measurement validity is the field's main bottleneck."
+    claim_zh: "测量效度是整个领域最大的瓶颈。"
+    body: "The most common move across topics is the same question asked of different numbers: does this benchmark score, LLM-judge rating, attack success rate, RLVR gain or simulation result measure the construct the paper claims? The proposed fixes are imported, not invented: psychometrics, social-science measurement theory and small-sample statistics."
+    body_zh: "跨主题最常见的论证，是对不同数字问同一个问题：benchmark 分数、LLM 评审打分、攻击成功率、RLVR 提升、社会模拟结果，真的测到了论文声称的那个构念吗？给出的修复方案大多是「借来的」：心理测量学、社会科学测量理论、小样本统计。"
+    ids: ["2502.00561", "2306.10512", "2503.01747", "2508.18076", "2601.18076", "2509.21882"]
+  - claim: "Many disputes are definitional: split the overloaded word first."
+    claim_zh: "很多争论其实是定义之争：先把被滥用的词拆开。"
+    body: "AGI, reasoning traces, alignment, model collapse, unlearning, privacy, sycophancy and emergence each have a paper showing that one word hides several claims with different evidence. Once the senses are separated, much of the disagreement turns into separate, answerable questions."
+    body_zh: "AGI、推理痕迹、对齐、模型崩溃、遗忘、隐私、谄媚、涌现——每个词都有论文指出它底下藏着几种证据要求不同的主张。拆开之后，很多分歧变成了几个可以各自回答的问题。"
+    ids: ["2504.09762", "x094699ce5d94", "2503.03150", "2604.07962", "2510.01645", "2605.05403"]
+  - claim: "Scale is treated as necessary but not sufficient."
+    claim_zh: "规模被视为必要但不充分。"
+    body: "Domain papers (biology, time series, robotics, planning, memory) mostly argue for structure over bigger generic models: verifiers, explicit memory, domain priors, specialist ensembles. The strongest pro-scale entries argue about scale's limits (finite human data) or its goal (open-ended discovery), not that scale alone suffices."
+    body_zh: "领域论文（生物、时间序列、机器人、规划、记忆）大多主张「结构优先于更大的通用模型」：验证器、显式记忆、领域先验、专家组合。支持规模的最强论文讨论的是规模的边界（人类数据会用完）或目标（开放式发现），而不是「只靠规模就够」。"
+    ids: ["x32b3aab8cde5", "2602.01736", "x989f96d55efc", "x53363f5dd75a", "2211.04325", "2406.04268"]
+  - claim: "Agent safety is a property of the system, not the model."
+    claim_zh: "智能体安全是系统属性，不是模型属性。"
+    body: "Agent papers converge on treating the LLM as an untrusted component and putting guarantees in what surrounds it: scoped delegation, harness design, interaction topology between agents, and runtime interrupt and override. A safe model inside a safe harness can still make an unsafe agent."
+    body_zh: "智能体论文逐渐形成共识：把 LLM 当作不可信组件，把保证放在它外面——有范围的授权、harness 设计、多智能体之间的交互拓扑、运行时的中断与接管。安全的模型放进安全的 harness，仍可能组成不安全的智能体。"
+    ids: ["2605.18991", "x643bbd6fbefe", "xfcb96f7fd0d7", "2605.01147", "2605.27117"]
+  - claim: "Governance is blocked on access, not on principles."
+    claim_zh: "治理卡在「访问权」，而不是原则。"
+    body: "The recurring concrete ask is access for people outside labs: legal safe harbors for evaluators, third-party flaw disclosure, model access as its own policy question, mechanistic rather than behavioral access, and small analogue models. A second current warns that technical fixes such as unlearning and watermarking are being oversold as compliance."
+    body_zh: "反复出现的具体诉求是给实验室外的人「访问权」：评测者的法律安全港、第三方漏洞披露、把模型访问方式当作独立的政策问题、机制层面而非只有行为层面的访问、公开小型类比模型。另一条线则警告：遗忘、水印等技术手段正在被当成合规方案过度推销。"
+    ids: ["2403.04893", "x14aa3a1b7885", "2412.00836", "2605.15164", "2510.14053", "2412.06966"]
+  - claim: "Optimize for the human in the loop, not for autonomy."
+    claim_zh: "优化人机协作中的人，而不是优化自主性。"
+    body: "A growing group of papers moves the objective from what the model does alone to what people end up with: evaluate human–AI teams, count the overseer's cognitive cost, keep a floor of human comprehension, optimize long-term well-being instead of approval, and aggregate plural values explicitly."
+    body_zh: "越来越多论文把目标从「模型单独能做什么」换成「人最后得到什么」：评测人机团队、计算监督者的认知成本、保留人类理解的下限、优化长期福祉而不是即时认可、显式地聚合多元价值。"
+    ids: ["x1dabaf6b9b9f", "x4bada8f02e8e", "2602.00854", "2608.07505", "2404.10271", "xc7e724b27964"]
+  - claim: "ML's own scientific process needs repair."
+    claim_zh: "机器学习自身的科研流程需要修。"
+    body: "Peer review, publication and replication are now a full topic: refutation tracks, negative results, labelling work as exploratory rather than confirmatory, attested numbers, preregistration for agent experiments, and an open split over whether LLMs should assist reviewing yet."
+    body_zh: "同行评审、发表与复现已经成为一个完整主题：反驳/勘误赛道、负结果、把探索性研究和验证性研究分开、可证明来源的实验数字、智能体实验预注册，以及「现在是否该让 LLM 参与审稿」的公开分歧。"
+    ids: ["2506.19882", "2406.03980", "2405.02200", "2605.08586", "xb5a601fffb08", "x0a5e7b67b5dc", "x896bf7ce3f25"]
+  - claim: "The resource ledger is being redone."
+    claim_zh: "资源账本正在重算。"
+    body: "Public human text is finite, data producers ask for compensation and provenance, and efficiency gains can raise total energy use through rebound. The common request is accounting: report joules per token, lifecycle cost and data lineage, not only accuracy."
+    body_zh: "公开的人类文本是有限的，数据生产者要求补偿和来源可追溯，效率提升可能通过反弹效应让总能耗反而上升。共同诉求是记账：报告每 token 能耗、全生命周期成本和数据血缘，而不只报准确率。"
+    ids: ["2211.04325", "2504.12427", "2404.12691", "xfa7efb61b6d2", "2605.11733"]
+
+moves:
+  - name: "Split a concept"
+    name_zh: "拆概念"
+    how: "Show one term covers several claims, then sort the literature by which one it supports."
+    how_zh: "证明一个术语涵盖了几种主张，再按论文支持的是哪一种重新归类文献。"
+    ids: ["2503.03150", "x094699ce5d94"]
+  - name: "Import a mature framework"
+    name_zh: "引入成熟框架"
+    how: "Bring a field that already solved the problem: psychometrics, social choice, OAuth, due-process law, security disclosure, the IPCC."
+    how_zh: "从已经解决过同类问题的领域搬框架：心理测量、社会选择、OAuth、正当程序法、安全漏洞披露、IPCC。"
+    ids: ["2306.10512", "2404.10271", "x643bbd6fbefe", "2510.00075"]
+  - name: "Audit the literature at scale"
+    name_zh: "大规模审计文献"
+    how: "Count what hundreds of papers actually do (607 XAI user studies, 1,322 privacy papers, overlap reporting in 30 models)."
+    how_zh: "统计上百篇论文实际怎么做（607 个 XAI 用户研究、1,322 篇隐私论文、30 个模型的训练-测试重叠披露）。"
+    ids: ["x88ece42a5e09", "2510.01645", "2410.08385"]
+  - name: "A minimal model or counterexample"
+    name_zh: "最小模型或反例"
+    how: "One small formal result that breaks the default: CLT error bars on small benchmarks, a rebound-effect game, strategic test-takers."
+    how_zh: "用一个小的形式化结果打破默认做法：小 benchmark 上的 CLT 误差条、反弹效应博弈模型、会策略性应试的被测系统。"
+    ids: ["2503.01747", "xfa7efb61b6d2", "2508.14927"]
+
+starter:
+  intro: "One paper per big idea above, plus two that set the terms of the open-model and AGI debates."
+  intro_zh: "上面每个核心观点各选一篇，再加两篇定义了开源模型和 AGI 争论框架的论文。"
+  ids: ["2509.19590", "2503.03150", "x53363f5dd75a", "x643bbd6fbefe", "2403.04893", "x1dabaf6b9b9f", "x7f532addc2f1", "2211.04325", "2403.07918", "2502.03689"]

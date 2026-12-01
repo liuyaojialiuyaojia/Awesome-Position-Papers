@@ -13,6 +13,7 @@ sys.path.insert(0, __file__.rsplit("/", 1)[0])
 import common as C  # noqa: E402
 import tag_topics  # noqa: E402
 
+SITE = "https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/"
 LICENSE_BADGE = ("![license: CC BY 4.0](https://img.shields.io/badge/license-"
                  "CC%20BY%204.0-lightgrey)")
 
@@ -100,6 +101,120 @@ def year_span(stats: dict, venue: str) -> str:
     return ", ".join(map(str, years))
 
 
+CRITICAL_TITLE = re.compile(
+    r"\b(stop|not|n't|cannot|can't|beyond|myth|misleading|before|isn.t|no longer|"
+    r"is not enough|bullshit|overlook|fail|rethink|reconsider|pitfall|illusion|harm)\b", re.I)
+
+
+def as_list(value) -> list:
+    if isinstance(value, list):
+        return value
+    return json.loads(value) if value else []
+
+
+def short_link(row: dict, limit: int = 64) -> str:
+    title = re.sub(r"^Position(?: Paper)?\s*:\s*", "", row["title"].strip())
+    if len(title) > limit:
+        title = title[:limit].rsplit(" ", 1)[0] + "…"
+    url = paper_url(row)
+    return f"[{md_text(title)}]({url})" if url else md_text(title)
+
+
+def critical_trend(rows: list[dict]) -> dict[int, tuple[int, int]]:
+    out: dict[int, list[int]] = {}
+    for row in rows:
+        if row.get("source", "").startswith("curated_"):
+            continue  # keep the trend on the track/arXiv corpus it was measured on
+        year = int(row["year"])
+        hit = bool(CRITICAL_TITLE.search(row["title"]))
+        out.setdefault(year, [0, 0])
+        out[year][0] += hit
+        out[year][1] += 1
+    return {y: (h, n) for y, (h, n) in sorted(out.items()) if n >= 20}
+
+
+def trend_sentence(rows: list[dict], chinese: bool = False) -> str:
+    trend = critical_trend(rows)
+    parts = [f"{y}: {round(100 * h / n)}%" for y, (h, n) in trend.items()]
+    if chinese:
+        return ("立场论文越来越「唱反调」：标题里带 stop / not / beyond / before / rethink 等反驳词的比例，"
+                f"{' → '.join(parts)}。议程从「X 应该成为 Y 的基础模型」转向「先证明你的主张」。")
+    return ("Position papers are turning critical: the share of titles that push back "
+            f"(stop / not / beyond / before / rethink …) went {' → '.join(parts)}. "
+            "The agenda is shifting from \"X should become a foundation model for Y\" to \"prove your claim first\".")
+
+
+def thesis_block(rows_by_id: dict, synthesis: dict, chinese: bool = False) -> str:
+    lines = []
+    for n, t in enumerate(synthesis["theses"], 1):
+        claim = t["claim_zh"] if chinese else t["claim"]
+        body = t["body_zh"] if chinese else t["body"]
+        refs = " · ".join(short_link(rows_by_id[i], 58) for i in as_list(t["ids"]))
+        label = "代表论文" if chinese else "Read"
+        lines += [f"{n}. **{claim}** {body}", f"   <br><sub>{label}: {refs}</sub>", ""]
+    return "\n".join(lines).strip()
+
+
+def moves_table(rows_by_id: dict, synthesis: dict, chinese: bool = False) -> str:
+    head = ("| 论证招式 | 怎么做 | 例子 |\n|---|---|---|" if chinese
+            else "| Move | What it does | Examples |\n|---|---|---|")
+    lines = [head]
+    for m in synthesis["moves"]:
+        refs = "<br>".join(short_link(rows_by_id[i], 44) for i in as_list(m["ids"]))
+        name = m["name_zh"] if chinese else m["name"]
+        how = m["how_zh"] if chinese else m["how"]
+        lines.append(f"| **{name}** | {md_text(how)} | {refs} |")
+    return "\n".join(lines)
+
+
+def starter_list(rows_by_id: dict, synthesis: dict, essentials: dict) -> str:
+    why = {p["id"]: p["why"] for p in essentials["papers"]}
+    lines = []
+    for n, pid in enumerate(as_list(synthesis["starter"]["ids"]), 1):
+        row = rows_by_id[pid]
+        note = why.get(pid) or row.get("stance_summary", "")
+        lines.append(f"{n}. {paper_link(row)} <sub>({row['venue']} {row['year']})</sub> — {md_text(note)}")
+    return "\n".join(lines)
+
+
+def load_org_notes() -> dict[str, dict]:
+    path = os.path.join(C.DATA, "curated", "additions_orgs.jsonl")
+    if not os.path.exists(path):
+        return {}
+    notes = {}
+    with open(path, encoding="utf-8") as fh:
+        for line in fh:
+            if line.strip():
+                rec = json.loads(line)
+                notes[C.norm_title(rec["title"])] = rec
+    return notes
+
+
+def landmark_list(rows: list[dict]) -> tuple[str, int, int]:
+    notes = load_org_notes()
+    orgs = [r for r in rows if r.get("source") == "curated_org"]
+    marks = [r for r in orgs if r.get("influence") == "landmark"]
+    marks.sort(key=lambda r: int(r["year"]))
+    lines = []
+    for row in marks:
+        rec = notes.get(C.norm_title(row["title"]), {})
+        note = rec.get("why") or row.get("stance_summary", "")
+        org = row.get("org") or rec.get("org", "")
+        lines.append(f"- {paper_link(row)} <sub>({md_text(org)}, {row['year']})</sub> — {md_text(note)}")
+    return "\n".join(lines), len(marks), len(orgs)
+
+
+def venue_counts(rows: list[dict]) -> str:
+    counts: dict[str, int] = {}
+    for row in rows:
+        if row.get("source") == "curated_venue":
+            venue = row["venue"].replace(" Findings", "")
+            if venue in {"ACL", "EMNLP", "NAACL", "EACL", "CL", "TACL", "COLM"}:
+                venue = "ACL Anthology"
+            counts[venue] = counts.get(venue, 0) + 1
+    return ", ".join(f"{v} {n}" for v, n in sorted(counts.items(), key=lambda kv: -kv[1]))
+
+
 def chart_path(stats: dict) -> str:
     return next(c for c in stats["charts"] if "by_year" in c)
 
@@ -120,10 +235,12 @@ def essential_sections(rows_by_id: dict, essentials: dict, tax: dict,
             continue
         heading = labels[topic] if chinese else topic
         prefix = f"{ZH_EMOJI.get(topic, '🔹')} " if chinese else ""
-        lines.extend([f"### {prefix}{heading}", ""])
+        lines.extend(["<details>",
+                      f"<summary><strong>{prefix}{html.escape(heading)}</strong> "
+                      f"({len(grouped[topic])})</summary>", ""])
         for row, why in grouped[topic]:
             lines.append(f"- {paper_link(row)} — {md_text(why)}")
-        lines.append("")
+        lines.extend(["", "</details>", ""])
     return "\n".join(lines).strip()
 
 
@@ -154,13 +271,43 @@ def bibtex(papers: int) -> str:
 ```"""
 
 
-def build_en(rows_by_id: dict, stats: dict, tax: dict,
-             essentials: dict, debates: dict) -> str:
+def coverage_line(rows: list[dict], stats: dict, chinese: bool = False) -> str:
+    venues = venue_counts(rows)
+    orgs = sum(r.get("source") == "curated_org" for r in rows)
+    if chinese:
+        line = (f"来源：**ICML {year_span(stats, 'ICML')}**、**NeurIPS {year_span(stats, 'NeurIPS')}** 立场论文赛道；"
+                "标题以 `Position:` 开头的 arXiv 论文")
+        if venues:
+            line += f"；其他会议/期刊中自称 position paper 的论文（{venues}）"
+        if orgs:
+            line += f"；{orgs} 篇未走会议赛道、但被反复引用的实验室/研究机构立场报告"
+        return line + "。"
+    line = (f"Sources: **ICML {year_span(stats, 'ICML')}** and **NeurIPS {year_span(stats, 'NeurIPS')}** "
+            "position tracks; arXiv titles beginning `Position:`")
+    if venues:
+        line += f"; self-described position papers from other venues ({venues})"
+    if orgs:
+        line += f"; {orgs} widely cited lab and institute position reports that never went through a track"
+    return line + "."
+
+
+def build_en(rows: list[dict], rows_by_id: dict, stats: dict, tax: dict,
+             essentials: dict, debates: dict, synthesis: dict) -> str:
     essential_count = len(essentials["papers"])
     debate_count = len(debates["debates"])
+    landmarks, n_marks, n_orgs = landmark_list(rows)
+    landmark_section = ""
+    if n_marks:
+        landmark_section = f"""## Landmark reports outside the tracks
+
+{n_marks} lab and institute papers that set the terms of a debate without a position-track stamp. {n_orgs - n_marks} more are in the [searchable list]({SITE}).
+
+{landmarks}
+
+"""
     return f"""# Awesome Position Papers
 
-A curated guide to AI/ML papers that argue what the field should believe, measure, build, or regulate.
+A curated guide to AI/ML papers that argue what the field should believe, measure, build, or regulate — read down to the depth you have time for.
 
 ![papers: {stats['papers']}](https://img.shields.io/badge/papers-{stats['papers']}-blue)
 ![last update: {stats['generated_at']}](https://img.shields.io/badge/last%20update-{stats['generated_at'].replace('-', '--')}-green)
@@ -169,33 +316,57 @@ A curated guide to AI/ML papers that argue what the field should believe, measur
 
 **{stats['papers']} papers · {stats['topics']} topics · {stats['years']['min']}–{stats['years']['max']}**
 
-Coverage: **ICML {year_span(stats, 'ICML')}** and **NeurIPS {year_span(stats, 'NeurIPS')}** position tracks, plus arXiv titles beginning `Position:`.
+{coverage_line(rows, stats)}
 
-## At a glance
+| Time you have | Read |
+|---|---|
+| 5 minutes | [The field in eight theses](#the-field-in-eight-theses) |
+| 1 hour | [Start here: ten papers](#start-here-ten-papers) |
+| Writing one | [How strong position papers argue](#how-strong-position-papers-argue) |
+| A week | [Essential reads](#essential-reads) · [Hot debates](#hot-debates) · [all papers]({SITE}) |
 
-![Papers per topic by year]({chart_path(stats)})
+## The field in eight theses
 
-## Essential reads
+What the 2024–2026 position-track papers collectively argue, compressed. Each thesis links the papers that make it; open them to check the sentence.
 
-{essential_count} abstract-level selections, grouped by topic; each note explains why the paper matters. Stance summaries and topics were written by **Kimi-K3.1-Pro (via Qoder CLI)** from the abstracts. All are drafts—[corrections are welcome](CONTRIBUTING.md).
+{thesis_block(rows_by_id, synthesis)}
+
+> {trend_sentence(rows)}
+
+## Start here: ten papers
+
+{md_text(synthesis['starter']['intro'])}
+
+{starter_list(rows_by_id, synthesis, essentials)}
+
+## How strong position papers argue
+
+Most position papers are agenda roadmaps ("field Y should adopt X"); the title already gives you the claim. The ones worth reading in full usually make one of four moves:
+
+{moves_table(rows_by_id, synthesis)}
+
+{landmark_section}## Essential reads
+
+{essential_count} abstract-level selections, grouped by topic; each note says what the paper supplies beyond its title. Expand a topic.
 
 {essential_sections(rows_by_id, essentials, tax)}
 
 ## Hot debates
 
-{debate_count} concrete questions with genuinely different answers. Expand a card to compare the linked papers; sides are editorial summaries, not direct replies between authors.
+{debate_count} concrete questions with genuinely different answers. Sides are editorial summaries, not direct replies between authors.
 
 {debate_cards(rows_by_id, debates)}
 
 ## Full paper list
 
-[Open the searchable website](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/) for all {stats['papers']} papers, with topic/venue/year filters and citation sorting.
+[Open the searchable website]({SITE}) for all {stats['papers']} papers, with topic/venue/year filters and citation sorting.
 
 ## How it is built
 
-- `collect_*.py` gathers public metadata; `build_dataset.py` deduplicates it and applies curated topics, stances, and exclusions.
-- `fetch_citations.py` records dated OpenAlex counts; `stats.py` computes every number and chart; `build_readme.py` generates both guides.
-- Rebuild everything with `bash scripts/update_all.sh`; new papers without curated text are listed in `data/needs_curation.csv`.
+- `collect_*.py` gathers public metadata; `build_dataset.py` deduplicates it and applies curated topics, stances, and exclusions; `merge_additions.py` adds the hand-verified rows in `data/curated/additions_*.jsonl`.
+- `fetch_citations.py` records dated OpenAlex counts; `stats.py` computes every number and chart; `build_readme.py` generates both guides from `data/curated/` (theses, starter list and moves live in `synthesis.yaml`).
+- Rebuild everything with `bash scripts/update_all.sh`.
+- Track-paper stances and topics were drafted by Kimi-K3.1-Pro (via Qoder CLI); the synthesis, lab reports and other-venue additions by Claude Opus 5.5. All are abstract-level drafts—[corrections are welcome](CONTRIBUTING.md).
 
 ## Citation
 
@@ -205,13 +376,23 @@ Dataset and text: **CC BY 4.0** ([license](LICENSE)). Papers remain their author
 """
 
 
-def build_zh(rows_by_id: dict, stats: dict, tax: dict,
-             essentials: dict, debates: dict) -> str:
+def build_zh(rows: list[dict], rows_by_id: dict, stats: dict, tax: dict,
+             essentials: dict, debates: dict, synthesis: dict) -> str:
     essential_count = len(essentials["papers"])
     debate_count = len(debates["debates"])
+    landmarks, n_marks, n_orgs = landmark_list(rows)
+    landmark_section = ""
+    if n_marks:
+        landmark_section = f"""## 🏛️ 赛道之外的里程碑报告
+
+{n_marks} 篇没有走 position 赛道、却定义了某场争论的实验室/机构论文；另有 {n_orgs - n_marks} 篇在[可搜索网站]({SITE})上。
+
+{landmarks}
+
+"""
     return f"""# 🧭 Awesome Position Papers
 
-AI 论文不只有「怎么做」，还有「该不该」。这里把散落的立场论文整理成一份能直接开读的指南。
+AI 论文不只有「怎么做」，还有「该不该」。这里把散落的立场论文压缩成按时间分层的阅读指南：有多少时间，就读到哪一层。
 
 ![papers: {stats['papers']}](https://img.shields.io/badge/papers-{stats['papers']}-blue)
 ![updated: {stats['generated_at']}](https://img.shields.io/badge/last%20update-{stats['generated_at'].replace('-', '--')}-green)
@@ -220,33 +401,57 @@ AI 论文不只有「怎么做」，还有「该不该」。这里把散落的�
 
 **{stats['papers']} 篇论文 · {stats['topics']} 个主题 · {stats['years']['min']}–{stats['years']['max']} 年**
 
-收录 **ICML {year_span(stats, 'ICML')}**、**NeurIPS {year_span(stats, 'NeurIPS')}** 立场论文赛道，以及标题以 `Position:` 开头的 arXiv 论文。
+{coverage_line(rows, stats, chinese=True)}
 
-## 📊 一图看分布
+| 你有多少时间 | 读什么 |
+|---|---|
+| 5 分钟 | [八条论断看懂整个领域](#-八条论断看懂整个领域) |
+| 1 小时 | [从这十篇开始](#-从这十篇开始) |
+| 正在写一篇 | [好的立场论文怎么论证](#-好的立场论文怎么论证) |
+| 一周 | [按主题精读](#-按主题精读) · [热门争论](#️-热门争论) · [全部论文]({SITE}) |
 
-![各主题论文数量：按年份拆分]({chart_path(stats)})
+## 🧩 八条论断看懂整个领域
 
-## ⭐ 先读这些
+把 2024–2026 年立场论文赛道的共同主张压缩成八句话。每条都链接了提出该主张的论文，可以点开核对。
 
-按主题精选 {essential_count} 篇，每篇一句「为什么值得读」。主题与立场由 **Kimi-K3.1-Pro（通过 Qoder CLI）** 阅读摘要后撰写，仍是草稿；论文标题和导读保留英文，[欢迎 PR 修正](CONTRIBUTING.md)。
+{thesis_block(rows_by_id, synthesis, chinese=True)}
+
+> {trend_sentence(rows, chinese=True)}
+
+## 🚀 从这十篇开始
+
+{md_text(synthesis['starter']['intro_zh'])}
+
+{starter_list(rows_by_id, synthesis, essentials)}
+
+## ✍️ 好的立场论文怎么论证
+
+大多数立场论文是议程路线图（「Y 领域应该采用 X」），看标题就知道主张。真正值得读全文的，通常用了下面四种招式之一：
+
+{moves_table(rows_by_id, synthesis, chinese=True)}
+
+{landmark_section}## ⭐ 按主题精读
+
+按主题精选 {essential_count} 篇，每篇一句「标题之外它提供了什么」。点开主题查看；论文标题和导读保留英文。
 
 {essential_sections(rows_by_id, essentials, tax, chinese=True)}
 
 ## ⚖️ 热门争论
 
-{debate_count} 个具体问题，不同论文给出不同答案。点开卡片对照双方；这里只做摘要级整理，不代表作者直接互相回应。
+{debate_count} 个具体问题，不同论文给出不同答案。这里只做摘要级整理，不代表作者直接互相回应。
 
 {debate_cards(rows_by_id, debates)}
 
 ## 🔎 查完整论文库
 
-[打开可搜索网站](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)，按主题、会议和年份筛选全部 {stats['papers']} 篇论文，也可按引用数排序。
+[打开可搜索网站]({SITE})，按主题、会议和年份筛选全部 {stats['papers']} 篇论文，也可按引用数排序。
 
 ## 🛠️ 怎么构建
 
-- `collect_*.py` 收集公开元数据，`build_dataset.py` 去重，并应用精选主题、立场与排除记录。
-- `fetch_citations.py` 记录带日期的 OpenAlex 引用数，`stats.py` 计算所有数字和图表，`build_readme.py` 生成中英文指南。
-- 一键重建：`bash scripts/update_all.sh`；还没有精选立场的新论文会列在 `data/needs_curation.csv`。
+- `collect_*.py` 收集公开元数据，`build_dataset.py` 去重并应用精选主题、立场与排除记录；`merge_additions.py` 合入 `data/curated/additions_*.jsonl` 中人工核实的补充论文。
+- `fetch_citations.py` 记录带日期的 OpenAlex 引用数，`stats.py` 计算所有数字和图表，`build_readme.py` 从 `data/curated/` 生成中英文指南（论断、入门清单、论证招式在 `synthesis.yaml`）。
+- 一键重建：`bash scripts/update_all.sh`。
+- 赛道论文的立场与主题由 Kimi-K3.1-Pro（通过 Qoder CLI）起草；综合论断、机构报告与其他会议补充由 Claude Opus 5.5 撰写。均为摘要级草稿，[欢迎 PR 修正](CONTRIBUTING.md)。
 
 ## 📌 怎么引用
 
@@ -269,16 +474,19 @@ def main() -> None:
     tax = tag_topics.load_taxonomy()
     essentials = load_yaml(os.path.join(C.DATA, "curated", "essentials.yaml"))
     debates = load_yaml(os.path.join(C.DATA, "curated", "debates.yaml"))
+    synthesis = load_yaml(os.path.join(C.DATA, "curated", "synthesis.yaml"))
 
     curated_ids = [p["id"] for p in essentials["papers"]]
     curated_ids += [p["id"] for d in debates["debates"] for p in d["papers"]]
+    curated_ids += [i for t in synthesis["theses"] + synthesis["moves"] for i in as_list(t["ids"])]
+    curated_ids += as_list(synthesis["starter"]["ids"])
     missing = sorted(set(curated_ids) - set(rows_by_id))
     if missing:
         raise ValueError(f"Curated README ids missing from public CSV: {', '.join(missing)}")
 
     for lang, text in (
-        ("en", build_en(rows_by_id, stats, tax, essentials, debates)),
-        ("zh", build_zh(rows_by_id, stats, tax, essentials, debates)),
+        ("en", build_en(rows, rows_by_id, stats, tax, essentials, debates, synthesis)),
+        ("zh", build_zh(rows, rows_by_id, stats, tax, essentials, debates, synthesis)),
     ):
         path = os.path.join(C.REPO, "README.md" if lang == "en" else "README_zh.md")
         marker = ("<!-- Generated by scripts/build_readme.py from data/papers.csv, "

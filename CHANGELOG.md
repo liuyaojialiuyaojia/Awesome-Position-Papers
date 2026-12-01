@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-01 — Wider sources, shorter reading path
+
+- Added a synthesis layer (`data/curated/synthesis.yaml`): eight cross-cutting theses distilled from every curated stance, a ten-paper starter list, and four argument moves that separate strong position papers from agenda roadmaps. Every claim links the papers that make it; `build_readme.py` fails on unknown ids.
+- Added a measured trend line: titles that push back (stop / not / beyond / before …) rose from 8% (2024) to 13% (2025) to 25% (2026) of the track/arXiv corpus.
+- Added 50 verified lab and institute position reports outside the tracks (`data/curated/additions_orgs.jsonl`, 12 marked landmark), merged by the new `scripts/merge_additions.py`, which skips anything already present by title or arXiv id. `common.COLUMNS` gains `org` and `influence`.
+- Added 119 self-described position papers from other peer-reviewed venues (`data/curated/additions_venues.jsonl`): ACL Anthology 59, AIES 34, FAccT 22, TMLR 4. Public total: 807 papers.
+- Restructured both READMEs by reading time (5 minutes → 1 hour → writing one → a week); essential reads now collapse per topic.
+- Refreshed OpenAlex citations (2026-12-01): 509 of 807 public papers now have a count (was 400 of 638). OpenAlex's keyless daily quota ran out mid-run, so 261 exact-title searches are deferred (listed in `data/citations.json`); rerun `fetch_citations.py` on a later day to fill them.
+- `needs_curation.py` no longer lists rows merged from `data/curated/additions_*.jsonl`, which carry their own stance.
+- Known gaps: ACL Anthology rows lack arXiv ids; COLM, CHI/CSCW and Nature MI perspectives are not yet harvested; FAccT/AIES rows include a few argument essays that do not call themselves position papers; venue labels for a few lab reports (TMLR/FAccT/journal) come from the curator, not the source record.
+
 ## 2026-11-23 — Citations via OpenAlex
 
 - Replaced the Semantic Scholar fetcher with cached OpenAlex matching by batched arXiv DOI, then exact normalised title. Added `data/citations.json` with the 2026-11-23 fetch date, OpenAlex ids, match methods, and deferred title ids.

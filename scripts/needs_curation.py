@@ -22,8 +22,10 @@ def main() -> None:
         with open(curated_path, encoding="utf-8") as f:
             curated = {json.loads(line)["id"] for line in f if line.strip()}
     with open(os.path.join(C.DATA, "papers.csv"), encoding="utf-8", newline="") as f:
+        # Rows merged from data/curated/additions_*.jsonl carry their own curated stance.
         rows = [r for r in csv.DictReader(f)
-                if r["id"] not in curated and r.get("excluded", "false") != "true"]
+                if r["id"] not in curated and r.get("excluded", "false") != "true"
+                and not r.get("source", "").startswith("curated_")]
     cols = ["id", "title", "venue", "year", "url", "abstract"]
     out = os.path.join(C.DATA, "needs_curation.csv")
     if not rows:  # nothing to do: no file, so the repo only shows it when it matters

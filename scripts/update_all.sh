@@ -15,6 +15,7 @@ py scripts/collect_neurips.py --year 2025
 py scripts/collect_neurips.py --year 2026
 py scripts/collect_arxiv.py
 py scripts/build_dataset.py
+py scripts/merge_additions.py
 py scripts/fetch_citations.py
 py scripts/stats.py
 py scripts/build_readme.py
