@@ -6,7 +6,7 @@
 AI 论文不只有「怎么做」，还有「该不该」。这里把散落的立场论文压缩成按时间分层的阅读指南：有多少时间，就读到哪一层。
 
 ![papers: 807](https://img.shields.io/badge/papers-807-blue)
-![updated: 2026-12-01](https://img.shields.io/badge/last%20update-2026--12--01-green)
+![updated: 2026-12-02](https://img.shields.io/badge/last%20update-2026--12--02-green)
 ![license: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 

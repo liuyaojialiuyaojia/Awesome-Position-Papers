@@ -6,7 +6,7 @@
 A curated guide to AI/ML papers that argue what the field should believe, measure, build, or regulate — read down to the depth you have time for.
 
 ![papers: 807](https://img.shields.io/badge/papers-807-blue)
-![last update: 2026-12-01](https://img.shields.io/badge/last%20update-2026--12--01-green)
+![last update: 2026-12-02](https://img.shields.io/badge/last%20update-2026--12--02-green)
 ![license: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
 ![PRs: welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
