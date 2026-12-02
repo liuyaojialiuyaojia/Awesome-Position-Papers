@@ -263,7 +263,58 @@
     }
   },
   "with_arxiv_id": 471,
+  "per_group_year": {
+    "2021": {
+      "other": 7
+    },
+    "2022": {
+      "other": 7
+    },
+    "2023": {
+      "other": 39,
+      "arxiv": 1
+    },
+    "2024": {
+      "other": 30,
+      "icml": 75,
+      "arxiv": 9
+    },
+    "2025": {
+      "other": 38,
+      "arxiv": 44,
+      "icml": 72,
+      "neurips": 40
+    },
+    "2026": {
+      "other": 48,
+      "arxiv": 47,
+      "icml": 213,
+      "neurips": 137
+    }
+  },
+  "critical_titles": [
+    {
+      "year": 2024,
+      "push_back": 7,
+      "titles": 84
+    },
+    {
+      "year": 2025,
+      "push_back": 21,
+      "titles": 156
+    },
+    {
+      "year": 2026,
+      "push_back": 99,
+      "titles": 397
+    }
+  ],
   "charts": [
-    "assets/papers_per_topic_by_year.png"
+    "assets/growth.svg",
+    "assets/growth-dark.svg",
+    "assets/critical.svg",
+    "assets/critical-dark.svg",
+    "assets/topics.svg",
+    "assets/topics-dark.svg"
   ]
 }

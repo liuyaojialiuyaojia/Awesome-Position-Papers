@@ -215,8 +215,14 @@ def venue_counts(rows: list[dict]) -> str:
     return ", ".join(f"{v} {n}" for v, n in sorted(counts.items(), key=lambda kv: -kv[1]))
 
 
-def chart_path(stats: dict) -> str:
-    return next(c for c in stats["charts"] if "by_year" in c)
+def picture(name: str, alt: str) -> str:
+    """A light/dark chart pair from assets/ (written by stats.py)."""
+    return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="assets/{name}-dark.svg">'
+            f'<img src="assets/{name}.svg" alt="{html.escape(alt)}" width="100%"></picture>')
+
+
+BANNER = ('<p align="center"><a href="{site}"><img src="assets/banner.png" '
+          'alt="{alt}" width="100%"></a></p>')
 
 
 def essential_sections(rows_by_id: dict, essentials: dict, tax: dict,
@@ -307,12 +313,17 @@ def build_en(rows: list[dict], rows_by_id: dict, stats: dict, tax: dict,
 """
     return f"""# Awesome Position Papers
 
-A curated guide to AI/ML papers that argue what the field should believe, measure, build, or regulate — read down to the depth you have time for.
+**English** · [中文](README_zh.md)
+
+{BANNER.format(site=SITE, alt=f"Awesome Position Papers: {stats['papers']} AI/ML position papers, {stats['years']['min']}–{stats['years']['max']}")}
+
+A curated, data-backed list of **{stats['papers']} AI/ML position papers**: the ICML and NeurIPS position tracks, arXiv `Position:` papers, ACL / FAccT / AIES and landmark lab reports, on **LLMs, AI safety & alignment, agents, evaluation, governance** and more. These are the papers that argue what the field should believe, measure, build, or regulate; read down to the depth you have time for, or [search them all]({SITE}).
 
 ![papers: {stats['papers']}](https://img.shields.io/badge/papers-{stats['papers']}-blue)
 ![last update: {stats['generated_at']}](https://img.shields.io/badge/last%20update-{stats['generated_at'].replace('-', '--')}-green)
 {LICENSE_BADGE}
 ![PRs: welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+[![website](https://img.shields.io/badge/website-search%20all%20papers-196149)]({SITE})
 
 **{stats['papers']} papers · {stats['topics']} topics · {stats['years']['min']}–{stats['years']['max']}**
 
@@ -322,8 +333,12 @@ A curated guide to AI/ML papers that argue what the field should believe, measur
 |---|---|
 | 5 minutes | [The field in eight theses](#the-field-in-eight-theses) |
 | 1 hour | [Start here: ten papers](#start-here-ten-papers) |
-| Writing one | [How strong position papers argue](#how-strong-position-papers-argue) |
+| Writing one | [How to write a strong position paper](#how-to-write-a-strong-position-paper) |
 | A week | [Essential reads](#essential-reads) · [Hot debates](#hot-debates) · [all papers]({SITE}) |
+
+## The field at a glance
+
+{picture("growth", "Stacked bar chart of position papers per year by source; " + ", ".join(f"{y}: {n}" for y, n in stats["per_year"].items()))}
 
 ## The field in eight theses
 
@@ -333,13 +348,15 @@ What the 2024–2026 position-track papers collectively argue, compressed. Each 
 
 > {trend_sentence(rows)}
 
+{picture("critical", "Bar chart of the share of position-paper titles that push back, by year")}
+
 ## Start here: ten papers
 
 {md_text(synthesis['starter']['intro'])}
 
 {starter_list(rows_by_id, synthesis, essentials)}
 
-## How strong position papers argue
+## How to write a strong position paper
 
 Most position papers are agenda roadmaps ("field Y should adopt X"); the title already gives you the claim. The ones worth reading in full usually make one of four moves:
 
@@ -359,7 +376,9 @@ Most position papers are agenda roadmaps ("field Y should adopt X"); the title a
 
 ## Full paper list
 
-[Open the searchable website]({SITE}) for all {stats['papers']} papers, with topic/venue/year filters and citation sorting.
+[Open the searchable website]({SITE}) for all {stats['papers']} papers, with topic/venue/year filters, citation sorting, trends and BibTeX.
+
+{picture("topics", "Heatmap of position papers per topic and year")}
 
 ## How it is built
 
@@ -392,12 +411,17 @@ def build_zh(rows: list[dict], rows_by_id: dict, stats: dict, tax: dict,
 """
     return f"""# 🧭 Awesome Position Papers
 
-AI 论文不只有「怎么做」，还有「该不该」。这里把散落的立场论文压缩成按时间分层的阅读指南：有多少时间，就读到哪一层。
+[English](README.md) · **中文**
+
+{BANNER.format(site=SITE, alt=f"Awesome Position Papers：{stats['papers']} 篇 AI/ML 立场论文")}
+
+AI 论文不只有「怎么做」，还有「该不该」。这里收录 **{stats['papers']} 篇 AI/ML 立场论文（position paper）**：ICML、NeurIPS 立场论文赛道，arXiv 上的 `Position:` 论文，ACL / FAccT / AIES 论文和里程碑式的实验室报告，覆盖**大模型（LLM）、AI 安全与对齐、智能体、评测、治理**等主题。按时间分层：有多少时间，就读到哪一层；也可以[在网站上搜索全部论文]({SITE})。
 
 ![papers: {stats['papers']}](https://img.shields.io/badge/papers-{stats['papers']}-blue)
 ![updated: {stats['generated_at']}](https://img.shields.io/badge/last%20update-{stats['generated_at'].replace('-', '--')}-green)
 {LICENSE_BADGE}
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+[![website](https://img.shields.io/badge/网站-搜索全部论文-196149)]({SITE})
 
 **{stats['papers']} 篇论文 · {stats['topics']} 个主题 · {stats['years']['min']}–{stats['years']['max']} 年**
 
@@ -407,8 +431,12 @@ AI 论文不只有「怎么做」，还有「该不该」。这里把散落的�
 |---|---|
 | 5 分钟 | [八条论断看懂整个领域](#-八条论断看懂整个领域) |
 | 1 小时 | [从这十篇开始](#-从这十篇开始) |
-| 正在写一篇 | [好的立场论文怎么论证](#-好的立场论文怎么论证) |
+| 正在写一篇 | [怎么写一篇好的立场论文](#-怎么写一篇好的立场论文) |
 | 一周 | [按主题精读](#-按主题精读) · [热门争论](#️-热门争论) · [全部论文]({SITE}) |
+
+## 📈 一眼看懂这个领域
+
+{picture("growth", "按来源堆叠的每年立场论文数量柱状图")}
 
 ## 🧩 八条论断看懂整个领域
 
@@ -418,13 +446,15 @@ AI 论文不只有「怎么做」，还有「该不该」。这里把散落的�
 
 > {trend_sentence(rows, chinese=True)}
 
+{picture("critical", "每年标题带反驳词的立场论文比例")}
+
 ## 🚀 从这十篇开始
 
 {md_text(synthesis['starter']['intro_zh'])}
 
 {starter_list(rows_by_id, synthesis, essentials)}
 
-## ✍️ 好的立场论文怎么论证
+## ✍️ 怎么写一篇好的立场论文
 
 大多数立场论文是议程路线图（「Y 领域应该采用 X」），看标题就知道主张。真正值得读全文的，通常用了下面四种招式之一：
 
@@ -444,7 +474,9 @@ AI 论文不只有「怎么做」，还有「该不该」。这里把散落的�
 
 ## 🔎 查完整论文库
 
-[打开可搜索网站]({SITE})，按主题、会议和年份筛选全部 {stats['papers']} 篇论文，也可按引用数排序。
+[打开可搜索网站]({SITE})，按主题、会议和年份筛选全部 {stats['papers']} 篇论文，也可按引用数排序、看趋势图、一键复制 BibTeX。
+
+{picture("topics", "各主题每年立场论文数量热力图")}
 
 ## 🛠️ 怎么构建
 

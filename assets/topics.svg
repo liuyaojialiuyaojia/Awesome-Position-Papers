@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 406" width="760" height="406" role="img" aria-labelledby="heatmap-t heatmap-d" class="chart heatmap" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif">
+<title id="heatmap-t">Position papers per topic and year</title><desc id="heatmap-d">Heatmap of paper counts by topic (rows) and year (columns).</desc>
+<rect width="760" height="406" rx="14" fill="#ffffff"/>
+<text x="24" y="38" font-size="17" font-weight="700" fill="#19231f">What position papers argue about</text>
+<text x="24" y="60" font-size="12.5" fill="#59665f">Papers per topic and year; darker = more. Topics sorted by total.</text>
+<text x="269.8" y="76" font-size="11.5" text-anchor="middle" fill="#59665f">2021</text>
+<text x="345.5" y="76" font-size="11.5" text-anchor="middle" fill="#59665f">2022</text>
+<text x="421.2" y="76" font-size="11.5" text-anchor="middle" fill="#59665f">2023</text>
+<text x="496.8" y="76" font-size="11.5" text-anchor="middle" fill="#59665f">2024</text>
+<text x="572.5" y="76" font-size="11.5" text-anchor="middle" fill="#59665f">2025</text>
+<text x="648.2" y="76" font-size="11.5" text-anchor="middle" fill="#59665f">2026</text>
+<text x="736" y="76" font-size="11.5" text-anchor="end" fill="#59665f">Total</text>
+<text x="24" y="103.0" font-size="12.5" fill="#19231f">Models, reasoning &amp; theory</text>
+<text x="736" y="103.0" font-size="12.5" font-weight="650" text-anchor="end" fill="#19231f">123</text>
+<g>
+<rect x="233.0" y="85.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="269.8" y="103.0" font-size="11.5" text-anchor="middle" fill="#19231f">2</text>
+</g>
+<g>
+<rect x="308.7" y="85.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="345.5" y="103.0" font-size="11.5" text-anchor="middle" fill="#19231f">3</text>
+</g>
+<g>
+<rect x="384.3" y="85.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="421.2" y="103.0" font-size="11.5" text-anchor="middle" fill="#19231f">3</text>
+</g>
+<g>
+<rect x="460.0" y="85.0" width="73.7" height="28" rx="4" fill="#5fae88"/>
+<text x="496.8" y="103.0" font-size="11.5" text-anchor="middle" fill="#19231f">21</text>
+</g>
+<g>
+<rect x="535.7" y="85.0" width="73.7" height="28" rx="4" fill="#5fae88"/>
+<text x="572.5" y="103.0" font-size="11.5" text-anchor="middle" fill="#19231f">26</text>
+</g>
+<g>
+<rect x="611.3" y="85.0" width="73.7" height="28" rx="4" fill="#196149"/>
+<text x="648.2" y="103.0" font-size="11.5" text-anchor="middle" fill="#ffffff">68</text>
+</g>
+<text x="24" y="133.0" font-size="12.5" fill="#19231f">People &amp; society</text>
+<text x="736" y="133.0" font-size="12.5" font-weight="650" text-anchor="end" fill="#19231f">122</text>
+<g>
+<rect x="233.0" y="115.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="269.8" y="133.0" font-size="11.5" text-anchor="middle" fill="#19231f">2</text>
+</g>
+<g>
+<rect x="308.7" y="115.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="345.5" y="133.0" font-size="11.5" text-anchor="middle" fill="#19231f">1</text>
+</g>
+<g>
+<rect x="384.3" y="115.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="421.2" y="133.0" font-size="11.5" text-anchor="middle" fill="#19231f">5</text>
+</g>
+<g>
+<rect x="460.0" y="115.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="496.8" y="133.0" font-size="11.5" text-anchor="middle" fill="#19231f">13</text>
+</g>
+<g>
+<rect x="535.7" y="115.0" width="73.7" height="28" rx="4" fill="#2e8661"/>
+<text x="572.5" y="133.0" font-size="11.5" text-anchor="middle" fill="#ffffff">35</text>
+</g>
+<g>
+<rect x="611.3" y="115.0" width="73.7" height="28" rx="4" fill="#196149"/>
+<text x="648.2" y="133.0" font-size="11.5" text-anchor="middle" fill="#ffffff">66</text>
+</g>
+<text x="24" y="163.0" font-size="12.5" fill="#19231f">Evaluation &amp; benchmarks</text>
+<text x="736" y="163.0" font-size="12.5" font-weight="650" text-anchor="end" fill="#19231f">117</text>
+<g>
+<rect x="233.0" y="145.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="269.8" y="163.0" font-size="11.5" text-anchor="middle" fill="#19231f">1</text>
+</g>
+<g>
+<rect x="308.7" y="145.0" width="73.7" height="28" rx="4" fill="#eef6f1"/>
+</g>
+<g>
+<rect x="384.3" y="145.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="421.2" y="163.0" font-size="11.5" text-anchor="middle" fill="#19231f">12</text>
+</g>
+<g>
+<rect x="460.0" y="145.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="496.8" y="163.0" font-size="11.5" text-anchor="middle" fill="#19231f">11</text>
+</g>
+<g>
+<rect x="535.7" y="145.0" width="73.7" height="28" rx="4" fill="#5fae88"/>
+<text x="572.5" y="163.0" font-size="11.5" text-anchor="middle" fill="#19231f">25</text>
+</g>
+<g>
+<rect x="611.3" y="145.0" width="73.7" height="28" rx="4" fill="#196149"/>
+<text x="648.2" y="163.0" font-size="11.5" text-anchor="middle" fill="#ffffff">68</text>
+</g>
+<text x="24" y="193.0" font-size="12.5" fill="#19231f">Data &amp; compute</text>
+<text x="736" y="193.0" font-size="12.5" font-weight="650" text-anchor="end" fill="#19231f">86</text>
+<g>
+<rect x="233.0" y="175.0" width="73.7" height="28" rx="4" fill="#eef6f1"/>
+</g>
+<g>
+<rect x="308.7" y="175.0" width="73.7" height="28" rx="4" fill="#eef6f1"/>
+</g>
+<g>
+<rect x="384.3" y="175.0" width="73.7" height="28" rx="4" fill="#eef6f1"/>
+</g>
+<g>
+<rect x="460.0" y="175.0" width="73.7" height="28" rx="4" fill="#5fae88"/>
+<text x="496.8" y="193.0" font-size="11.5" text-anchor="middle" fill="#19231f">16</text>
+</g>
+<g>
+<rect x="535.7" y="175.0" width="73.7" height="28" rx="4" fill="#5fae88"/>
+<text x="572.5" y="193.0" font-size="11.5" text-anchor="middle" fill="#19231f">23</text>
+</g>
+<g>
+<rect x="611.3" y="175.0" width="73.7" height="28" rx="4" fill="#196149"/>
+<text x="648.2" y="193.0" font-size="11.5" text-anchor="middle" fill="#ffffff">47</text>
+</g>
+<text x="24" y="223.0" font-size="12.5" fill="#19231f">Safety &amp; alignment</text>
+<text x="736" y="223.0" font-size="12.5" font-weight="650" text-anchor="end" fill="#19231f">85</text>
+<g>
+<rect x="233.0" y="205.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="269.8" y="223.0" font-size="11.5" text-anchor="middle" fill="#19231f">1</text>
+</g>
+<g>
+<rect x="308.7" y="205.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="345.5" y="223.0" font-size="11.5" text-anchor="middle" fill="#19231f">2</text>
+</g>
+<g>
+<rect x="384.3" y="205.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="421.2" y="223.0" font-size="11.5" text-anchor="middle" fill="#19231f">4</text>
+</g>
+<g>
+<rect x="460.0" y="205.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="496.8" y="223.0" font-size="11.5" text-anchor="middle" fill="#19231f">12</text>
+</g>
+<g>
+<rect x="535.7" y="205.0" width="73.7" height="28" rx="4" fill="#5fae88"/>
+<text x="572.5" y="223.0" font-size="11.5" text-anchor="middle" fill="#19231f">18</text>
+</g>
+<g>
+<rect x="611.3" y="205.0" width="73.7" height="28" rx="4" fill="#196149"/>
+<text x="648.2" y="223.0" font-size="11.5" text-anchor="middle" fill="#ffffff">48</text>
+</g>
+<text x="24" y="253.0" font-size="12.5" fill="#19231f">Governance &amp; policy</text>
+<text x="736" y="253.0" font-size="12.5" font-weight="650" text-anchor="end" fill="#19231f">74</text>
+<g>
+<rect x="233.0" y="235.0" width="73.7" height="28" rx="4" fill="#eef6f1"/>
+</g>
+<g>
+<rect x="308.7" y="235.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="345.5" y="253.0" font-size="11.5" text-anchor="middle" fill="#19231f">1</text>
+</g>
+<g>
+<rect x="384.3" y="235.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="421.2" y="253.0" font-size="11.5" text-anchor="middle" fill="#19231f">6</text>
+</g>
+<g>
+<rect x="460.0" y="235.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="496.8" y="253.0" font-size="11.5" text-anchor="middle" fill="#19231f">14</text>
+</g>
+<g>
+<rect x="535.7" y="235.0" width="73.7" height="28" rx="4" fill="#5fae88"/>
+<text x="572.5" y="253.0" font-size="11.5" text-anchor="middle" fill="#19231f">20</text>
+</g>
+<g>
+<rect x="611.3" y="235.0" width="73.7" height="28" rx="4" fill="#2e8661"/>
+<text x="648.2" y="253.0" font-size="11.5" text-anchor="middle" fill="#ffffff">33</text>
+</g>
+<text x="24" y="283.0" font-size="12.5" fill="#19231f">Research &amp; open science</text>
+<text x="736" y="283.0" font-size="12.5" font-weight="650" text-anchor="end" fill="#19231f">65</text>
+<g>
+<rect x="233.0" y="265.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="269.8" y="283.0" font-size="11.5" text-anchor="middle" fill="#19231f">1</text>
+</g>
+<g>
+<rect x="308.7" y="265.0" width="73.7" height="28" rx="4" fill="#eef6f1"/>
+</g>
+<g>
+<rect x="384.3" y="265.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="421.2" y="283.0" font-size="11.5" text-anchor="middle" fill="#19231f">6</text>
+</g>
+<g>
+<rect x="460.0" y="265.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="496.8" y="283.0" font-size="11.5" text-anchor="middle" fill="#19231f">6</text>
+</g>
+<g>
+<rect x="535.7" y="265.0" width="73.7" height="28" rx="4" fill="#5fae88"/>
+<text x="572.5" y="283.0" font-size="11.5" text-anchor="middle" fill="#19231f">15</text>
+</g>
+<g>
+<rect x="611.3" y="265.0" width="73.7" height="28" rx="4" fill="#2e8661"/>
+<text x="648.2" y="283.0" font-size="11.5" text-anchor="middle" fill="#ffffff">37</text>
+</g>
+<text x="24" y="313.0" font-size="12.5" fill="#19231f">Agents &amp; autonomy</text>
+<text x="736" y="313.0" font-size="12.5" font-weight="650" text-anchor="end" fill="#19231f">62</text>
+<g>
+<rect x="233.0" y="295.0" width="73.7" height="28" rx="4" fill="#eef6f1"/>
+</g>
+<g>
+<rect x="308.7" y="295.0" width="73.7" height="28" rx="4" fill="#eef6f1"/>
+</g>
+<g>
+<rect x="384.3" y="295.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="421.2" y="313.0" font-size="11.5" text-anchor="middle" fill="#19231f">1</text>
+</g>
+<g>
+<rect x="460.0" y="295.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="496.8" y="313.0" font-size="11.5" text-anchor="middle" fill="#19231f">9</text>
+</g>
+<g>
+<rect x="535.7" y="295.0" width="73.7" height="28" rx="4" fill="#5fae88"/>
+<text x="572.5" y="313.0" font-size="11.5" text-anchor="middle" fill="#19231f">16</text>
+</g>
+<g>
+<rect x="611.3" y="295.0" width="73.7" height="28" rx="4" fill="#2e8661"/>
+<text x="648.2" y="313.0" font-size="11.5" text-anchor="middle" fill="#ffffff">36</text>
+</g>
+<text x="24" y="343.0" font-size="12.5" fill="#19231f">AI for science</text>
+<text x="736" y="343.0" font-size="12.5" font-weight="650" text-anchor="end" fill="#19231f">45</text>
+<g>
+<rect x="233.0" y="325.0" width="73.7" height="28" rx="4" fill="#eef6f1"/>
+</g>
+<g>
+<rect x="308.7" y="325.0" width="73.7" height="28" rx="4" fill="#eef6f1"/>
+</g>
+<g>
+<rect x="384.3" y="325.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="421.2" y="343.0" font-size="11.5" text-anchor="middle" fill="#19231f">2</text>
+</g>
+<g>
+<rect x="460.0" y="325.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="496.8" y="343.0" font-size="11.5" text-anchor="middle" fill="#19231f">5</text>
+</g>
+<g>
+<rect x="535.7" y="325.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="572.5" y="343.0" font-size="11.5" text-anchor="middle" fill="#19231f">11</text>
+</g>
+<g>
+<rect x="611.3" y="325.0" width="73.7" height="28" rx="4" fill="#5fae88"/>
+<text x="648.2" y="343.0" font-size="11.5" text-anchor="middle" fill="#19231f">27</text>
+</g>
+<text x="24" y="373.0" font-size="12.5" fill="#19231f">Multimodal &amp; generative media</text>
+<text x="736" y="373.0" font-size="12.5" font-weight="650" text-anchor="end" fill="#19231f">28</text>
+<g>
+<rect x="233.0" y="355.0" width="73.7" height="28" rx="4" fill="#eef6f1"/>
+</g>
+<g>
+<rect x="308.7" y="355.0" width="73.7" height="28" rx="4" fill="#eef6f1"/>
+</g>
+<g>
+<rect x="384.3" y="355.0" width="73.7" height="28" rx="4" fill="#cfe7da"/>
+<text x="421.2" y="373.0" font-size="11.5" text-anchor="middle" fill="#19231f">1</text>
+</g>
+<g>
+<rect x="460.0" y="355.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="496.8" y="373.0" font-size="11.5" text-anchor="middle" fill="#19231f">7</text>
+</g>
+<g>
+<rect x="535.7" y="355.0" width="73.7" height="28" rx="4" fill="#9fd0b6"/>
+<text x="572.5" y="373.0" font-size="11.5" text-anchor="middle" fill="#19231f">5</text>
+</g>
+<g>
+<rect x="611.3" y="355.0" width="73.7" height="28" rx="4" fill="#5fae88"/>
+<text x="648.2" y="373.0" font-size="11.5" text-anchor="middle" fill="#19231f">15</text>
+</g>
+</svg>

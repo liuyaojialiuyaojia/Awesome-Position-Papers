@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to write a strong ML position paper (ICML / NeurIPS) · Awesome Position Papers</title>
+  <meta name="description" content="How to write a machine learning position paper for the ICML or NeurIPS position track: four argument moves with examples, ten exemplars and the field&#x27;s main theses, drawn from 807 AI/ML position papers.">
+  <link rel="canonical" href="https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/how-to-write-a-position-paper.html">
+  <meta name="theme-color" content="#f6f7f4">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Awesome Position Papers">
+  <meta property="og:title" content="How to write a strong ML position paper (ICML / NeurIPS) · Awesome Position Papers">
+  <meta property="og:description" content="How to write a machine learning position paper for the ICML or NeurIPS position track: four argument moves with examples, ten exemplars and the field&#x27;s main theses, drawn from 807 AI/ML position papers.">
+  <meta property="og:url" content="https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/how-to-write-a-position-paper.html">
+  <meta property="og:image" content="https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/og.png">
+  <meta property="og:image:width" content="2560">
+  <meta property="og:image:height" content="1280">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to write a strong ML position paper (ICML / NeurIPS) · Awesome Position Papers">
+  <meta name="twitter:description" content="How to write a machine learning position paper for the ICML or NeurIPS position track: four argument moves with examples, ten exemplars and the field&#x27;s main theses, drawn from 807 AI/ML position papers.">
+  <meta name="twitter:image" content="https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23196149'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' text-anchor='middle' fill='white'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=c4c682a9">
+  <script>(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("position-papers-theme"); } catch (error) {}
+  var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.dataset.theme = saved === "light" || saved === "dark" ? saved : (dark ? "dark" : "light");
+}());</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">P</span><span class="brand-extra">Awesome </span>Position Papers</a>
+      <nav class="nav" aria-label="Sections"><a href="index.html#browse">Papers</a><a href="index.html#trends">Trends</a><a href="debates.html">Debates</a><a href="how-to-write-a-position-paper.html" aria-current="page">How to write one</a></nav>
+      <div class="header-actions">
+        <a class="btn" href="https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers" aria-label="Star on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="btn-label">Star on GitHub</span></a>
+        <button class="btn" id="theme-button" type="button">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="narrow prose">
+    <section class="page-hero">
+      <p class="kicker">Writing guide</p>
+      <h1>How to write a strong ML position paper</h1>
+      <p class="lede">Lessons from 807 AI/ML position papers. Most are agenda roadmaps ("field Y should adopt X"), and the title already gives away the claim. The ones worth reading in full usually make one of four argumentative moves.</p>
+    </section>
+
+    <h2>Four moves that make a position paper worth reading</h2>
+    <div class="move card"><h3><span class="move-n">1.</span>Split a concept</h3><p>Show one term covers several claims, then sort the literature by which one it supports.</p><ul><li><a href="https://arxiv.org/abs/2503.03150">Model Collapse Does Not Mean What You Think</a> <span class="muted">(arXiv-only 2025)</span></li><li><a href="https://icml.cc/virtual/2026/poster/67186">`AI Alignment&#x27; Encompasses Competing Technical Priorities</a> <span class="muted">(ICML 2026)</span></li></ul></div><div class="move card"><h3><span class="move-n">2.</span>Import a mature framework</h3><p>Bring a field that already solved the problem: psychometrics, social choice, OAuth, due-process law, security disclosure, the IPCC.</p><ul><li><a href="https://icml.cc/virtual/2025/poster/40146">AI Evaluation Should Learn from How We Test Humans</a> <span class="muted">(ICML 2025)</span></li><li><a href="https://icml.cc/virtual/2024/poster/32763">Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback</a> <span class="muted">(ICML 2024)</span></li><li><a href="https://icml.cc/virtual/2025/poster/40173">AI Agents Need Authenticated Delegation</a> <span class="muted">(ICML 2025)</span></li><li><a href="https://neurips.cc/virtual/2025/poster/121933">NeurIPS should lead scientific consensus on AI policy</a> <span class="muted">(NeurIPS 2025)</span></li></ul></div><div class="move card"><h3><span class="move-n">3.</span>Audit the literature at scale</h3><p>Count what hundreds of papers actually do (607 XAI user studies, 1,322 privacy papers, overlap reporting in 30 models).</p><ul><li><a href="https://icml.cc/virtual/2025/poster/40169">Explainable AI Cannot Advance Without Better User Studies</a> <span class="muted">(ICML 2025)</span></li><li><a href="https://arxiv.org/abs/2510.01645">Privacy Is Not Just Memorization!</a> <span class="muted">(arXiv-only 2025)</span></li><li><a href="https://icml.cc/virtual/2025/poster/40154">Language model developers should report train-test overlap</a> <span class="muted">(ICML 2025)</span></li></ul></div><div class="move card"><h3><span class="move-n">4.</span>A minimal model or counterexample</h3><p>One small formal result that breaks the default: CLT error bars on small benchmarks, a rebound-effect game, strategic test-takers.</p><ul><li><a href="https://icml.cc/virtual/2025/poster/40132">Don&#x27;t Use the CLT in LLM Evals With Fewer Than a Few Hundred Datapoints</a> <span class="muted">(ICML 2025)</span></li><li><a href="https://neurips.cc/virtual/2026/poster/140025">AI Efficiency Gains Must Be Quantitatively Evaluated Against Rebound Effects</a> <span class="muted">(NeurIPS 2026)</span></li><li><a href="https://neurips.cc/virtual/2025/poster/121943">AI Testing Should Account for Sophisticated Strategic Behaviour</a> <span class="muted">(NeurIPS 2025)</span></li></ul></div>
+
+    <h2>Read these ten first</h2>
+    <p class="muted">One paper per big idea above, plus two that set the terms of the open-model and AGI debates.</p>
+    <ol class="plain-list"><li><a href="https://icml.cc/virtual/2026/poster/67220">AI Evaluations Should be Grounded on a Theory of Capability</a> <span class="muted">(ICML 2026)</span><br><span class="muted">Turns benchmark scores into explicit inferences and shows empirically how evaluator assumptions can change conclusions.</span></li><li><a href="https://arxiv.org/abs/2503.03150">Model Collapse Does Not Mean What You Think</a> <span class="muted">(arXiv-only 2025)</span><br><span class="muted">Disentangles eight meanings of model collapse and reweights the literature by how closely its assumptions match real conditions.</span></li><li><a href="https://icml.cc/virtual/2024/poster/33965">LLMs Can’t Plan, But Can Help Planning in LLM-Modulo Frameworks</a> <span class="muted">(ICML 2024)</span><br><span class="muted">Recasts LLMs as approximate knowledge sources inside verifier-guided planning rather than autonomous planners.</span></li><li><a href="https://icml.cc/virtual/2025/poster/40173">AI Agents Need Authenticated Delegation</a> <span class="muted">(ICML 2025)</span><br><span class="muted">Connects agent permissions to OAuth and OpenID Connect, offering an implementable path to scoped, auditable delegation.</span></li><li><a href="https://icml.cc/virtual/2024/poster/35501">A Safe Harbor for AI Evaluation and Red Teaming</a> <span class="muted">(ICML 2024)</span><br><span class="muted">Generative-AI developers should provide legal and technical safe harbors protecting independent public-interest evaluation and red teaming.</span></li><li><a href="https://icml.cc/virtual/2026/poster/67112">AI Evaluation Should Work With Humans</a> <span class="muted">(ICML 2026)</span><br><span class="muted">AI evaluation should measure human–AI team performance rather than autonomous replacement, encouraging systems that complement human capabilities.</span></li><li><a href="https://icml.cc/virtual/2025/poster/40107">Humanity Faces Existential Risk from Gradual Disempowerment</a> <span class="muted">(ICML 2025)</span><br><span class="muted">Develops a systemic alternative to takeover scenarios: incremental automation can mutually reinforce economic, cultural, and political disempowerment.</span></li><li><a href="https://icml.cc/virtual/2024/poster/33903">Will we run out of data? Limits of LLM scaling based on human-generated data</a> <span class="muted">(ICML 2024)</span><br><span class="muted">Quantifies the finite stock of public human text and frames synthetic data, transfer, and efficiency as responses to scaling limits.</span></li><li><a href="https://icml.cc/virtual/2024/poster/35479">On the Societal Impact of Open Foundation Models</a> <span class="muted">(ICML 2024)</span><br><span class="muted">Supplies a marginal-risk framework that separates open models&#x27; added misuse risk from risks already present in existing technologies.</span></li><li><a href="https://icml.cc/virtual/2025/poster/40183">Stop treating `AGI&#x27; as the north-star goal of AI research</a> <span class="muted">(ICML 2025)</span><br><span class="muted">Names six traps in AGI-centered research and replaces a contested singular goal with specificity, pluralism, and inclusion.</span></li></ol>
+
+    <h2>What the field already argues</h2>
+    <p class="muted">Before you write, check whether your claim is one of these. Each is a cross-cutting thesis of the 2024–2026 position tracks; a new paper should extend, split or contest one rather than restate it.</p>
+    <div class="thesis card"><b>Measurement validity is the field&#x27;s main bottleneck.</b><p>The most common move across topics is the same question asked of different numbers: does this benchmark score, LLM-judge rating, attack success rate, RLVR gain or simulation result measure the construct the paper claims? The proposed fixes are imported, not invented: psychometrics, social-science measurement theory and small-sample statistics.</p></div><div class="thesis card"><b>Many disputes are definitional: split the overloaded word first.</b><p>AGI, reasoning traces, alignment, model collapse, unlearning, privacy, sycophancy and emergence each have a paper showing that one word hides several claims with different evidence. Once the senses are separated, much of the disagreement turns into separate, answerable questions.</p></div><div class="thesis card"><b>Scale is treated as necessary but not sufficient.</b><p>Domain papers (biology, time series, robotics, planning, memory) mostly argue for structure over bigger generic models: verifiers, explicit memory, domain priors, specialist ensembles. The strongest pro-scale entries argue about scale&#x27;s limits (finite human data) or its goal (open-ended discovery), not that scale alone suffices.</p></div><div class="thesis card"><b>Agent safety is a property of the system, not the model.</b><p>Agent papers converge on treating the LLM as an untrusted component and putting guarantees in what surrounds it: scoped delegation, harness design, interaction topology between agents, and runtime interrupt and override. A safe model inside a safe harness can still make an unsafe agent.</p></div><div class="thesis card"><b>Governance is blocked on access, not on principles.</b><p>The recurring concrete ask is access for people outside labs: legal safe harbors for evaluators, third-party flaw disclosure, model access as its own policy question, mechanistic rather than behavioral access, and small analogue models. A second current warns that technical fixes such as unlearning and watermarking are being oversold as compliance.</p></div><div class="thesis card"><b>Optimize for the human in the loop, not for autonomy.</b><p>A growing group of papers moves the objective from what the model does alone to what people end up with: evaluate human–AI teams, count the overseer&#x27;s cognitive cost, keep a floor of human comprehension, optimize long-term well-being instead of approval, and aggregate plural values explicitly.</p></div><div class="thesis card"><b>ML&#x27;s own scientific process needs repair.</b><p>Peer review, publication and replication are now a full topic: refutation tracks, negative results, labelling work as exploratory rather than confirmatory, attested numbers, preregistration for agent experiments, and an open split over whether LLMs should assist reviewing yet.</p></div><div class="thesis card"><b>The resource ledger is being redone.</b><p>Public human text is finite, data producers ask for compensation and provenance, and efficiency gains can raise total energy use through rebound. The common request is accounting: report joules per token, lifecycle cost and data lineage, not only accuracy.</p></div>
+
+    <h2>Where position papers are published</h2>
+    <p class="muted">Counts in this collection. ICML has run a dedicated position paper track since 2024 and NeurIPS since 2025; elsewhere position papers go through the main track, a journal, or arXiv.</p>
+    <div class="card" style="padding:6px 16px"><table class="venue-table"><thead><tr><th>Venue</th><th>Years</th><th style="text-align:right">Papers</th></tr></thead><tbody><tr><td>ICML position paper track</td><td>2024, 2025, 2026</td><td class='n'>365</td></tr><tr><td>NeurIPS position paper track</td><td>2025, 2026</td><td class='n'>181</td></tr><tr><td>arXiv-only</td><td>2021, 2022, 2023, 2024, 2025, 2026</td><td class='n'>118</td></tr><tr><td>AIES</td><td>2023, 2024, 2025, 2026</td><td class='n'>34</td></tr><tr><td>FAccT</td><td>2021, 2023, 2024, 2025, 2026</td><td class='n'>26</td></tr><tr><td>ACL</td><td>2023, 2024, 2025, 2026</td><td class='n'>18</td></tr><tr><td>EMNLP Findings</td><td>2023, 2024, 2025, 2026</td><td class='n'>16</td></tr><tr><td>ACL Findings</td><td>2023, 2024, 2025, 2026</td><td class='n'>10</td></tr><tr><td>EMNLP</td><td>2023, 2024, 2025, 2026</td><td class='n'>8</td></tr><tr><td>TMLR</td><td>2023, 2024, 2025, 2026</td><td class='n'>7</td></tr></tbody></table></div>
+
+    <div class="callout card"><p>See how 807 position papers argue, by topic.</p><a class="btn btn-primary" href="index.html#topics">Browse by topic</a></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p><strong>Awesome Position Papers</strong>: a curated, data-backed list of AI/ML position papers.</p>
+        <p>Data and text: CC BY 4.0. Papers remain their authors’ work. Stances and topics are abstract-level drafts; <a href="https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/blob/main/CONTRIBUTING.md">corrections welcome</a>.</p>
+      </div>
+      <div class="footer-links"><a href="topics/models-reasoning-theory.html">Models, reasoning &amp; theory</a><a href="topics/people-society.html">People &amp; society</a><a href="topics/evaluation-benchmarks.html">Evaluation &amp; benchmarks</a><a href="topics/data-compute.html">Data &amp; compute</a><a href="topics/safety-alignment.html">Safety &amp; alignment</a><a href="topics/governance-policy.html">Governance &amp; policy</a><a href="topics/research-open-science.html">Research &amp; open science</a><a href="topics/agents-autonomy.html">Agents &amp; autonomy</a><a href="topics/ai-for-science.html">AI for science</a><a href="topics/multimodal-generative-media.html">Multimodal &amp; generative media</a><a href="debates.html">Debates</a><a href="how-to-write-a-position-paper.html">How to write a position paper</a><a href="https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers">GitHub</a><a href="https://raw.githubusercontent.com/liuyaojialiuyaojia/Awesome-Position-Papers/main/data/papers.csv">Data (CSV)</a></div>
+    </div>
+  </footer>
+  <script>(function () {
+  var button = document.getElementById("theme-button");
+  function sync() {
+    var dark = document.documentElement.dataset.theme === "dark";
+    button.textContent = dark ? "Light" : "Dark";
+    button.setAttribute("aria-label", "Switch to " + (dark ? "light" : "dark") + " theme");
+    document.querySelector('meta[name="theme-color"]').content = dark ? "#111713" : "#f6f7f4";
+  }
+  button.addEventListener("click", function () {
+    var theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem("position-papers-theme", theme); } catch (error) {}
+    sync();
+  });
+  sync();
+}());</script>
+</body>
+</html>

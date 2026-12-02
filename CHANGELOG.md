@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-02 — Charts, site redesign, discoverability
+
+- README: a banner (`assets/banner.png`, also the social card `docs/og.png`) and three SVG charts with light and dark versions (`assets/{growth,critical,topics}{,-dark}.svg`): papers per year by source, the share of titles that push back, and topic × year. `scripts/viz.py` draws them once for both the README and the site; the palette passes a colour-blindness check in both modes. The old PNG chart and the matplotlib dependency are gone.
+- README intro names the sources and topics people search for (LLMs, AI safety & alignment, agents, evaluation, governance), links English ↔ 中文, and renames "How strong position papers argue" to "How to write a strong position paper".
+- Website rebuilt as static pages that search engines can read: an index with interactive trends (hover for numbers, click a bar or cell to filter the list), most-cited papers, topic cards and the paper browser; one page per topic (`docs/topics/`); a debates page with sides shown head to head; and a writing guide (`how-to-write-a-position-paper.html`). Each paper card can copy BibTeX; filters live in the URL so a filtered view can be shared.
+- SEO: per-page titles and descriptions, canonical URLs, Open Graph / Twitter cards, schema.org `Dataset` markup and `docs/sitemap.xml`.
+- `scripts/build_banner.py` renders the banner with headless Chrome; `update_all.sh` runs it after `build_site.py`.
+
 ## 2026-12-01 — Wider sources, shorter reading path
 
 - Added a synthesis layer (`data/curated/synthesis.yaml`): eight cross-cutting theses distilled from every curated stance, a ten-paper starter list, and four argument moves that separate strong position papers from agenda roadmaps. Every claim links the papers that make it; `build_readme.py` fails on unknown ids.

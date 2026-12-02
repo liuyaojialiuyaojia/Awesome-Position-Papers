@@ -3,474 +3,742 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Search and compare AI/ML position papers by topic, venue, and year.">
+  <title>Awesome Position Papers: 807 AI/ML position papers (ICML, NeurIPS, arXiv)</title>
+  <meta name="description" content="A curated, searchable list of 807 AI and machine learning position papers from the ICML and NeurIPS position tracks, arXiv and more: LLMs, AI safety and alignment, agents, evaluation, governance. With trends, debates and essential reads.">
+  <link rel="canonical" href="https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/">
   <meta name="theme-color" content="#f6f7f4">
-  <title>Awesome Position Papers</title>
-  <script>
-    (function () {
-      var saved = null;
-      try { saved = localStorage.getItem("position-papers-theme"); } catch (error) {}
-      var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-      document.documentElement.dataset.theme = saved === "light" || saved === "dark" ? saved : (dark ? "dark" : "light");
-    }());
-  </script>
-  <style>
-    :root {
-      color-scheme: light;
-      --bg: #f6f7f4;
-      --surface: #ffffff;
-      --ink: #19231f;
-      --muted: #59665f;
-      --line: #dce2dd;
-      --accent: #196149;
-      --accent-soft: #e5f1eb;
-      --on-accent: #ffffff;
-      --shadow: 0 8px 28px rgba(25, 35, 31, 0.05);
-    }
-    :root[data-theme="dark"] {
-      color-scheme: dark;
-      --bg: #111713;
-      --surface: #18201b;
-      --ink: #edf3ef;
-      --muted: #abb8b0;
-      --line: #334139;
-      --accent: #8dd3b3;
-      --accent-soft: #223c30;
-      --on-accent: #10251b;
-      --shadow: none;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
-    button, input, select { font: inherit; }
-    button, summary, select { cursor: pointer; }
-    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-    a:hover { text-decoration-thickness: 2px; }
-    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
-      outline: 3px solid var(--accent);
-      outline-offset: 3px;
-    }
-    [hidden] { display: none !important; }
-    .container { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
-    .sr-only {
-      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
-    }
-    .skip-link { position: fixed; top: 8px; left: 8px; z-index: 10; padding: 10px 14px; background: var(--surface); transform: translateY(-150%); }
-    .skip-link:focus { transform: translateY(0); }
-    .site-header { border-bottom: 1px solid var(--line); background: var(--surface); }
-    .header-inner { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .brand { color: var(--ink); font-weight: 750; text-decoration: none; letter-spacing: -0.02em; }
-    .header-actions, .view-nav { display: flex; align-items: center; gap: 8px; }
-    .view-nav { padding: 4px; border: 1px solid var(--line); border-radius: 12px; }
-    .view-button, .theme-button, .clear-button, .more-button {
-      min-height: 40px; border: 1px solid transparent; border-radius: 8px; padding: 7px 13px;
-      background: transparent; color: var(--muted); font-weight: 650;
-    }
-    .view-button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); }
-    .theme-button, .clear-button { border-color: var(--line); }
-    .theme-button:hover, .clear-button:hover, .view-button:hover { color: var(--accent); }
-    .hero { max-width: 790px; padding: 58px 0 34px; }
-    .kicker { margin: 0 0 12px; color: var(--accent); font-size: 0.78rem; font-weight: 750; letter-spacing: 0.12em; text-transform: uppercase; }
-    h1 { margin: 0; font-size: clamp(2.25rem, 6vw, 4rem); line-height: 1.06; letter-spacing: -0.045em; }
-    .lede { max-width: 690px; margin: 20px 0 0; color: var(--muted); font-size: 1.08rem; }
-    .key-numbers { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 24px 0 0; padding: 0; list-style: none; font-size: 0.94rem; font-weight: 650; }
-    .controls { padding: 22px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow); }
-    .control-top { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 16px; }
-    .control-label { display: block; margin-bottom: 7px; font-size: 0.83rem; font-weight: 700; }
-    .search-input, .sort-select {
-      width: 100%; min-height: 46px; border: 1px solid var(--line); border-radius: 10px;
-      padding: 10px 12px; background: var(--bg); color: var(--ink);
-    }
-    .search-input::placeholder { color: var(--muted); opacity: 0.85; }
-    .filter-groups { display: grid; gap: 16px; margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
-    fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
-    legend { margin-bottom: 8px; padding: 0; color: var(--muted); font-size: 0.78rem; font-weight: 750; text-transform: uppercase; letter-spacing: 0.06em; }
-    .chips { display: flex; flex-wrap: wrap; gap: 7px; }
-    .chip {
-      min-height: 36px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px;
-      background: transparent; color: var(--muted); font-size: 0.86rem;
-    }
-    .chip:hover { border-color: var(--accent); color: var(--accent); }
-    .chip[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--on-accent); font-weight: 650; }
-    .filter-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 18px; }
-    .essential-control { display: inline-flex; align-items: center; gap: 9px; min-height: 40px; font-size: 0.9rem; font-weight: 650; cursor: pointer; }
-    .essential-control input { width: 18px; height: 18px; margin: 0; accent-color: var(--accent); }
-    .clear-button { min-height: 36px; padding-block: 5px; font-size: 0.84rem; }
-    .results-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 26px 0 14px; }
-    .result-count { margin: 0; font-weight: 700; }
-    .draft-note { margin: 0; color: var(--muted); font-size: 0.82rem; }
-    .paper-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-    .paper-card { min-width: 0; padding: 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
-    .paper-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-bottom: 12px; color: var(--muted); font-size: 0.79rem; }
-    .topic-label { color: var(--accent); font-weight: 700; }
-    .essential-badge { padding: 2px 7px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 750; }
-    .paper-card h2 { margin: 0; font-size: 1.08rem; line-height: 1.4; letter-spacing: -0.012em; overflow-wrap: anywhere; }
-    .paper-card h2 a { color: var(--ink); text-decoration-color: var(--line); }
-    .paper-card h2 a:hover { color: var(--accent); text-decoration-color: var(--accent); }
-    .stance { margin: 13px 0 0; }
-    .why { margin: 13px 0 0; padding-left: 11px; border-left: 3px solid var(--accent); color: var(--muted); font-size: 0.88rem; }
-    .abstract-details { margin-top: 16px; padding-top: 5px; border-top: 1px solid var(--line); }
-    .abstract-details summary { min-height: 40px; display: flex; align-items: center; color: var(--accent); font-size: 0.87rem; font-weight: 700; }
-    .abstract { margin: 2px 0 5px; color: var(--muted); font-size: 0.91rem; line-height: 1.65; }
-    .more-wrap { display: flex; justify-content: center; margin: 26px 0 0; }
-    .more-button { min-height: 44px; border-color: var(--accent); color: var(--accent); }
-    .more-button:hover { background: var(--accent-soft); }
-    .empty-state { margin-top: 20px; padding: 36px 22px; border: 1px dashed var(--line); border-radius: 14px; text-align: center; }
-    .empty-state h2 { margin: 0 0 8px; font-size: 1.15rem; }
-    .empty-state p { margin: 0; color: var(--muted); }
-    .section-heading { margin: 50px 0 22px; }
-    .section-heading h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -0.03em; }
-    .section-heading p { max-width: 700px; margin: 10px 0 0; color: var(--muted); }
-    .debate-list { display: grid; gap: 20px; }
-    .debate-card { padding: 26px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
-    .debate-card h2 { margin: 0; font-size: 1.3rem; line-height: 1.35; letter-spacing: -0.02em; }
-    .debate-context { margin: 10px 0 20px; color: var(--muted); }
-    .sides { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
-    .side { min-width: 0; padding: 18px; border-radius: 12px; background: var(--bg); }
-    .side h3 { margin: 0 0 10px; font-size: 0.98rem; line-height: 1.4; overflow-wrap: anywhere; }
-    .side h3 a { color: var(--ink); }
-    .side p { margin: 0; color: var(--muted); font-size: 0.91rem; }
-    .side .side-meta { margin-bottom: 7px; color: var(--accent); font-size: 0.76rem; font-weight: 700; }
-    .load-error { color: var(--ink); }
-    .site-footer { margin-top: 64px; padding: 26px 0 34px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.82rem; }
-    .footer-inner { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
-    @media (max-width: 720px) {
-      .container { width: min(100% - 28px, 1120px); }
-      .header-inner { min-height: 66px; gap: 10px; }
-      .brand { white-space: nowrap; font-size: 0.92rem; }
-      .brand-extra { display: none; }
-      .header-actions { gap: 6px; }
-      .view-button, .theme-button { padding-inline: 9px; font-size: 0.85rem; }
-      .hero { padding: 38px 0 26px; }
-      .control-top, .paper-list { grid-template-columns: 1fr; }
-      .controls { padding: 16px; }
-      .results-bar { align-items: flex-start; flex-direction: column; gap: 3px; }
-      .debate-card { padding: 20px; }
-      .sides { grid-template-columns: 1fr; }
-      .filter-footer { align-items: flex-start; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition: none !important; }
-    }
-  </style>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Awesome Position Papers">
+  <meta property="og:title" content="Awesome Position Papers: 807 AI/ML position papers (ICML, NeurIPS, arXiv)">
+  <meta property="og:description" content="A curated, searchable list of 807 AI and machine learning position papers from the ICML and NeurIPS position tracks, arXiv and more: LLMs, AI safety and alignment, agents, evaluation, governance. With trends, debates and essential reads.">
+  <meta property="og:url" content="https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/">
+  <meta property="og:image" content="https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/og.png">
+  <meta property="og:image:width" content="2560">
+  <meta property="og:image:height" content="1280">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Awesome Position Papers: 807 AI/ML position papers (ICML, NeurIPS, arXiv)">
+  <meta name="twitter:description" content="A curated, searchable list of 807 AI and machine learning position papers from the ICML and NeurIPS position tracks, arXiv and more: LLMs, AI safety and alignment, agents, evaluation, governance. With trends, debates and essential reads.">
+  <meta name="twitter:image" content="https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23196149'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' text-anchor='middle' fill='white'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=c4c682a9">
+  <script>(function () {
+  var saved = null;
+  try { saved = localStorage.getItem("position-papers-theme"); } catch (error) {}
+  var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.dataset.theme = saved === "light" || saved === "dark" ? saved : (dark ? "dark" : "light");
+}());</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Awesome Position Papers", "alternateName": "A data-backed map of AI/ML position papers", "description": "A curated dataset of 807 AI and machine learning position papers (2021–2026) from the ICML and NeurIPS position paper tracks, arXiv, ACL, FAccT, AIES and landmark lab reports, with topics, one-line stances, essential reads, debates and OpenAlex citation counts.", "url": "https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/", "sameAs": "https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers", "keywords": ["position paper", "AI", "machine learning", "LLM", "AI safety", "AI alignment", "AI governance", "AI agents", "evaluation", "ICML", "NeurIPS", "awesome list"], "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "Zhichao Liu"}, "temporalCoverage": "2021/2026", "dateModified": "2026-12-02", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/liuyaojialiuyaojia/Awesome-Position-Papers/main/data/papers.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/papers.json"}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="./"><span class="brand-extra">Awesome </span>Position Papers</a>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">P</span><span class="brand-extra">Awesome </span>Position Papers</a>
+      <nav class="nav" aria-label="Sections"><a href="index.html#browse" aria-current="page">Papers</a><a href="index.html#trends">Trends</a><a href="debates.html">Debates</a><a href="how-to-write-a-position-paper.html">How to write one</a></nav>
       <div class="header-actions">
-        <nav class="view-nav" aria-label="Views">
-          <button class="view-button" id="papers-view-button" type="button" aria-pressed="true" aria-controls="papers-view">Papers</button>
-          <button class="view-button" id="debates-view-button" type="button" aria-pressed="false" aria-controls="debates-view">Debates</button>
-        </nav>
-        <button class="theme-button" id="theme-button" type="button">Theme</button>
+        <a class="btn" href="https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers" aria-label="Star on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span class="btn-label">Star on GitHub</span></a>
+        <button class="btn" id="theme-button" type="button">Dark</button>
       </div>
     </div>
   </header>
 
-  <main class="container" id="main">
-    <section class="hero" aria-labelledby="page-title">
-      <p class="kicker">A curated map of AI/ML position papers</p>
-      <h1 id="page-title">Position papers, mapped.</h1>
-      <p class="lede">Find papers that argue what the field should believe, measure, build, or regulate. Start with the essential reads, or compare opposing answers in the debate map.</p>
-      <ul class="key-numbers" aria-label="Collection summary">
-        <li>807 papers</li>
-        <li>40 essential reads</li>
-        <li>10 debates</li>
-      </ul>
-    </section>
-
-    <section id="papers-view" aria-labelledby="papers-heading">
-      <h2 class="sr-only" id="papers-heading">Paper browser</h2>
-      <div class="controls" aria-label="Search and filter papers">
-        <div class="control-top">
-          <div>
-            <label class="control-label" for="search">Search</label>
-            <input class="search-input" id="search" type="search" placeholder="Title, stance, author, or topic" autocomplete="off">
+  <main id="main">
+    <div class="container">
+      <section class="hero" aria-labelledby="page-title">
+        <div>
+          <p class="kicker">Awesome list · AI / ML position papers</p>
+          <h1 id="page-title">Position papers, mapped.</h1>
+          <p class="lede">807 papers that argue what AI should believe, measure, build, or regulate: the ICML and NeurIPS position tracks, arXiv, ACL, FAccT, AIES and landmark lab reports. Search them, see where the field is heading, or start with the essentials.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#browse">Browse all 807 papers</a>
+            <a class="btn" href="#browse" data-essential-link>Start with 40 essentials</a>
+            <a class="btn" href="how-to-write-a-position-paper.html">How to write one</a>
           </div>
-          <div>
-            <label class="control-label" for="sort">Sort by</label>
-            <select class="sort-select" id="sort">
-              <option value="newest">Year: newest first</option>
-              <option value="oldest">Year: oldest first</option>
-              <option value="citations">Citations: most first</option>
-            </select>
+          <ul class="venues" aria-label="Sources"><li>ICML</li><li>NeurIPS</li><li>AIES</li><li>FAccT</li><li>ACL</li><li>EMNLP Findings</li><li>ACL Findings</li><li>EMNLP</li><li>TMLR</li><li>arXiv</li></ul>
+        </div>
+        <ul class="stat-grid" aria-label="Collection summary">
+          <li><b>807</b><span>papers, 2021–2026</span></li>
+          <li><b>10</b><span>topics</span></li>
+          <li><b>10</b><span><a href="debates.html">debates</a>, side by side</span></li>
+          <li class="stat-accent"><b>25%</b><span>of 2026 titles push back</span></li>
+        </ul>
+      </section>
+
+      <section class="section" id="trends" aria-labelledby="trends-heading">
+        <div class="section-head"><div>
+          <h2 id="trends-heading">Where the field is heading</h2>
+          <p>Hover for numbers; click a bar or a cell to list those papers.</p>
+        </div></div>
+        <div class="chart-grid">
+          <div class="card chart-card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img" aria-labelledby="growth-t growth-d" class="chart growth" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif">
+<title id="growth-t">Position papers per year, by source</title><desc id="growth-d">Stacked bars: 2021: 7; 2022: 7; 2023: 40; 2024: 114; 2025: 194; 2026: 445</desc>
+<rect width="760" height="360" rx="14" fill="var(--surface)"/>
+<text x="24" y="38" font-size="17" font-weight="700" fill="var(--ink)">Position papers per year</text>
+<text x="24" y="60" font-size="12.5" fill="var(--muted)">Dedicated position tracks (ICML from 2024, NeurIPS from 2025) turned a genre into a pipeline.</text>
+<rect x="24" y="72" width="10" height="10" rx="2" fill="var(--series-1)"/>
+<text x="39" y="81" font-size="11.5" fill="var(--muted)">ICML position track</text>
+<rect x="172.89999999999998" y="72" width="10" height="10" rx="2" fill="var(--series-2)"/>
+<text x="187.89999999999998" y="81" font-size="11.5" fill="var(--muted)">NeurIPS position track</text>
+<rect x="340.09999999999997" y="72" width="10" height="10" rx="2" fill="var(--series-3)"/>
+<text x="355.09999999999997" y="81" font-size="11.5" fill="var(--muted)">arXiv “Position:” papers</text>
+<rect x="519.5" y="72" width="10" height="10" rx="2" fill="var(--series-4)"/>
+<text x="534.5" y="81" font-size="11.5" fill="var(--muted)">Other venues &amp; lab reports</text>
+<line x1="46" x2="742" y1="320.0" y2="320.0" stroke="var(--axis)" stroke-width="1"/>
+<text x="38" y="324.0" font-size="11" text-anchor="end" fill="var(--muted)">0</text>
+<line x1="46" x2="742" y1="274.4" y2="274.4" stroke="var(--grid)" stroke-width="1"/>
+<text x="38" y="278.4" font-size="11" text-anchor="end" fill="var(--muted)">100</text>
+<line x1="46" x2="742" y1="228.8" y2="228.8" stroke="var(--grid)" stroke-width="1"/>
+<text x="38" y="232.8" font-size="11" text-anchor="end" fill="var(--muted)">200</text>
+<line x1="46" x2="742" y1="183.2" y2="183.2" stroke="var(--grid)" stroke-width="1"/>
+<text x="38" y="187.2" font-size="11" text-anchor="end" fill="var(--muted)">300</text>
+<line x1="46" x2="742" y1="137.6" y2="137.6" stroke="var(--grid)" stroke-width="1"/>
+<text x="38" y="141.6" font-size="11" text-anchor="end" fill="var(--muted)">400</text>
+<line x1="46" x2="742" y1="92.0" y2="92.0" stroke="var(--grid)" stroke-width="1"/>
+<text x="38" y="96.0" font-size="11" text-anchor="end" fill="var(--muted)">500</text>
+<g class="mark" tabindex="0" data-year="2021" data-tip="2021: 7 papers — Other venues &amp; lab reports 7">
+<path d="M72.0,320.0V320.0Q72.0,316.8 75.2,316.8H132.8Q136.0,316.8 136.0,320.0V320.0Z" fill="var(--series-4)"/>
+<rect x="46.0" y="92" width="116.0" height="228" fill="transparent"/>
+</g>
+<text x="104.0" y="309.8" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--ink)">7</text>
+<text x="104.0" y="340.0" font-size="12" text-anchor="middle" fill="var(--muted)">2021</text>
+<g class="mark" tabindex="0" data-year="2022" data-tip="2022: 7 papers — Other venues &amp; lab reports 7">
+<path d="M188.0,320.0V320.0Q188.0,316.8 191.2,316.8H248.8Q252.0,316.8 252.0,320.0V320.0Z" fill="var(--series-4)"/>
+<rect x="162.0" y="92" width="116.0" height="228" fill="transparent"/>
+</g>
+<text x="220.0" y="309.8" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--ink)">7</text>
+<text x="220.0" y="340.0" font-size="12" text-anchor="middle" fill="var(--muted)">2022</text>
+<g class="mark" tabindex="0" data-year="2023" data-tip="2023: 40 papers — arXiv “Position:” papers 1, Other venues &amp; lab reports 39">
+<rect x="304.0" y="319.5" width="64.0" height="0.8" fill="var(--series-3)"/>
+<path d="M304.0,317.5V305.8Q304.0,301.8 308.0,301.8H364.0Q368.0,301.8 368.0,305.8V317.5Z" fill="var(--series-4)"/>
+<rect x="278.0" y="92" width="116.0" height="228" fill="transparent"/>
+</g>
+<text x="336.0" y="294.8" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--ink)">40</text>
+<text x="336.0" y="340.0" font-size="12" text-anchor="middle" fill="var(--muted)">2023</text>
+<g class="mark" tabindex="0" data-year="2024" data-tip="2024: 114 papers — ICML position track 75, arXiv “Position:” papers 9, Other venues &amp; lab reports 30">
+<rect x="420.0" y="285.8" width="64.0" height="34.2" fill="var(--series-1)"/>
+<rect x="420.0" y="281.7" width="64.0" height="2.1" fill="var(--series-3)"/>
+<path d="M420.0,279.7V272.0Q420.0,268.0 424.0,268.0H480.0Q484.0,268.0 484.0,272.0V279.7Z" fill="var(--series-4)"/>
+<rect x="394.0" y="92" width="116.0" height="228" fill="transparent"/>
+</g>
+<text x="452.0" y="261.0" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--ink)">114</text>
+<text x="452.0" y="340.0" font-size="12" text-anchor="middle" fill="var(--muted)">2024</text>
+<g class="mark" tabindex="0" data-year="2025" data-tip="2025: 194 papers — ICML position track 72, NeurIPS position track 40, arXiv “Position:” papers 44, Other venues &amp; lab reports 38">
+<rect x="536.0" y="287.2" width="64.0" height="32.8" fill="var(--series-1)"/>
+<rect x="536.0" y="268.9" width="64.0" height="16.2" fill="var(--series-2)"/>
+<rect x="536.0" y="248.9" width="64.0" height="18.1" fill="var(--series-3)"/>
+<path d="M536.0,246.9V235.5Q536.0,231.5 540.0,231.5H596.0Q600.0,231.5 600.0,235.5V246.9Z" fill="var(--series-4)"/>
+<rect x="510.0" y="92" width="116.0" height="228" fill="transparent"/>
+</g>
+<text x="568.0" y="224.5" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--ink)">194</text>
+<text x="568.0" y="340.0" font-size="12" text-anchor="middle" fill="var(--muted)">2025</text>
+<g class="mark" tabindex="0" data-year="2026" data-tip="2026: 445 papers — ICML position track 213, NeurIPS position track 137, arXiv “Position:” papers 47, Other venues &amp; lab reports 48">
+<rect x="652.0" y="222.9" width="64.0" height="97.1" fill="var(--series-1)"/>
+<rect x="652.0" y="160.4" width="64.0" height="60.5" fill="var(--series-2)"/>
+<rect x="652.0" y="139.0" width="64.0" height="19.4" fill="var(--series-3)"/>
+<path d="M652.0,137.0V121.1Q652.0,117.1 656.0,117.1H712.0Q716.0,117.1 716.0,121.1V137.0Z" fill="var(--series-4)"/>
+<rect x="626.0" y="92" width="116.0" height="228" fill="transparent"/>
+</g>
+<text x="684.0" y="110.1" font-size="12.5" font-weight="700" text-anchor="middle" fill="var(--ink)">445</text>
+<text x="684.0" y="340.0" font-size="12" text-anchor="middle" fill="var(--muted)">2026</text>
+</svg></div>
+          <div class="card chart-card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" width="560" height="250" role="img" aria-labelledby="critical-t critical-d" class="chart critical" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif">
+<title id="critical-t">Share of position-paper titles that push back</title><desc id="critical-d">2024: 8% of 84; 2025: 13% of 156; 2026: 25% of 397</desc>
+<rect width="560" height="250" rx="14" fill="var(--surface)"/>
+<text x="24" y="38" font-size="17" font-weight="700" fill="var(--ink)">The field is turning critical</text>
+<text x="24" y="60" font-size="12.5" fill="var(--muted)">Titles that push back: stop, not, beyond, rethink… (track + arXiv)</text>
+<g class="mark" tabindex="0" data-year="2024" data-tip="2024: 7 of 84 titles push back (8%)">
+<text x="24" y="95.5" font-size="12.5" fill="var(--muted)">2024</text>
+<path d="M76,78.0H185.6Q189.6,78.0 189.6,82.0V100.0Q189.6,104.0 185.6,104.0H76Z" fill="var(--ramp-2)"/>
+<text x="199.6" y="96.0" font-size="14" font-weight="650" fill="var(--ink)">8%<tspan font-size="11.5" font-weight="400" fill="var(--muted)" dx="6">of 84</tspan></text>
+<rect x="24" y="74.0" width="512" height="34.0" fill="transparent"/>
+</g>
+<g class="mark" tabindex="0" data-year="2025" data-tip="2025: 21 of 156 titles push back (13%)">
+<text x="24" y="146.8" font-size="12.5" fill="var(--muted)">2025</text>
+<path d="M76,129.3H255.5Q259.5,129.3 259.5,133.3V151.3Q259.5,155.3 255.5,155.3H76Z" fill="var(--ramp-3)"/>
+<text x="269.5" y="147.3" font-size="14" font-weight="650" fill="var(--ink)">13%<tspan font-size="11.5" font-weight="400" fill="var(--muted)" dx="6">of 156</tspan></text>
+<rect x="24" y="125.3" width="512" height="34.0" fill="transparent"/>
+</g>
+<g class="mark" tabindex="0" data-year="2026" data-tip="2026: 99 of 397 titles push back (25%)">
+<text x="24" y="198.2" font-size="12.5" fill="var(--muted)">2026</text>
+<path d="M76,180.7H412.0Q416.0,180.7 416.0,184.7V202.7Q416.0,206.7 412.0,206.7H76Z" fill="var(--accent)"/>
+<text x="426.0" y="200.7" font-size="20" font-weight="800" fill="var(--ink)">25%<tspan font-size="11.5" font-weight="400" fill="var(--muted)" dx="6">of 397</tspan></text>
+<rect x="24" y="176.7" width="512" height="34.0" fill="transparent"/>
+</g>
+</svg></div>
+          <div class="card chart-card wide"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 406" width="1080" height="406" role="img" aria-labelledby="heatmap-t heatmap-d" class="chart heatmap" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif">
+<title id="heatmap-t">Position papers per topic and year</title><desc id="heatmap-d">Heatmap of paper counts by topic (rows) and year (columns).</desc>
+<rect width="1080" height="406" rx="14" fill="var(--surface)"/>
+<text x="24" y="38" font-size="17" font-weight="700" fill="var(--ink)">What position papers argue about</text>
+<text x="24" y="60" font-size="12.5" fill="var(--muted)">Papers per topic and year; darker = more. Topics sorted by total.</text>
+<text x="296.5" y="76" font-size="11.5" text-anchor="middle" fill="var(--muted)">2021</text>
+<text x="425.5" y="76" font-size="11.5" text-anchor="middle" fill="var(--muted)">2022</text>
+<text x="554.5" y="76" font-size="11.5" text-anchor="middle" fill="var(--muted)">2023</text>
+<text x="683.5" y="76" font-size="11.5" text-anchor="middle" fill="var(--muted)">2024</text>
+<text x="812.5" y="76" font-size="11.5" text-anchor="middle" fill="var(--muted)">2025</text>
+<text x="941.5" y="76" font-size="11.5" text-anchor="middle" fill="var(--muted)">2026</text>
+<text x="1056" y="76" font-size="11.5" text-anchor="end" fill="var(--muted)">Total</text>
+<text x="24" y="103.0" font-size="12.5" fill="var(--ink)">Models, reasoning &amp; theory</text>
+<text x="1056" y="103.0" font-size="12.5" font-weight="650" text-anchor="end" fill="var(--ink)">123</text>
+<g class="mark" tabindex="0" data-topic="Models, reasoning &amp; theory" data-year="2021" data-tip="Models, reasoning &amp; theory, 2021: 2 papers">
+<rect x="233.0" y="85.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="296.5" y="103.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">2</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Models, reasoning &amp; theory" data-year="2022" data-tip="Models, reasoning &amp; theory, 2022: 3 papers">
+<rect x="362.0" y="85.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="425.5" y="103.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">3</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Models, reasoning &amp; theory" data-year="2023" data-tip="Models, reasoning &amp; theory, 2023: 3 papers">
+<rect x="491.0" y="85.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="554.5" y="103.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">3</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Models, reasoning &amp; theory" data-year="2024" data-tip="Models, reasoning &amp; theory, 2024: 21 papers">
+<rect x="620.0" y="85.0" width="127.0" height="28" rx="4" fill="var(--ramp-3)"/>
+<text x="683.5" y="103.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">21</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Models, reasoning &amp; theory" data-year="2025" data-tip="Models, reasoning &amp; theory, 2025: 26 papers">
+<rect x="749.0" y="85.0" width="127.0" height="28" rx="4" fill="var(--ramp-3)"/>
+<text x="812.5" y="103.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">26</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Models, reasoning &amp; theory" data-year="2026" data-tip="Models, reasoning &amp; theory, 2026: 68 papers">
+<rect x="878.0" y="85.0" width="127.0" height="28" rx="4" fill="var(--ramp-5)"/>
+<text x="941.5" y="103.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-hi)">68</text>
+</g>
+<text x="24" y="133.0" font-size="12.5" fill="var(--ink)">People &amp; society</text>
+<text x="1056" y="133.0" font-size="12.5" font-weight="650" text-anchor="end" fill="var(--ink)">122</text>
+<g class="mark" tabindex="0" data-topic="People &amp; society" data-year="2021" data-tip="People &amp; society, 2021: 2 papers">
+<rect x="233.0" y="115.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="296.5" y="133.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">2</text>
+</g>
+<g class="mark" tabindex="0" data-topic="People &amp; society" data-year="2022" data-tip="People &amp; society, 2022: 1 paper">
+<rect x="362.0" y="115.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="425.5" y="133.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">1</text>
+</g>
+<g class="mark" tabindex="0" data-topic="People &amp; society" data-year="2023" data-tip="People &amp; society, 2023: 5 papers">
+<rect x="491.0" y="115.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="554.5" y="133.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">5</text>
+</g>
+<g class="mark" tabindex="0" data-topic="People &amp; society" data-year="2024" data-tip="People &amp; society, 2024: 13 papers">
+<rect x="620.0" y="115.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="683.5" y="133.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">13</text>
+</g>
+<g class="mark" tabindex="0" data-topic="People &amp; society" data-year="2025" data-tip="People &amp; society, 2025: 35 papers">
+<rect x="749.0" y="115.0" width="127.0" height="28" rx="4" fill="var(--ramp-4)"/>
+<text x="812.5" y="133.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-hi)">35</text>
+</g>
+<g class="mark" tabindex="0" data-topic="People &amp; society" data-year="2026" data-tip="People &amp; society, 2026: 66 papers">
+<rect x="878.0" y="115.0" width="127.0" height="28" rx="4" fill="var(--ramp-5)"/>
+<text x="941.5" y="133.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-hi)">66</text>
+</g>
+<text x="24" y="163.0" font-size="12.5" fill="var(--ink)">Evaluation &amp; benchmarks</text>
+<text x="1056" y="163.0" font-size="12.5" font-weight="650" text-anchor="end" fill="var(--ink)">117</text>
+<g class="mark" tabindex="0" data-topic="Evaluation &amp; benchmarks" data-year="2021" data-tip="Evaluation &amp; benchmarks, 2021: 1 paper">
+<rect x="233.0" y="145.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="296.5" y="163.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">1</text>
+</g>
+<g>
+<rect x="362.0" y="145.0" width="127.0" height="28" rx="4" fill="var(--ramp-0)"/>
+</g>
+<g class="mark" tabindex="0" data-topic="Evaluation &amp; benchmarks" data-year="2023" data-tip="Evaluation &amp; benchmarks, 2023: 12 papers">
+<rect x="491.0" y="145.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="554.5" y="163.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">12</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Evaluation &amp; benchmarks" data-year="2024" data-tip="Evaluation &amp; benchmarks, 2024: 11 papers">
+<rect x="620.0" y="145.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="683.5" y="163.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">11</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Evaluation &amp; benchmarks" data-year="2025" data-tip="Evaluation &amp; benchmarks, 2025: 25 papers">
+<rect x="749.0" y="145.0" width="127.0" height="28" rx="4" fill="var(--ramp-3)"/>
+<text x="812.5" y="163.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">25</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Evaluation &amp; benchmarks" data-year="2026" data-tip="Evaluation &amp; benchmarks, 2026: 68 papers">
+<rect x="878.0" y="145.0" width="127.0" height="28" rx="4" fill="var(--ramp-5)"/>
+<text x="941.5" y="163.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-hi)">68</text>
+</g>
+<text x="24" y="193.0" font-size="12.5" fill="var(--ink)">Data &amp; compute</text>
+<text x="1056" y="193.0" font-size="12.5" font-weight="650" text-anchor="end" fill="var(--ink)">86</text>
+<g>
+<rect x="233.0" y="175.0" width="127.0" height="28" rx="4" fill="var(--ramp-0)"/>
+</g>
+<g>
+<rect x="362.0" y="175.0" width="127.0" height="28" rx="4" fill="var(--ramp-0)"/>
+</g>
+<g>
+<rect x="491.0" y="175.0" width="127.0" height="28" rx="4" fill="var(--ramp-0)"/>
+</g>
+<g class="mark" tabindex="0" data-topic="Data &amp; compute" data-year="2024" data-tip="Data &amp; compute, 2024: 16 papers">
+<rect x="620.0" y="175.0" width="127.0" height="28" rx="4" fill="var(--ramp-3)"/>
+<text x="683.5" y="193.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">16</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Data &amp; compute" data-year="2025" data-tip="Data &amp; compute, 2025: 23 papers">
+<rect x="749.0" y="175.0" width="127.0" height="28" rx="4" fill="var(--ramp-3)"/>
+<text x="812.5" y="193.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">23</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Data &amp; compute" data-year="2026" data-tip="Data &amp; compute, 2026: 47 papers">
+<rect x="878.0" y="175.0" width="127.0" height="28" rx="4" fill="var(--ramp-5)"/>
+<text x="941.5" y="193.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-hi)">47</text>
+</g>
+<text x="24" y="223.0" font-size="12.5" fill="var(--ink)">Safety &amp; alignment</text>
+<text x="1056" y="223.0" font-size="12.5" font-weight="650" text-anchor="end" fill="var(--ink)">85</text>
+<g class="mark" tabindex="0" data-topic="Safety &amp; alignment" data-year="2021" data-tip="Safety &amp; alignment, 2021: 1 paper">
+<rect x="233.0" y="205.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="296.5" y="223.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">1</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Safety &amp; alignment" data-year="2022" data-tip="Safety &amp; alignment, 2022: 2 papers">
+<rect x="362.0" y="205.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="425.5" y="223.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">2</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Safety &amp; alignment" data-year="2023" data-tip="Safety &amp; alignment, 2023: 4 papers">
+<rect x="491.0" y="205.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="554.5" y="223.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">4</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Safety &amp; alignment" data-year="2024" data-tip="Safety &amp; alignment, 2024: 12 papers">
+<rect x="620.0" y="205.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="683.5" y="223.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">12</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Safety &amp; alignment" data-year="2025" data-tip="Safety &amp; alignment, 2025: 18 papers">
+<rect x="749.0" y="205.0" width="127.0" height="28" rx="4" fill="var(--ramp-3)"/>
+<text x="812.5" y="223.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">18</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Safety &amp; alignment" data-year="2026" data-tip="Safety &amp; alignment, 2026: 48 papers">
+<rect x="878.0" y="205.0" width="127.0" height="28" rx="4" fill="var(--ramp-5)"/>
+<text x="941.5" y="223.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-hi)">48</text>
+</g>
+<text x="24" y="253.0" font-size="12.5" fill="var(--ink)">Governance &amp; policy</text>
+<text x="1056" y="253.0" font-size="12.5" font-weight="650" text-anchor="end" fill="var(--ink)">74</text>
+<g>
+<rect x="233.0" y="235.0" width="127.0" height="28" rx="4" fill="var(--ramp-0)"/>
+</g>
+<g class="mark" tabindex="0" data-topic="Governance &amp; policy" data-year="2022" data-tip="Governance &amp; policy, 2022: 1 paper">
+<rect x="362.0" y="235.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="425.5" y="253.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">1</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Governance &amp; policy" data-year="2023" data-tip="Governance &amp; policy, 2023: 6 papers">
+<rect x="491.0" y="235.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="554.5" y="253.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">6</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Governance &amp; policy" data-year="2024" data-tip="Governance &amp; policy, 2024: 14 papers">
+<rect x="620.0" y="235.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="683.5" y="253.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">14</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Governance &amp; policy" data-year="2025" data-tip="Governance &amp; policy, 2025: 20 papers">
+<rect x="749.0" y="235.0" width="127.0" height="28" rx="4" fill="var(--ramp-3)"/>
+<text x="812.5" y="253.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">20</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Governance &amp; policy" data-year="2026" data-tip="Governance &amp; policy, 2026: 33 papers">
+<rect x="878.0" y="235.0" width="127.0" height="28" rx="4" fill="var(--ramp-4)"/>
+<text x="941.5" y="253.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-hi)">33</text>
+</g>
+<text x="24" y="283.0" font-size="12.5" fill="var(--ink)">Research &amp; open science</text>
+<text x="1056" y="283.0" font-size="12.5" font-weight="650" text-anchor="end" fill="var(--ink)">65</text>
+<g class="mark" tabindex="0" data-topic="Research &amp; open science" data-year="2021" data-tip="Research &amp; open science, 2021: 1 paper">
+<rect x="233.0" y="265.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="296.5" y="283.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">1</text>
+</g>
+<g>
+<rect x="362.0" y="265.0" width="127.0" height="28" rx="4" fill="var(--ramp-0)"/>
+</g>
+<g class="mark" tabindex="0" data-topic="Research &amp; open science" data-year="2023" data-tip="Research &amp; open science, 2023: 6 papers">
+<rect x="491.0" y="265.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="554.5" y="283.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">6</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Research &amp; open science" data-year="2024" data-tip="Research &amp; open science, 2024: 6 papers">
+<rect x="620.0" y="265.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="683.5" y="283.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">6</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Research &amp; open science" data-year="2025" data-tip="Research &amp; open science, 2025: 15 papers">
+<rect x="749.0" y="265.0" width="127.0" height="28" rx="4" fill="var(--ramp-3)"/>
+<text x="812.5" y="283.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">15</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Research &amp; open science" data-year="2026" data-tip="Research &amp; open science, 2026: 37 papers">
+<rect x="878.0" y="265.0" width="127.0" height="28" rx="4" fill="var(--ramp-4)"/>
+<text x="941.5" y="283.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-hi)">37</text>
+</g>
+<text x="24" y="313.0" font-size="12.5" fill="var(--ink)">Agents &amp; autonomy</text>
+<text x="1056" y="313.0" font-size="12.5" font-weight="650" text-anchor="end" fill="var(--ink)">62</text>
+<g>
+<rect x="233.0" y="295.0" width="127.0" height="28" rx="4" fill="var(--ramp-0)"/>
+</g>
+<g>
+<rect x="362.0" y="295.0" width="127.0" height="28" rx="4" fill="var(--ramp-0)"/>
+</g>
+<g class="mark" tabindex="0" data-topic="Agents &amp; autonomy" data-year="2023" data-tip="Agents &amp; autonomy, 2023: 1 paper">
+<rect x="491.0" y="295.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="554.5" y="313.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">1</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Agents &amp; autonomy" data-year="2024" data-tip="Agents &amp; autonomy, 2024: 9 papers">
+<rect x="620.0" y="295.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="683.5" y="313.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">9</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Agents &amp; autonomy" data-year="2025" data-tip="Agents &amp; autonomy, 2025: 16 papers">
+<rect x="749.0" y="295.0" width="127.0" height="28" rx="4" fill="var(--ramp-3)"/>
+<text x="812.5" y="313.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">16</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Agents &amp; autonomy" data-year="2026" data-tip="Agents &amp; autonomy, 2026: 36 papers">
+<rect x="878.0" y="295.0" width="127.0" height="28" rx="4" fill="var(--ramp-4)"/>
+<text x="941.5" y="313.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-hi)">36</text>
+</g>
+<text x="24" y="343.0" font-size="12.5" fill="var(--ink)">AI for science</text>
+<text x="1056" y="343.0" font-size="12.5" font-weight="650" text-anchor="end" fill="var(--ink)">45</text>
+<g>
+<rect x="233.0" y="325.0" width="127.0" height="28" rx="4" fill="var(--ramp-0)"/>
+</g>
+<g>
+<rect x="362.0" y="325.0" width="127.0" height="28" rx="4" fill="var(--ramp-0)"/>
+</g>
+<g class="mark" tabindex="0" data-topic="AI for science" data-year="2023" data-tip="AI for science, 2023: 2 papers">
+<rect x="491.0" y="325.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="554.5" y="343.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">2</text>
+</g>
+<g class="mark" tabindex="0" data-topic="AI for science" data-year="2024" data-tip="AI for science, 2024: 5 papers">
+<rect x="620.0" y="325.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="683.5" y="343.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">5</text>
+</g>
+<g class="mark" tabindex="0" data-topic="AI for science" data-year="2025" data-tip="AI for science, 2025: 11 papers">
+<rect x="749.0" y="325.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="812.5" y="343.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">11</text>
+</g>
+<g class="mark" tabindex="0" data-topic="AI for science" data-year="2026" data-tip="AI for science, 2026: 27 papers">
+<rect x="878.0" y="325.0" width="127.0" height="28" rx="4" fill="var(--ramp-3)"/>
+<text x="941.5" y="343.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">27</text>
+</g>
+<text x="24" y="373.0" font-size="12.5" fill="var(--ink)">Multimodal &amp; generative media</text>
+<text x="1056" y="373.0" font-size="12.5" font-weight="650" text-anchor="end" fill="var(--ink)">28</text>
+<g>
+<rect x="233.0" y="355.0" width="127.0" height="28" rx="4" fill="var(--ramp-0)"/>
+</g>
+<g>
+<rect x="362.0" y="355.0" width="127.0" height="28" rx="4" fill="var(--ramp-0)"/>
+</g>
+<g class="mark" tabindex="0" data-topic="Multimodal &amp; generative media" data-year="2023" data-tip="Multimodal &amp; generative media, 2023: 1 paper">
+<rect x="491.0" y="355.0" width="127.0" height="28" rx="4" fill="var(--ramp-1)"/>
+<text x="554.5" y="373.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">1</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Multimodal &amp; generative media" data-year="2024" data-tip="Multimodal &amp; generative media, 2024: 7 papers">
+<rect x="620.0" y="355.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="683.5" y="373.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">7</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Multimodal &amp; generative media" data-year="2025" data-tip="Multimodal &amp; generative media, 2025: 5 papers">
+<rect x="749.0" y="355.0" width="127.0" height="28" rx="4" fill="var(--ramp-2)"/>
+<text x="812.5" y="373.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">5</text>
+</g>
+<g class="mark" tabindex="0" data-topic="Multimodal &amp; generative media" data-year="2026" data-tip="Multimodal &amp; generative media, 2026: 15 papers">
+<rect x="878.0" y="355.0" width="127.0" height="28" rx="4" fill="var(--ramp-3)"/>
+<text x="941.5" y="373.0" font-size="11.5" text-anchor="middle" fill="var(--ramp-ink-lo)">15</text>
+</g>
+</svg></div>
+          <div class="card wide">
+            <h3 class="card-title">Most cited</h3>
+            <p class="card-sub">OpenAlex citation counts, 2026-12-02.</p>
+            <ol class="top-cited"><li><span><a href="https://arxiv.org/abs/2108.07258">On the Opportunities and Risks of Foundation Models</a><small>arXiv-only · 2021</small></span><span class="cites">12,940</span></li><li><span><a href="https://arxiv.org/abs/2112.04359">Ethical and social risks of harm from Language Models</a><small>arXiv-only · 2021</small></span><span class="cites">2,584</span></li><li><span><a href="https://arxiv.org/abs/2307.15217">Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback</a><small>TMLR · 2023</small></span><span class="cites">1,165</span></li><li><span><a href="https://arxiv.org/abs/2301.06627">Dissociating language and thought in large language models</a><small>Trends in Cognitive Sciences · 2023</small></span><span class="cites">1,057</span></li><li><span><a href="https://arxiv.org/abs/2212.03551">Talking About Large Language Models</a><small>Communications of the ACM · 2022</small></span><span class="cites">978</span></li><li><span><a href="https://arxiv.org/abs/2310.17688">Managing extreme AI risks amid rapid progress</a><small>Science · 2023</small></span><span class="cites">934</span></li><li><span><a href="https://arxiv.org/abs/2308.08708">Consciousness in Artificial Intelligence: Insights from the Science of Consciousness</a><small>arXiv-only · 2023</small></span><span class="cites">763</span></li><li><span><a href="https://icml.cc/virtual/2024/poster/33903">Will we run out of data? Limits of LLM scaling based on human-generated data</a><small>ICML · 2024</small></span><span class="cites">732</span></li><li><span><a href="https://arxiv.org/abs/2111.15366">AI and the Everything in the Whole Wide World Benchmark</a><small>NeurIPS Datasets &amp; Benchmarks · 2021</small></span><span class="cites">719</span></li><li><span><a href="https://arxiv.org/abs/2506.02153">Small Language Models are the Future of Agentic AI</a><small>arXiv-only · 2025</small></span><span class="cites">657</span></li></ol>
           </div>
         </div>
-        <div class="filter-groups" id="filter-groups"></div>
-        <div class="filter-footer">
-          <label class="essential-control" for="essential-only">
-            <input id="essential-only" type="checkbox">
-            Essential only
-          </label>
-          <button class="clear-button" id="clear-button" type="button" hidden>Clear filters</button>
-        </div>
-      </div>
-      <div class="results-bar">
-        <p class="result-count" id="result-count" role="status" aria-live="polite">Loading papers…</p>
-        <p class="draft-note">Stances and topics are abstract-level drafts. Citations: OpenAlex, 2026-12-02.</p>
-      </div>
-      <div class="paper-list" id="paper-list" aria-busy="true"></div>
-      <div class="empty-state" id="empty-state" hidden>
-        <h2>No papers match</h2>
-        <p>Try a broader search or clear the filters.</p>
-      </div>
-      <div class="more-wrap">
-        <button class="more-button" id="more-button" type="button" hidden>Show more</button>
-      </div>
-      <noscript><p class="empty-state">JavaScript is required to search the local paper data. The same records are available in papers.json.</p></noscript>
-    </section>
+      </section>
 
-    <section id="debates-view" aria-labelledby="debates-heading" hidden>
-      <div class="section-heading">
-        <h2 id="debates-heading">Concrete questions, different answers.</h2>
-        <p>Each side summarizes an abstract-level claim. These papers address the same question, but are not necessarily direct replies to one another.</p>
-      </div>
-      <div class="debate-list" id="debate-list"></div>
-    </section>
+      <section class="section" id="topics" aria-labelledby="topics-heading">
+        <div class="section-head"><div>
+          <h2 id="topics-heading">Browse by topic</h2>
+          <p>Each topic has its own page with every paper and its one-line stance.</p>
+        </div></div>
+        <div class="topic-grid"><a class="topic-card card" href="topics/models-reasoning-theory.html"><b>Models, reasoning &amp; theory</b><span class="count"><strong>123</strong> papers · 68 in 2026</span><span class="spark" aria-hidden="true"><i style="height:6%"></i><i style="height:6%"></i><i style="height:6%"></i><i style="height:31%"></i><i style="height:38%"></i><i style="height:100%"></i></span></a><a class="topic-card card" href="topics/people-society.html"><b>People &amp; society</b><span class="count"><strong>122</strong> papers · 66 in 2026</span><span class="spark" aria-hidden="true"><i style="height:6%"></i><i style="height:6%"></i><i style="height:8%"></i><i style="height:20%"></i><i style="height:53%"></i><i style="height:100%"></i></span></a><a class="topic-card card" href="topics/evaluation-benchmarks.html"><b>Evaluation &amp; benchmarks</b><span class="count"><strong>117</strong> papers · 68 in 2026</span><span class="spark" aria-hidden="true"><i style="height:6%"></i><i style="height:6%"></i><i style="height:18%"></i><i style="height:16%"></i><i style="height:37%"></i><i style="height:100%"></i></span></a><a class="topic-card card" href="topics/data-compute.html"><b>Data &amp; compute</b><span class="count"><strong>86</strong> papers · 47 in 2026</span><span class="spark" aria-hidden="true"><i style="height:6%"></i><i style="height:6%"></i><i style="height:6%"></i><i style="height:34%"></i><i style="height:49%"></i><i style="height:100%"></i></span></a><a class="topic-card card" href="topics/safety-alignment.html"><b>Safety &amp; alignment</b><span class="count"><strong>85</strong> papers · 48 in 2026</span><span class="spark" aria-hidden="true"><i style="height:6%"></i><i style="height:6%"></i><i style="height:8%"></i><i style="height:25%"></i><i style="height:38%"></i><i style="height:100%"></i></span></a><a class="topic-card card" href="topics/governance-policy.html"><b>Governance &amp; policy</b><span class="count"><strong>74</strong> papers · 33 in 2026</span><span class="spark" aria-hidden="true"><i style="height:6%"></i><i style="height:6%"></i><i style="height:18%"></i><i style="height:42%"></i><i style="height:61%"></i><i style="height:100%"></i></span></a><a class="topic-card card" href="topics/research-open-science.html"><b>Research &amp; open science</b><span class="count"><strong>65</strong> papers · 37 in 2026</span><span class="spark" aria-hidden="true"><i style="height:6%"></i><i style="height:6%"></i><i style="height:16%"></i><i style="height:16%"></i><i style="height:41%"></i><i style="height:100%"></i></span></a><a class="topic-card card" href="topics/agents-autonomy.html"><b>Agents &amp; autonomy</b><span class="count"><strong>62</strong> papers · 36 in 2026</span><span class="spark" aria-hidden="true"><i style="height:6%"></i><i style="height:6%"></i><i style="height:6%"></i><i style="height:25%"></i><i style="height:44%"></i><i style="height:100%"></i></span></a><a class="topic-card card" href="topics/ai-for-science.html"><b>AI for science</b><span class="count"><strong>45</strong> papers · 27 in 2026</span><span class="spark" aria-hidden="true"><i style="height:6%"></i><i style="height:6%"></i><i style="height:7%"></i><i style="height:19%"></i><i style="height:41%"></i><i style="height:100%"></i></span></a><a class="topic-card card" href="topics/multimodal-generative-media.html"><b>Multimodal &amp; generative media</b><span class="count"><strong>28</strong> papers · 15 in 2026</span><span class="spark" aria-hidden="true"><i style="height:6%"></i><i style="height:6%"></i><i style="height:7%"></i><i style="height:47%"></i><i style="height:33%"></i><i style="height:100%"></i></span></a></div>
+      </section>
+
+      <section class="section" id="browse" aria-labelledby="papers-heading">
+        <div class="section-head"><div>
+          <h2 id="papers-heading">All papers</h2>
+          <p>Search titles, stances and authors; filter by topic, venue and year; copy BibTeX.</p>
+        </div></div>
+        <div class="controls card" aria-label="Search and filter papers">
+          <div class="control-top">
+            <div>
+              <label class="control-label" for="search">Search</label>
+              <input class="search-input" id="search" type="search" placeholder="Title, stance, author, or topic" autocomplete="off">
+            </div>
+            <div>
+              <label class="control-label" for="sort">Sort by</label>
+              <select class="sort-select" id="sort">
+                <option value="newest">Year: newest first</option>
+                <option value="oldest">Year: oldest first</option>
+                <option value="citations">Citations: most first</option>
+              </select>
+            </div>
+          </div>
+          <div class="filter-groups" id="filter-groups"></div>
+          <div class="filter-footer">
+            <label class="essential-control" for="essential-only"><input id="essential-only" type="checkbox"> Essential reads only</label>
+            <button class="clear-button" id="clear-button" type="button" hidden>Clear filters</button>
+          </div>
+        </div>
+        <div class="results-bar">
+          <p class="result-count" id="result-count" role="status" aria-live="polite">Loading papers…</p>
+          <p class="draft-note">Stances and topics are abstract-level drafts. Citations: OpenAlex, 2026-12-02.</p>
+        </div>
+        <div class="paper-list" id="paper-list" aria-busy="true"></div>
+        <div class="empty-state" id="empty-state" hidden><h2>No papers match</h2><p>Try a broader search or clear the filters.</p></div>
+        <div class="more-wrap"><button class="more-button" id="more-button" type="button" hidden>Show more</button></div>
+        <noscript><p class="empty-state">The search needs JavaScript. Every paper is also listed on the <a href="#topics">topic pages</a>.</p></noscript>
+      </section>
+    </div>
+    <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>Data and text: CC BY 4.0. Papers remain their authors’ work.</span>
-      <span>Updated 2026-12-02</span>
+      <div>
+        <p><strong>Awesome Position Papers</strong>: a curated, data-backed list of AI/ML position papers.</p>
+        <p>Data and text: CC BY 4.0. Papers remain their authors’ work. Stances and topics are abstract-level drafts; <a href="https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/blob/main/CONTRIBUTING.md">corrections welcome</a>.</p>
+      </div>
+      <div class="footer-links"><a href="topics/models-reasoning-theory.html">Models, reasoning &amp; theory</a><a href="topics/people-society.html">People &amp; society</a><a href="topics/evaluation-benchmarks.html">Evaluation &amp; benchmarks</a><a href="topics/data-compute.html">Data &amp; compute</a><a href="topics/safety-alignment.html">Safety &amp; alignment</a><a href="topics/governance-policy.html">Governance &amp; policy</a><a href="topics/research-open-science.html">Research &amp; open science</a><a href="topics/agents-autonomy.html">Agents &amp; autonomy</a><a href="topics/ai-for-science.html">AI for science</a><a href="topics/multimodal-generative-media.html">Multimodal &amp; generative media</a><a href="debates.html">Debates</a><a href="how-to-write-a-position-paper.html">How to write a position paper</a><a href="https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers">GitHub</a><a href="https://raw.githubusercontent.com/liuyaojialiuyaojia/Awesome-Position-Papers/main/data/papers.csv">Data (CSV)</a></div>
     </div>
   </footer>
-
+  <script>(function () {
+  var button = document.getElementById("theme-button");
+  function sync() {
+    var dark = document.documentElement.dataset.theme === "dark";
+    button.textContent = dark ? "Light" : "Dark";
+    button.setAttribute("aria-label", "Switch to " + (dark ? "light" : "dark") + " theme");
+    document.querySelector('meta[name="theme-color"]').content = dark ? "#111713" : "#f6f7f4";
+  }
+  button.addEventListener("click", function () {
+    var theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem("position-papers-theme", theme); } catch (error) {}
+    sync();
+  });
+  sync();
+}());</script>
   <script>
-    (function () {
-      "use strict";
+(function () {
+  "use strict";
+  var PAGE_SIZE = 40;
+  var papers = [], filtered = [], visible = PAGE_SIZE;
+  var state = { topic: "all", venue: "all", year: "all", query: "", essential: false, sort: "newest" };
+  var byId = function (id) { return document.getElementById(id); };
+  var TOPIC_PAGES = {"Models, reasoning & theory": "topics/models-reasoning-theory.html", "People & society": "topics/people-society.html", "Evaluation & benchmarks": "topics/evaluation-benchmarks.html", "Data & compute": "topics/data-compute.html", "Safety & alignment": "topics/safety-alignment.html", "Governance & policy": "topics/governance-policy.html", "Research & open science": "topics/research-open-science.html", "Agents & autonomy": "topics/agents-autonomy.html", "AI for science": "topics/ai-for-science.html", "Multimodal & generative media": "topics/multimodal-generative-media.html"};
 
-      var PAGE_SIZE = 40;
-      var papers = [];
-      var filtered = [];
-      var visible = PAGE_SIZE;
-      var state = { topic: "all", venue: "all", year: "all", query: "", essential: false, sort: "newest" };
-      var byId = function (id) { return document.getElementById(id); };
+  function element(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) { node.className = className; }
+    if (text !== undefined) { node.textContent = text; }
+    return node;
+  }
 
-      function element(tag, className, text) {
-        var node = document.createElement(tag);
-        if (className) { node.className = className; }
-        if (text !== undefined) { node.textContent = text; }
-        return node;
-      }
+  /* ---------- tooltips + chart clicks ---------- */
+  var tip = byId("tooltip");
+  function showTip(event, mark) {
+    tip.textContent = mark.dataset.tip; tip.hidden = false;
+    var r = mark.getBoundingClientRect();
+    var x = event && event.clientX ? event.clientX : r.left + r.width / 2;
+    var y = event && event.clientY ? event.clientY : r.top;
+    var w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(window.innerWidth - w - 8, x - w / 2)) + "px";
+    tip.style.top = Math.max(8, y - h - 14) + "px";
+  }
+  document.querySelectorAll(".chart .mark").forEach(function (mark) {
+    mark.setAttribute("role", "button");
+    mark.setAttribute("aria-label", mark.dataset.tip + ". Show these papers.");
+    mark.addEventListener("mousemove", function (e) { showTip(e, mark); });
+    mark.addEventListener("mouseleave", function () { tip.hidden = true; });
+    mark.addEventListener("focus", function () { showTip(null, mark); });
+    mark.addEventListener("blur", function () { tip.hidden = true; });
+    function activate() {
+      tip.hidden = true;
+      setFilters({ topic: mark.dataset.topic || "all", year: mark.dataset.year || "all", venue: "all" });
+      byId("browse").scrollIntoView();
+    }
+    mark.addEventListener("click", activate);
+    mark.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activate(); } });
+  });
 
-      function paperLink(paper, heading) {
-        var title = element(heading);
-        if (paper.url) {
-          var link = element("a", "", paper.title);
-          link.href = paper.url;
-          title.appendChild(link);
-        } else {
-          title.textContent = paper.title;
-        }
-        return title;
-      }
-
-      function updateThemeButton() {
-        var dark = document.documentElement.dataset.theme === "dark";
-        var button = byId("theme-button");
-        button.textContent = dark ? "Light" : "Dark";
-        button.setAttribute("aria-label", "Switch to " + (dark ? "light" : "dark") + " theme");
-        button.setAttribute("aria-pressed", String(dark));
-        document.querySelector('meta[name="theme-color"]').content = dark ? "#111713" : "#f6f7f4";
-      }
-
-      byId("theme-button").addEventListener("click", function () {
-        var theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-        document.documentElement.dataset.theme = theme;
-        try { localStorage.setItem("position-papers-theme", theme); } catch (error) {}
-        updateThemeButton();
+  /* ---------- filters ---------- */
+  function buildFilter(group, label, values, allLabel, limit) {
+    var fieldset = element("fieldset");
+    fieldset.dataset.group = group;
+    fieldset.appendChild(element("legend", "", label));
+    var chips = element("div", "chips");
+    ["all"].concat(values).forEach(function (value, index) {
+      var button = element("button", "chip" + (limit && index > limit ? " extra" : ""), value === "all" ? allLabel : value);
+      button.type = "button";
+      button.dataset.value = value;
+      button.addEventListener("click", function () { var u = {}; u[group] = value; setFilters(u); });
+      chips.appendChild(button);
+    });
+    if (limit && values.length > limit) {
+      chips.classList.add("collapsed");
+      var more = element("button", "chip toggle", "+" + (values.length - limit) + " more");
+      more.type = "button";
+      more.addEventListener("click", function () {
+        var collapsed = chips.classList.toggle("collapsed");
+        more.textContent = collapsed ? "+" + (values.length - limit) + " more" : "Fewer";
       });
-      updateThemeButton();
-
-      function setView(view) {
-        var papersActive = view === "papers";
-        byId("papers-view").hidden = !papersActive;
-        byId("debates-view").hidden = papersActive;
-        byId("papers-view-button").setAttribute("aria-pressed", String(papersActive));
-        byId("debates-view-button").setAttribute("aria-pressed", String(!papersActive));
-      }
-      byId("papers-view-button").addEventListener("click", function () { setView("papers"); });
-      byId("debates-view-button").addEventListener("click", function () { setView("debates"); });
-
-      function buildFilter(group, label, values, allLabel) {
-        var fieldset = element("fieldset");
-        fieldset.dataset.group = group;
-        fieldset.appendChild(element("legend", "", label));
-        var chips = element("div", "chips");
-        ["all"].concat(values).forEach(function (value) {
-          var button = element("button", "chip", value === "all" ? allLabel : value);
-          button.type = "button";
-          button.dataset.value = value;
-          button.setAttribute("aria-pressed", String(state[group] === value));
-          button.addEventListener("click", function () {
-            state[group] = value;
-            fieldset.querySelectorAll(".chip").forEach(function (chip) {
-              chip.setAttribute("aria-pressed", String(chip.dataset.value === value));
-            });
-            applyFilters();
-          });
-          chips.appendChild(button);
-        });
-        fieldset.appendChild(chips);
-        byId("filter-groups").appendChild(fieldset);
-      }
-
-      function buildFilters() {
-        var topics = Array.from(new Set(papers.map(function (paper) { return paper.topic; }))).sort();
-        var venues = Array.from(new Set(papers.map(function (paper) { return paper.venue; }))).sort();
-        var years = Array.from(new Set(papers.map(function (paper) { return String(paper.year); }))).sort().reverse();
-        byId("filter-groups").replaceChildren();
-        buildFilter("topic", "Topic", topics, "All topics");
-        buildFilter("venue", "Venue", venues, "All venues");
-        buildFilter("year", "Year", years, "All years");
-      }
-
-      function paperCard(paper) {
-        var card = element("article", "paper-card");
-        var meta = element("div", "paper-meta");
-        meta.appendChild(element("span", "topic-label", paper.topic));
-        meta.appendChild(element("span", "", paper.venue + " · " + paper.year));
-        if (paper.citations) { meta.appendChild(element("span", "", paper.citations + (paper.citations === 1 ? " citation" : " citations"))); }
-        if (paper.essential) { meta.appendChild(element("span", "essential-badge", "Essential")); }
-        card.appendChild(meta);
-        card.appendChild(paperLink(paper, "h2"));
-        card.appendChild(element("p", "stance", paper.stance));
-        if (paper.why) { card.appendChild(element("p", "why", "Why read it: " + paper.why)); }
-        var details = element("details", "abstract-details");
-        details.appendChild(element("summary", "", "Read abstract"));
-        details.appendChild(element("p", "abstract", paper.abstract));
-        card.appendChild(details);
-        return card;
-      }
-
-      function renderPapers() {
-        var list = byId("paper-list");
-        var fragment = document.createDocumentFragment();
-        filtered.slice(0, visible).forEach(function (paper) { fragment.appendChild(paperCard(paper)); });
-        list.replaceChildren(fragment);
-        var count = filtered.length;
-        byId("result-count").textContent = count + (count === 1 ? " paper" : " papers") + (count > visible ? " · showing " + visible : "");
-        byId("empty-state").hidden = count !== 0;
-        var remaining = Math.max(0, count - visible);
-        byId("more-button").hidden = remaining === 0;
-        byId("more-button").textContent = remaining ? "Show more (" + remaining + " remaining)" : "Show more";
-        var active = state.topic !== "all" || state.venue !== "all" || state.year !== "all" || state.query || state.essential;
-        byId("clear-button").hidden = !active;
-      }
-
-      function applyFilters() {
-        var terms = state.query.split(/\s+/).filter(Boolean);
-        filtered = papers.filter(function (paper) {
-          return (state.topic === "all" || paper.topic === state.topic) &&
-            (state.venue === "all" || paper.venue === state.venue) &&
-            (state.year === "all" || String(paper.year) === state.year) &&
-            (!state.essential || paper.essential) &&
-            terms.every(function (term) { return paper.searchText.includes(term); });
-        });
-        filtered.sort(function (a, b) {
-          if (state.sort === "oldest") { return a.year - b.year || a.title.localeCompare(b.title); }
-          if (state.sort === "citations") {
-            return (b.citations === null ? -1 : b.citations) - (a.citations === null ? -1 : a.citations) ||
-              b.year - a.year || a.title.localeCompare(b.title);
-          }
-          return b.year - a.year || a.title.localeCompare(b.title);
-        });
-        visible = PAGE_SIZE;
-        renderPapers();
-      }
-
-      function renderDebates(debates) {
-        var fragment = document.createDocumentFragment();
-        debates.forEach(function (debate) {
-          var card = element("article", "debate-card");
-          card.id = debate.id;
-          card.appendChild(element("h2", "", debate.question));
-          card.appendChild(element("p", "debate-context", debate.context));
-          var sides = element("div", "sides");
-          debate.papers.forEach(function (paper) {
-            var side = element("section", "side");
-            side.appendChild(element("p", "side-meta", paper.venue + " · " + paper.year));
-            side.appendChild(paperLink(paper, "h3"));
-            side.appendChild(element("p", "", paper.side));
-            sides.appendChild(side);
-          });
-          card.appendChild(sides);
-          fragment.appendChild(card);
-        });
-        byId("debate-list").replaceChildren(fragment);
-      }
-
-      byId("search").addEventListener("input", function (event) {
-        state.query = event.target.value.trim().toLowerCase();
-        applyFilters();
+      chips.appendChild(more);
+    }
+    fieldset.appendChild(chips);
+    byId("filter-groups").appendChild(fieldset);
+  }
+  function countBy(key) {
+    var c = {}; papers.forEach(function (p) { c[p[key]] = (c[p[key]] || 0) + 1; }); return c;
+  }
+  function buildFilters() {
+    var topicCount = countBy("topic"), venueCount = countBy("venue");
+    var topics = Object.keys(topicCount).sort(function (a, b) { return topicCount[b] - topicCount[a]; });
+    var venues = Object.keys(venueCount).sort(function (a, b) { return venueCount[b] - venueCount[a] || a.localeCompare(b); });
+    var years = Object.keys(countBy("year")).sort().reverse();
+    byId("filter-groups").replaceChildren();
+    buildFilter("topic", "Topic", topics, "All topics");
+    buildFilter("venue", "Venue", venues, "All venues", 8);
+    buildFilter("year", "Year", years, "All years");
+  }
+  function syncChips() {
+    byId("filter-groups").querySelectorAll("fieldset").forEach(function (fs) {
+      var group = fs.dataset.group;
+      fs.querySelectorAll(".chip[data-value]").forEach(function (chip) {
+        var on = chip.dataset.value === String(state[group]);
+        chip.setAttribute("aria-pressed", String(on));
+        if (on && chip.classList.contains("extra")) { fs.querySelector(".chips").classList.remove("collapsed"); }
       });
-      byId("essential-only").addEventListener("change", function (event) {
-        state.essential = event.target.checked;
-        applyFilters();
-      });
-      byId("sort").addEventListener("change", function (event) {
-        state.sort = event.target.value;
-        applyFilters();
-      });
-      byId("more-button").addEventListener("click", function () {
-        visible += PAGE_SIZE;
-        renderPapers();
-      });
-      byId("clear-button").addEventListener("click", function () {
-        state.topic = "all";
-        state.venue = "all";
-        state.year = "all";
-        state.query = "";
-        state.essential = false;
-        byId("search").value = "";
-        byId("essential-only").checked = false;
-        byId("filter-groups").querySelectorAll("fieldset").forEach(function (fieldset) {
-          fieldset.querySelectorAll(".chip").forEach(function (chip) {
-            chip.setAttribute("aria-pressed", String(chip.dataset.value === "all"));
-          });
-        });
-        applyFilters();
-        byId("search").focus();
-      });
+    });
+    byId("search").value = state.query;
+    byId("essential-only").checked = state.essential;
+    byId("sort").value = state.sort;
+  }
+  function setFilters(update) {
+    Object.keys(update).forEach(function (k) { state[k] = update[k]; });
+    syncChips(); applyFilters(); writeUrl();
+  }
+  function writeUrl() {
+    var params = new URLSearchParams();
+    ["topic", "venue", "year"].forEach(function (k) { if (state[k] !== "all") { params.set(k, state[k]); } });
+    if (state.query) { params.set("q", state.query); }
+    if (state.essential) { params.set("essential", "1"); }
+    if (state.sort !== "newest") { params.set("sort", state.sort); }
+    var qs = params.toString();
+    history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+  }
+  function readUrl() {
+    var params = new URLSearchParams(location.search);
+    ["topic", "venue", "year"].forEach(function (k) { if (params.get(k)) { state[k] = params.get(k); } });
+    state.query = (params.get("q") || "").toLowerCase();
+    state.essential = params.get("essential") === "1";
+    if (params.get("sort")) { state.sort = params.get("sort"); }
+  }
 
-      fetch("papers.json")
-        .then(function (response) {
-          if (!response.ok) { throw new Error("HTTP " + response.status); }
-          return response.json();
-        })
-        .then(function (data) {
-          if (!Array.isArray(data.papers) || !Array.isArray(data.debates)) { throw new Error("Invalid paper data"); }
-          papers = data.papers;
-          papers.forEach(function (paper) {
-            paper.searchText = [paper.title, paper.stance, paper.authors, paper.topic, paper.venue, paper.year].join(" ").toLowerCase();
-          });
-          buildFilters();
-          renderDebates(data.debates);
-          applyFilters();
-        })
-        .catch(function (error) {
-          byId("result-count").textContent = "Paper data could not be loaded.";
-          byId("empty-state").hidden = false;
-          byId("empty-state").replaceChildren(
-            element("h2", "", "Unable to load papers"),
-            element("p", "load-error", "Serve the docs directory over HTTP and keep papers.json beside index.html.")
-          );
-          console.error(error);
-        })
-        .finally(function () { byId("paper-list").setAttribute("aria-busy", "false"); });
-    }());
-  </script>
+  /* ---------- BibTeX ---------- */
+  function bibtex(p) {
+    var first = (p.authors.split(",")[0] || "anon").trim().split(/\s+/).pop().toLowerCase().replace(/[^a-z]/g, "") || "anon";
+    var word = (p.title.replace(/^Position( Paper)?\s*:\s*/i, "").match(/[A-Za-z]{4,}/) || ["paper"])[0].toLowerCase();
+    var key = first + p.year + word;
+    var authors = p.authors.split(/,\s*/).filter(Boolean).join(" and ");
+    var conf = /^(ICML|NeurIPS|ICLR|ACL|EMNLP|NAACL|EACL|AAAI|IJCAI|FAccT|AIES|COLM|CVPR|ICCV|ECCV)/.test(p.venue);
+    var lines = [];
+    if (p.arxiv && (p.venue === "arXiv-only" || p.venue === "Preprint")) {
+      lines = ["@misc{" + key, "  title = {" + p.title + "}", "  author = {" + authors + "}", "  year = {" + p.year + "}",
+               "  eprint = {" + p.arxiv + "}", "  archivePrefix = {arXiv}", "  url = {" + p.url + "}"];
+    } else if (conf) {
+      lines = ["@inproceedings{" + key, "  title = {" + p.title + "}", "  author = {" + authors + "}",
+               "  booktitle = {" + p.venue + " " + p.year + "}", "  year = {" + p.year + "}", "  url = {" + p.url + "}"];
+    } else {
+      lines = ["@article{" + key, "  title = {" + p.title + "}", "  author = {" + authors + "}",
+               "  journal = {" + p.venue + "}", "  year = {" + p.year + "}", "  url = {" + p.url + "}"];
+    }
+    return lines.join(",\n") + "\n}";
+  }
+  function copyBibtex(button, paper) {
+    var text = bibtex(paper);
+    var done = function () { button.textContent = "Copied ✓"; setTimeout(function () { button.textContent = "Copy BibTeX"; }, 1600); };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done, function () { window.prompt("BibTeX", text); });
+    } else { window.prompt("BibTeX", text); }
+  }
+
+  /* ---------- cards ---------- */
+  function paperCard(paper) {
+    var card = element("article", "paper-card");
+    var meta = element("div", "paper-meta");
+    var topic = element("a", "topic-label", paper.topic);
+    topic.href = TOPIC_PAGES[paper.topic] || "#";
+    meta.appendChild(topic);
+    meta.appendChild(element("span", "", paper.venue + " · " + paper.year));
+    if (paper.citations) { meta.appendChild(element("span", "", paper.citations.toLocaleString() + (paper.citations === 1 ? " citation" : " citations"))); }
+    if (paper.essential) { meta.appendChild(element("span", "badge", "Essential")); }
+    card.appendChild(meta);
+    var h = element("h2");
+    if (paper.url) { var a = element("a", "", paper.title); a.href = paper.url; h.appendChild(a); } else { h.textContent = paper.title; }
+    card.appendChild(h);
+    if (paper.authors) { var au = element("p", "authors", paper.authors); au.title = paper.authors; card.appendChild(au); }
+    card.appendChild(element("p", "stance", paper.stance));
+    if (paper.why) { card.appendChild(element("p", "why", "Why read it: " + paper.why)); }
+    var actions = element("div", "card-actions");
+    var bib = element("button", "link-button", "Copy BibTeX");
+    bib.type = "button";
+    bib.addEventListener("click", function () { copyBibtex(bib, paper); });
+    actions.appendChild(bib);
+    if (paper.arxiv) { var ax = element("a", "link-button", "arXiv"); ax.href = "https://arxiv.org/abs/" + paper.arxiv; actions.appendChild(ax); }
+    var details = element("details", "abstract-details");
+    details.appendChild(element("summary", "", "Abstract"));
+    details.appendChild(element("p", "abstract", paper.abstract));
+    actions.appendChild(details);
+    card.appendChild(actions);
+    return card;
+  }
+  function renderPapers() {
+    var fragment = document.createDocumentFragment();
+    filtered.slice(0, visible).forEach(function (paper) { fragment.appendChild(paperCard(paper)); });
+    byId("paper-list").replaceChildren(fragment);
+    var count = filtered.length;
+    byId("result-count").textContent = count + (count === 1 ? " paper" : " papers") + (count > visible ? " · showing " + visible : "");
+    byId("empty-state").hidden = count !== 0;
+    var remaining = Math.max(0, count - visible);
+    byId("more-button").hidden = remaining === 0;
+    byId("more-button").textContent = remaining ? "Show more (" + remaining + " remaining)" : "Show more";
+    byId("clear-button").hidden = !(state.topic !== "all" || state.venue !== "all" || state.year !== "all" || state.query || state.essential);
+  }
+  function applyFilters() {
+    var terms = state.query.split(/\s+/).filter(Boolean);
+    filtered = papers.filter(function (p) {
+      return (state.topic === "all" || p.topic === state.topic) && (state.venue === "all" || p.venue === state.venue) &&
+        (state.year === "all" || String(p.year) === String(state.year)) && (!state.essential || p.essential) &&
+        terms.every(function (t) { return p.searchText.includes(t); });
+    });
+    filtered.sort(function (a, b) {
+      if (state.sort === "oldest") { return a.year - b.year || a.title.localeCompare(b.title); }
+      if (state.sort === "citations") { return (b.citations === null ? -1 : b.citations) - (a.citations === null ? -1 : a.citations) || b.year - a.year; }
+      return b.year - a.year || (b.essential - a.essential) || a.title.localeCompare(b.title);
+    });
+    visible = PAGE_SIZE;
+    renderPapers();
+  }
+
+  var typing;
+  byId("search").addEventListener("input", function (e) {
+    clearTimeout(typing);
+    var value = e.target.value.trim().toLowerCase();
+    typing = setTimeout(function () { setFilters({ query: value }); }, 120);
+  });
+  byId("essential-only").addEventListener("change", function (e) { setFilters({ essential: e.target.checked }); });
+  byId("sort").addEventListener("change", function (e) { setFilters({ sort: e.target.value }); });
+  byId("more-button").addEventListener("click", function () { visible += PAGE_SIZE; renderPapers(); });
+  byId("clear-button").addEventListener("click", function () {
+    setFilters({ topic: "all", venue: "all", year: "all", query: "", essential: false });
+    byId("search").focus();
+  });
+  document.querySelectorAll("[data-essential-link]").forEach(function (link) {
+    link.addEventListener("click", function () { setFilters({ topic: "all", venue: "all", year: "all", query: "", essential: true }); });
+  });
+
+  fetch("papers.json")
+    .then(function (r) { if (!r.ok) { throw new Error("HTTP " + r.status); } return r.json(); })
+    .then(function (data) {
+      papers = data.papers;
+      papers.forEach(function (p) { p.searchText = [p.title, p.stance, p.authors, p.topic, p.venue, p.year].join(" ").toLowerCase(); });
+      readUrl(); buildFilters(); syncChips(); applyFilters();
+    })
+    .catch(function (error) {
+      byId("result-count").textContent = "Paper data could not be loaded.";
+      byId("empty-state").hidden = false;
+      console.error(error);
+    })
+    .finally(function () { byId("paper-list").setAttribute("aria-busy", "false"); });
+}());
+</script>
 </body>
 </html>

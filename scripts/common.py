@@ -129,7 +129,7 @@ def make_id(title: str, arxiv_id: str = "") -> str:
 # ------------------------------------------------------------------ yaml-lite
 # data/taxonomy.yaml uses a deliberately small subset of YAML: nested mappings
 # and lists of scalars. These two helpers parse exactly that subset, which
-# keeps the dependency list to requests/pandas/matplotlib.
+# keeps the dependency list to requests/pandas.
 
 
 def load_taxonomy(path: str | None = None) -> dict:

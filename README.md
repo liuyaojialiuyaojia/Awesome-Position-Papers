@@ -3,12 +3,17 @@
 
 # Awesome Position Papers
 
-A curated guide to AI/ML papers that argue what the field should believe, measure, build, or regulate — read down to the depth you have time for.
+**English** · [中文](README_zh.md)
+
+<p align="center"><a href="https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/"><img src="assets/banner.png" alt="Awesome Position Papers: 807 AI/ML position papers, 2021–2026" width="100%"></a></p>
+
+A curated, data-backed list of **807 AI/ML position papers**: the ICML and NeurIPS position tracks, arXiv `Position:` papers, ACL / FAccT / AIES and landmark lab reports, on **LLMs, AI safety & alignment, agents, evaluation, governance** and more. These are the papers that argue what the field should believe, measure, build, or regulate; read down to the depth you have time for, or [search them all](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/).
 
 ![papers: 807](https://img.shields.io/badge/papers-807-blue)
 ![last update: 2026-12-02](https://img.shields.io/badge/last%20update-2026--12--02-green)
 ![license: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
 ![PRs: welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+[![website](https://img.shields.io/badge/website-search%20all%20papers-196149)](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)
 
 **807 papers · 10 topics · 2021–2026**
 
@@ -18,8 +23,12 @@ Sources: **ICML 2024–2026** and **NeurIPS 2025–2026** position tracks; arXiv
 |---|---|
 | 5 minutes | [The field in eight theses](#the-field-in-eight-theses) |
 | 1 hour | [Start here: ten papers](#start-here-ten-papers) |
-| Writing one | [How strong position papers argue](#how-strong-position-papers-argue) |
+| Writing one | [How to write a strong position paper](#how-to-write-a-strong-position-paper) |
 | A week | [Essential reads](#essential-reads) · [Hot debates](#hot-debates) · [all papers](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/) |
+
+## The field at a glance
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/growth-dark.svg"><img src="assets/growth.svg" alt="Stacked bar chart of position papers per year by source; 2021: 7, 2022: 7, 2023: 40, 2024: 114, 2025: 194, 2026: 445" width="100%"></picture>
 
 ## The field in eight theses
 
@@ -51,6 +60,8 @@ What the 2024–2026 position-track papers collectively argue, compressed. Each 
 
 > Position papers are turning critical: the share of titles that push back (stop / not / beyond / before / rethink …) went 2024: 8% → 2025: 13% → 2026: 25%. The agenda is shifting from "X should become a foundation model for Y" to "prove your claim first".
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/critical-dark.svg"><img src="assets/critical.svg" alt="Bar chart of the share of position-paper titles that push back, by year" width="100%"></picture>
+
 ## Start here: ten papers
 
 One paper per big idea above, plus two that set the terms of the open-model and AGI debates.
@@ -66,7 +77,7 @@ One paper per big idea above, plus two that set the terms of the open-model and 
 9. [Position: On the Societal Impact of Open Foundation Models](https://icml.cc/virtual/2024/poster/35479) <sub>(ICML 2024)</sub> — Supplies a marginal-risk framework that separates open models' added misuse risk from risks already present in existing technologies.
 10. [Position: Stop treating `AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) <sub>(ICML 2025)</sub> — Names six traps in AGI-centered research and replaces a contested singular goal with specificity, pluralism, and inclusion.
 
-## How strong position papers argue
+## How to write a strong position paper
 
 Most position papers are agenda roadmaps ("field Y should adopt X"); the title already gives you the claim. The ones worth reading in full usually make one of four moves:
 
@@ -287,7 +298,9 @@ Most position papers are agenda roadmaps ("field Y should adopt X"); the title a
 
 ## Full paper list
 
-[Open the searchable website](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/) for all 807 papers, with topic/venue/year filters and citation sorting.
+[Open the searchable website](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/) for all 807 papers, with topic/venue/year filters, citation sorting, trends and BibTeX.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/topics-dark.svg"><img src="assets/topics.svg" alt="Heatmap of position papers per topic and year" width="100%"></picture>
 
 ## How it is built
 

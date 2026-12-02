@@ -20,4 +20,5 @@ py scripts/fetch_citations.py
 py scripts/stats.py
 py scripts/build_readme.py
 py scripts/build_site.py
+py scripts/build_banner.py   # needs Google Chrome; skipped without it
 py scripts/needs_curation.py

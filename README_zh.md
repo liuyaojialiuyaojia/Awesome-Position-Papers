@@ -3,12 +3,17 @@
 
 # 🧭 Awesome Position Papers
 
-AI 论文不只有「怎么做」，还有「该不该」。这里把散落的立场论文压缩成按时间分层的阅读指南：有多少时间，就读到哪一层。
+[English](README.md) · **中文**
+
+<p align="center"><a href="https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/"><img src="assets/banner.png" alt="Awesome Position Papers：807 篇 AI/ML 立场论文" width="100%"></a></p>
+
+AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 篇 AI/ML 立场论文（position paper）**：ICML、NeurIPS 立场论文赛道，arXiv 上的 `Position:` 论文，ACL / FAccT / AIES 论文和里程碑式的实验室报告，覆盖**大模型（LLM）、AI 安全与对齐、智能体、评测、治理**等主题。按时间分层：有多少时间，就读到哪一层；也可以[在网站上搜索全部论文](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)。
 
 ![papers: 807](https://img.shields.io/badge/papers-807-blue)
 ![updated: 2026-12-02](https://img.shields.io/badge/last%20update-2026--12--02-green)
 ![license: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+[![website](https://img.shields.io/badge/网站-搜索全部论文-196149)](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)
 
 **807 篇论文 · 10 个主题 · 2021–2026 年**
 
@@ -18,8 +23,12 @@ AI 论文不只有「怎么做」，还有「该不该」。这里把散落的�
 |---|---|
 | 5 分钟 | [八条论断看懂整个领域](#-八条论断看懂整个领域) |
 | 1 小时 | [从这十篇开始](#-从这十篇开始) |
-| 正在写一篇 | [好的立场论文怎么论证](#-好的立场论文怎么论证) |
+| 正在写一篇 | [怎么写一篇好的立场论文](#-怎么写一篇好的立场论文) |
 | 一周 | [按主题精读](#-按主题精读) · [热门争论](#️-热门争论) · [全部论文](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/) |
+
+## 📈 一眼看懂这个领域
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/growth-dark.svg"><img src="assets/growth.svg" alt="按来源堆叠的每年立场论文数量柱状图" width="100%"></picture>
 
 ## 🧩 八条论断看懂整个领域
 
@@ -51,6 +60,8 @@ AI 论文不只有「怎么做」，还有「该不该」。这里把散落的�
 
 > 立场论文越来越「唱反调」：标题里带 stop / not / beyond / before / rethink 等反驳词的比例，2024: 8% → 2025: 13% → 2026: 25%。议程从「X 应该成为 Y 的基础模型」转向「先证明你的主张」。
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/critical-dark.svg"><img src="assets/critical.svg" alt="每年标题带反驳词的立场论文比例" width="100%"></picture>
+
 ## 🚀 从这十篇开始
 
 上面每个核心观点各选一篇，再加两篇定义了开源模型和 AGI 争论框架的论文。
@@ -66,7 +77,7 @@ AI 论文不只有「怎么做」，还有「该不该」。这里把散落的�
 9. [Position: On the Societal Impact of Open Foundation Models](https://icml.cc/virtual/2024/poster/35479) <sub>(ICML 2024)</sub> — Supplies a marginal-risk framework that separates open models' added misuse risk from risks already present in existing technologies.
 10. [Position: Stop treating `AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) <sub>(ICML 2025)</sub> — Names six traps in AGI-centered research and replaces a contested singular goal with specificity, pluralism, and inclusion.
 
-## ✍️ 好的立场论文怎么论证
+## ✍️ 怎么写一篇好的立场论文
 
 大多数立场论文是议程路线图（「Y 领域应该采用 X」），看标题就知道主张。真正值得读全文的，通常用了下面四种招式之一：
 
@@ -287,7 +298,9 @@ AI 论文不只有「怎么做」，还有「该不该」。这里把散落的�
 
 ## 🔎 查完整论文库
 
-[打开可搜索网站](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)，按主题、会议和年份筛选全部 807 篇论文，也可按引用数排序。
+[打开可搜索网站](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)，按主题、会议和年份筛选全部 807 篇论文，也可按引用数排序、看趋势图、一键复制 BibTeX。
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/topics-dark.svg"><img src="assets/topics.svg" alt="各主题每年立场论文数量热力图" width="100%"></picture>
 
 ## 🛠️ 怎么构建
 

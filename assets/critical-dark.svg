@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" aria-labelledby="critical-t critical-d" class="chart critical" font-family="-apple-system, BlinkMacSystemFont, &#x27;Segoe UI&#x27;, Helvetica, Arial, sans-serif">
+<title id="critical-t">Share of position-paper titles that push back</title><desc id="critical-d">2024: 8% of 84; 2025: 13% of 156; 2026: 25% of 397</desc>
+<rect width="760" height="250" rx="14" fill="#18201b"/>
+<text x="24" y="38" font-size="17" font-weight="700" fill="#edf3ef">The field is turning critical</text>
+<text x="24" y="60" font-size="12.5" fill="#abb8b0">Titles that push back: stop, not, beyond, rethink… (track + arXiv)</text>
+<g>
+<text x="24" y="95.5" font-size="12.5" fill="#abb8b0">2024</text>
+<path d="M76,78.0H252.5Q256.5,78.0 256.5,82.0V100.0Q256.5,104.0 252.5,104.0H76Z" fill="#2c5c42"/>
+<text x="266.5" y="96.0" font-size="14" font-weight="650" fill="#edf3ef">8%<tspan font-size="11.5" font-weight="400" fill="#abb8b0" dx="6">of 84</tspan></text>
+</g>
+<g>
+<text x="24" y="146.8" font-size="12.5" fill="#abb8b0">2025</text>
+<path d="M76,129.3H363.5Q367.5,129.3 367.5,133.3V151.3Q367.5,155.3 363.5,155.3H76Z" fill="#3b7d5c"/>
+<text x="377.5" y="147.3" font-size="14" font-weight="650" fill="#edf3ef">13%<tspan font-size="11.5" font-weight="400" fill="#abb8b0" dx="6">of 156</tspan></text>
+</g>
+<g>
+<text x="24" y="198.2" font-size="12.5" fill="#abb8b0">2026</text>
+<path d="M76,180.7H612.0Q616.0,180.7 616.0,184.7V202.7Q616.0,206.7 612.0,206.7H76Z" fill="#8dd3b3"/>
+<text x="626.0" y="200.7" font-size="20" font-weight="800" fill="#edf3ef">25%<tspan font-size="11.5" font-weight="400" fill="#abb8b0" dx="6">of 397</tspan></text>
+</g>
+</svg>
