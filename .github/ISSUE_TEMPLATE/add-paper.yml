@@ -1,0 +1,58 @@
+name: Add a position paper
+description: Suggest a missing AI/ML position paper. No git needed; the maintainer adds it.
+title: "[Add] "
+labels: ["add paper"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! In scope: papers that **argue a stance** about AI/ML (what the field should believe, measure, build or regulate). Method papers and surveys are out.
+        Search the [website](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/) first to check it is not already listed.
+  - type: input
+    id: link
+    attributes:
+      label: Paper link
+      description: arXiv, OpenReview, ACL Anthology, DOI or the venue page.
+      placeholder: https://arxiv.org/abs/2506.12345
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Venue and year
+      description: e.g. "ICML 2026 position track", "FAccT 2025", "arXiv 2026", "lab report (Org), 2025".
+    validations:
+      required: true
+  - type: textarea
+    id: stance
+    attributes:
+      label: Its position in one sentence (optional)
+      description: What does the paper argue should change? At most ~30 words, no "this paper argues".
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic (optional)
+      options:
+        - Evaluation & benchmarks
+        - Agents & autonomy
+        - Safety & alignment
+        - Governance & policy
+        - AI for science
+        - Research & open science
+        - Data & compute
+        - Models, reasoning & theory
+        - People & society
+        - Multimodal & generative media
+        - Not sure
+  - type: checkboxes
+    id: author
+    attributes:
+      label: Relationship
+      options:
+        - label: I am an author of this paper

@@ -1,9 +1,14 @@
 # Contributing
 
-Thanks for helping. Three rules cover most of it:
+Thanks for helping.
 
-1. **The READMEs are generated.** Never edit `README.md` or `README_zh.md`
-   directly — change the data or generator and rerun `scripts/build_readme.py`.
+**The quick way (no git):** [suggest a missing paper](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=add-paper.yml) or [fix an entry](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml) with a short form. Authors' corrections to their own paper's stance are especially welcome.
+
+For pull requests, three rules cover most of it:
+
+1. **The READMEs are generated.** Never edit `README.md`, `README_zh.md`,
+   `lists/` or `docs/` directly — change the data or generator and rerun
+   `bash scripts/update_all.sh`.
 2. **Every number must be reproducible.** Anything shown in a README has to come
    from a script in `scripts/` that can be rerun, so new claims need a collector
    or a stats change, not prose.
@@ -74,6 +79,6 @@ Position papers from AI/ML and adjacent venues: papers that argue a stance
 present a method or result. Surveys and opinion blog posts are out. If a paper
 is a methods paper with "position" in the abstract, it is out.
 
-Keep dependencies where they are: `requirements.txt` is pandas + matplotlib, and
+Keep dependencies where they are: `requirements.txt` is pandas only, and
 HTTP goes through `urllib` in `scripts/common.py`. Do not call external LLM APIs;
 curated corrections are reviewable text in `data/curated/stances.jsonl`.

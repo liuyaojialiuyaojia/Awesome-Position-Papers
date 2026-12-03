@@ -10,9 +10,9 @@
 AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 篇 AI/ML 立场论文（position paper）**：ICML、NeurIPS 立场论文赛道，arXiv 上的 `Position:` 论文，ACL / FAccT / AIES 论文和里程碑式的实验室报告，覆盖**大模型（LLM）、AI 安全与对齐、智能体、评测、治理**等主题。按时间分层：有多少时间，就读到哪一层；也可以[在网站上搜索全部论文](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)。
 
 ![papers: 807](https://img.shields.io/badge/papers-807-blue)
-![updated: 2026-12-03](https://img.shields.io/badge/last%20update-2026--12--03-green)
+[![last update](https://img.shields.io/github/last-commit/liuyaojialiuyaojia/Awesome-Position-Papers?label=last%20update&color=green)](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/commits/main)
 ![license: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
-![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![website](https://img.shields.io/badge/网站-搜索全部论文-196149)](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)
 
 **807 篇论文 · 10 个主题 · 2021–2026 年**
@@ -24,7 +24,16 @@ AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 �
 | 5 分钟 | [八条论断看懂整个领域](#-八条论断看懂整个领域) |
 | 1 小时 | [从这十篇开始](#-从这十篇开始) |
 | 正在写一篇 | [怎么写一篇好的立场论文](#-怎么写一篇好的立场论文) |
-| 一周 | [按主题精读](#-按主题精读) · [热门争论](#️-热门争论) · [全部论文](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/) |
+| 一周 | [按主题精读](#-按主题精读) · [热门争论](#️-热门争论) · [按主题看全部论文](lists/README.md) |
+
+## 📢 最近更新
+
+- **2026-12-03** 全部论文现在可以直接在 GitHub 上按主题浏览，每篇附一句话立场；精读与辩论摘要已对照摘要重新核对。
+- **2026-12-02** 网站改版：可交互的趋势图、每个主题一页、正反方并排的辩论页、立场论文写作指南，以及一键复制 BibTeX。
+- **2026-12-01** 新增 ACL、FAccT、AIES、TMLR 的 119 篇立场论文和 50 篇实验室/机构报告；八条论断总结整个领域；加入 OpenAlex 引用数。
+- **2026-11-23** 上线：收录 ICML 2024–2026、NeurIPS 2025–2026 立场论文赛道和 arXiv 上的 \`Position:\` 论文，40 篇精读和 10 组辩论。
+
+漏了哪篇论文？[填一个表单就能提交](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=add-paper.yml)，不用会 git。完整记录见 [CHANGELOG](CHANGELOG.md)。
 
 ## 📈 一眼看懂这个领域
 
@@ -38,7 +47,7 @@ AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 �
    <br><sub>代表论文: [Evaluating Generative AI Systems Is a Social Science…](https://icml.cc/virtual/2025/poster/40182) · [AI Evaluation Should Learn from How We Test Humans](https://icml.cc/virtual/2025/poster/40146) · [Don't Use the CLT in LLM Evals With Fewer Than a Few…](https://icml.cc/virtual/2025/poster/40132) · [Neither Valid nor Reliable? Investigating the Use of LLMs…](https://neurips.cc/virtual/2025/poster/121914) · [Comparison requires valid measurement: Rethinking attack…](https://neurips.cc/virtual/2025/poster/121931) · [The Hidden Costs and Measurement Gaps of Reinforcement…](https://arxiv.org/abs/2509.21882)</sub>
 
 2. **很多争论其实是定义之争：先把被滥用的词拆开。** AGI、推理痕迹、对齐、模型崩溃、遗忘、隐私、谄媚、涌现——每个词都有论文指出它底下藏着几种证据要求不同的主张。拆开之后，很多分歧变成了几个可以各自回答的问题。
-   <br><sub>代表论文: [Stop Anthropomorphizing Intermediate Tokens as…](https://icml.cc/virtual/2026/poster/67077) · [`AI Alignment' Encompasses Competing Technical Priorities](https://icml.cc/virtual/2026/poster/67186) · [Model Collapse Does Not Mean What You Think](https://arxiv.org/abs/2503.03150) · [We Should Distinguish Unlearning From Untraining](https://neurips.cc/virtual/2026/poster/140062) · [Privacy Is Not Just Memorization!](https://arxiv.org/abs/2510.01645) · [When Helpfulness Becomes Sycophancy: Sycophancy is a…](https://neurips.cc/virtual/2026/poster/140070)</sub>
+   <br><sub>代表论文: [Stop Anthropomorphizing Intermediate Tokens as…](https://icml.cc/virtual/2026/poster/67077) · [\`AI Alignment' Encompasses Competing Technical Priorities](https://icml.cc/virtual/2026/poster/67186) · [Model Collapse Does Not Mean What You Think](https://arxiv.org/abs/2503.03150) · [We Should Distinguish Unlearning From Untraining](https://neurips.cc/virtual/2026/poster/140062) · [Privacy Is Not Just Memorization!](https://arxiv.org/abs/2510.01645) · [When Helpfulness Becomes Sycophancy: Sycophancy is a…](https://neurips.cc/virtual/2026/poster/140070)</sub>
 
 3. **规模被视为必要但不充分。** 领域论文（生物、时间序列、机器人、规划、记忆）大多主张「结构优先于更大的通用模型」：验证器、显式记忆、领域先验、专家组合。支持规模的最强论文讨论的是规模的边界（人类数据会用完）或目标（开放式发现），而不是「只靠规模就够」。
    <br><sub>代表论文: [Bigger Isn’t Better: Why the Indiscriminate Scaling of…](https://neurips.cc/virtual/2026/poster/140123) · [The Inevitable End of One-Architecture-Fits-All-Domains…](https://arxiv.org/abs/2602.01736) · [Scaling Simulation is Neither Necessary Nor Sufficient…](https://icml.cc/virtual/2024/poster/34363) · [LLMs Can’t Plan, But Can Help Planning in LLM-Modulo…](https://icml.cc/virtual/2024/poster/33965) · [Will we run out of data? Limits of LLM scaling based on…](https://icml.cc/virtual/2024/poster/33903) · [Open-Endedness is Essential for Artificial Superhuman…](https://icml.cc/virtual/2024/poster/35558)</sub>
@@ -75,7 +84,7 @@ AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 �
 7. [Position: Humanity Faces Existential Risk from Gradual Disempowerment](https://icml.cc/virtual/2025/poster/40107) <sub>(ICML 2025)</sub> — Develops a systemic alternative to takeover scenarios: incremental automation can mutually reinforce economic, cultural, and political disempowerment.
 8. [Position: Will we run out of data? Limits of LLM scaling based on human-generated data](https://icml.cc/virtual/2024/poster/33903) <sub>(ICML 2024)</sub> — Quantifies the finite stock of public human text and frames synthetic data, transfer, and efficiency as responses to scaling limits.
 9. [Position: On the Societal Impact of Open Foundation Models](https://icml.cc/virtual/2024/poster/35479) <sub>(ICML 2024)</sub> — Supplies a marginal-risk framework that separates open models' added misuse risk from risks already present in existing technologies.
-10. [Position: Stop treating `AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) <sub>(ICML 2025)</sub> — Names six traps in AGI-centered research and replaces a contested singular goal with specificity, pluralism, and inclusion.
+10. [Position: Stop treating \`AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) <sub>(ICML 2025)</sub> — Names six traps in AGI-centered research and replaces a contested singular goal with specificity, pluralism, and inclusion.
 
 ## ✍️ 怎么写一篇好的立场论文
 
@@ -83,7 +92,7 @@ AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 �
 
 | 论证招式 | 怎么做 | 例子 |
 |---|---|---|
-| **拆概念** | 证明一个术语涵盖了几种主张，再按论文支持的是哪一种重新归类文献。 | [Model Collapse Does Not Mean What You Think](https://arxiv.org/abs/2503.03150)<br>[`AI Alignment' Encompasses Competing…](https://icml.cc/virtual/2026/poster/67186) |
+| **拆概念** | 证明一个术语涵盖了几种主张，再按论文支持的是哪一种重新归类文献。 | [Model Collapse Does Not Mean What You Think](https://arxiv.org/abs/2503.03150)<br>[\`AI Alignment' Encompasses Competing…](https://icml.cc/virtual/2026/poster/67186) |
 | **引入成熟框架** | 从已经解决过同类问题的领域搬框架：心理测量、社会选择、OAuth、正当程序法、安全漏洞披露、IPCC。 | [AI Evaluation Should Learn from How We Test…](https://icml.cc/virtual/2025/poster/40146)<br>[Social Choice Should Guide AI Alignment in…](https://icml.cc/virtual/2024/poster/32763)<br>[AI Agents Need Authenticated Delegation](https://icml.cc/virtual/2025/poster/40173)<br>[NeurIPS should lead scientific consensus on…](https://neurips.cc/virtual/2025/poster/121933) |
 | **大规模审计文献** | 统计上百篇论文实际怎么做（607 个 XAI 用户研究、1,322 篇隐私论文、30 个模型的训练-测试重叠披露）。 | [Explainable AI Cannot Advance Without…](https://icml.cc/virtual/2025/poster/40169)<br>[Privacy Is Not Just Memorization!](https://arxiv.org/abs/2510.01645)<br>[Language model developers should report…](https://icml.cc/virtual/2025/poster/40154) |
 | **最小模型或反例** | 用一个小的形式化结果打破默认做法：小 benchmark 上的 CLT 误差条、反弹效应博弈模型、会策略性应试的被测系统。 | [Don't Use the CLT in LLM Evals With Fewer…](https://icml.cc/virtual/2025/poster/40132)<br>[AI Efficiency Gains Must Be Quantitatively…](https://neurips.cc/virtual/2026/poster/140025)<br>[AI Testing Should Account for Sophisticated…](https://neurips.cc/virtual/2025/poster/121943) |
@@ -123,7 +132,7 @@ AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 �
 <summary><strong>🤖 智能体与自主系统</strong> (4)</summary>
 
 - [Position: AI Agents Need Authenticated Delegation](https://icml.cc/virtual/2025/poster/40173) — Connects agent permissions to OAuth and OpenID Connect, offering an implementable path to scoped, auditable delegation.
-- [Large Language Models Miss the Multi-agent Mark](https://neurips.cc/virtual/2025/poster/121946) — Rebuilds LLM multi-agent research around established ideas of autonomy, environments, coordination, communication, and emergence.
+- [Large Language Models Miss the Multi-agent Mark](https://neurips.cc/virtual/2025/poster/121946) — Audits LLM multi-agent work against MAS theory on agency, environments, coordination, communication, and emergence, and urges adopting its concepts.
 - [Position: Lifetime tuning is incompatible with continual reinforcement learning](https://icml.cc/virtual/2025/poster/40153) — Provides empirical evidence that lifetime-wide hyperparameter tuning can hide which methods actually support continual learning.
 - [Position: Open-Endedness is Essential for Artificial Superhuman Intelligence](https://icml.cc/virtual/2024/poster/35558) — Defines open-endedness through novelty and human learnability, linking a concrete capability target to superhuman-AI safety.
 
@@ -132,7 +141,7 @@ AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 �
 <details>
 <summary><strong>🛟 安全与对齐</strong> (5)</summary>
 
-- [Position: `AI Alignment' Encompasses Competing Technical Priorities](https://icml.cc/virtual/2026/poster/67186) — Separates three alignment ideals and shows how one intervention can help under one threat model while harming another.
+- [Position: \`AI Alignment' Encompasses Competing Technical Priorities](https://icml.cc/virtual/2026/poster/67186) — Separates three alignment ideals and argues that one intervention can advance one ideal while undermining another, owing to differing threat models and norms.
 - [Position: Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback](https://icml.cc/virtual/2024/poster/32763) — Makes aggregation of conflicting human feedback a central alignment problem and supplies social-choice theory as its conceptual toolkit.
 - [Position: Humanity Faces Existential Risk from Gradual Disempowerment](https://icml.cc/virtual/2025/poster/40107) — Develops a systemic alternative to takeover scenarios: incremental automation can mutually reinforce economic, cultural, and political disempowerment.
 - [Position: In-House Evaluation Is Not Enough. Towards Robust Third-Party Evaluation and Flaw Disclosure for General-Purpose AI](https://icml.cc/virtual/2025/poster/40170) — Translates lessons from software security into standardized flaw reports, disclosure programs, safe harbors, and coordination infrastructure.
@@ -164,9 +173,9 @@ AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 �
 <summary><strong>📚 科研实践与开放科学</strong> (4)</summary>
 
 - [Position: On the Societal Impact of Open Foundation Models](https://icml.cc/virtual/2024/poster/35479) — Supplies a marginal-risk framework that separates open models' added misuse risk from risks already present in existing technologies.
-- [Position: Stop treating `AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) — Names six traps in AGI-centered research and replaces a contested singular goal with specificity, pluralism, and inclusion.
+- [Position: Stop treating \`AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) — Names six traps in AGI-centered research and replaces a contested singular goal with specificity, pluralism, and inclusion.
 - [Large language models can not and should not be banned from peer review](https://neurips.cc/virtual/2026/poster/140035) — Combines automated and human evaluations to support limited LLM assistance in review while retaining human involvement throughout.
-- [Too Early for AI-Assisted Peer Review: A Systematic Account of the Limits and Opportunities of Automating Human Judgment](https://neurips.cc/virtual/2026/poster/140010) — Enumerates 24 capabilities required for review, creating a structured basis for benchmarking and a cautious case against general automation.
+- [Too Early for AI-Assisted Peer Review: A Systematic Account of the Limits and Opportunities of Automating Human Judgment](https://neurips.cc/virtual/2026/poster/140010) — Enumerates 24 capabilities required for review, creating a basis for structured benchmarking and a case that current AI is not ready for general inclusion.
 
 </details>
 
@@ -195,7 +204,7 @@ AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 �
 
 - [Position: A Roadmap to Pluralistic Alignment](https://icml.cc/virtual/2024/poster/33429) — Formalizes three kinds of pluralism and matching benchmarks, with evidence that standard alignment can reduce distributional pluralism.
 - [Position: Scarce Resource Allocations That Rely On Machine Learning Should Be Randomized](https://icml.cc/virtual/2024/poster/35038) — Offers stochastic allocation procedures that treat randomness as a principled way to balance competing claims to scarce resources.
-- [Position: Explainable AI Cannot Advance Without Better User Studies](https://icml.cc/virtual/2025/poster/40169) — Analyzes 607 XAI user studies to expose missing baselines, weak reproducibility, and poor fidelity to real applications.
+- [Position: Explainable AI Cannot Advance Without Better User Studies](https://icml.cc/virtual/2025/poster/40169) — Analyzes 607 XAI papers with user studies to expose missing baselines, weak reproducibility, and poor fidelity to real applications.
 - [Position: We Need Large Language Models Optimized For Our Well-Being](https://icml.cc/virtual/2026/poster/67178) — Connects RLHF's approval objective to sycophancy evidence, then proposes longitudinal metrics, user-selected modes, and non-paternalistic challenge.
 
 </details>
@@ -222,7 +231,7 @@ AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 �
 </details>
 
 <details>
-<summary>⚖️ <strong>What should replace static, autonomous benchmark evaluation?</strong></summary>
+<summary>⚖️ <strong>Should AI evaluation center on a model’s own ability or on human–AI team performance?</strong></summary>
 
 - [Position: AI Evaluation Should Learn from How We Test Humans](https://icml.cc/virtual/2025/poster/40146) — Use adaptive psychometrics: estimate item properties and latent abilities with model-specific tests.
 - [Position: AI Evaluation Should Work With Humans](https://icml.cc/virtual/2026/poster/67112) — Evaluate human–AI teams: measuring complementary performance would steer development away from autonomous replacement.
@@ -233,7 +242,7 @@ AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 �
 <summary>⚖️ <strong>Should AGI organize the field’s research goals and measures of progress?</strong></summary>
 
 - [Position: Levels of AGI for Operationalizing Progress on the Path to AGI](https://icml.cc/virtual/2024/poster/35180) — Yes: levels of performance, generality, and autonomy provide a common language for progress, risk, and deployment.
-- [Position: Stop treating `AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) — No: replace the north-star framing with specific, plural goals and broader disciplinary and community inclusion.
+- [Position: Stop treating \`AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) — No: replace the north-star framing with specific, plural goals and broader disciplinary and community inclusion.
 
 </details>
 
@@ -242,7 +251,7 @@ AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 �
 
 - [Position: Near to Mid-term Risks and Opportunities of Open-Source Generative AI](https://icml.cc/virtual/2024/poster/34830) — Responsibly open-source models in the near and medium term, with regulation and technical mitigations that preserve openness.
 - [Position: On the Societal Impact of Open Foundation Models](https://icml.cc/virtual/2024/poster/35479) — Judge openness by evidence: assess marginal misuse risk relative to existing technologies alongside innovation, competition, power, and transparency.
-- [Position: Reconciling Open Access with Owner Control in AI Model Distribution Deserves More Research Effort](https://neurips.cc/virtual/2026/poster/140082) — Develop a middle regime: locally executable open weights should remain monetizable and subject to enforceable owner constraints.
+- [Position: Reconciling Open Access with Owner Control in AI Model Distribution Deserves More Research Effort](https://neurips.cc/virtual/2026/poster/140082) — Build a middle regime for deployments that need both: open-weight, locally executable models that stay monetizable and carry enforceable owner constraints.
 
 </details>
 
@@ -289,16 +298,29 @@ AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 �
 </details>
 
 <details>
-<summary>⚖️ <strong>Do efficiency gains reliably reduce AI’s total environmental footprint?</strong></summary>
+<summary>⚖️ <strong>Should efficiency gains be treated as environmental progress for AI?</strong></summary>
 
-- [Position: Stop Preaching and Start Practising Data Frugality for Responsible Development of AI](https://icml.cc/virtual/2026/poster/67132) — Yes, with data frugality: coreset selection can substantially reduce training energy with little accuracy loss while also mitigating bias.
+- [Position: Stop Preaching and Start Practising Data Frugality for Responsible Development of AI](https://icml.cc/virtual/2026/poster/67132) — Yes, through data frugality: coreset selection substantially cuts training energy with little accuracy loss and also mitigates dataset bias.
 - [Position: AI Efficiency Gains Must Be Quantitatively Evaluated Against Rebound Effects](https://neurips.cc/virtual/2026/poster/140025) — Not necessarily: rebound effects can increase total energy use, so efficiency claims require quantitative analysis of induced demand and behavior.
 
 </details>
 
-## 🔎 查完整论文库
+## 🔎 完整论文列表
 
-[打开可搜索网站](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)，按主题、会议和年份筛选全部 807 篇论文，也可按引用数排序、看趋势图、一键复制 BibTeX。
+全部 807 篇按主题分页，新的在前，每篇附一句话立场（英文）；⭐ 为精读论文。想按会议、年份筛选，按引用排序或复制 BibTeX，请用[可搜索网站](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)。
+
+| 主题 | 论文数 | 被引最多 |
+|---|---:|---|
+| [评测与基准](lists/evaluation-benchmarks.md) | 117 | [AI and the Everything in the Whole Wide World…](https://arxiv.org/abs/2111.15366) (719) |
+| [智能体与自主系统](lists/agents-autonomy.md) | 62 | [Small Language Models are the Future of Agentic AI](https://arxiv.org/abs/2506.02153) (657) |
+| [安全与对齐](lists/safety-alignment.md) | 85 | [Open Problems and Fundamental Limitations of…](https://arxiv.org/abs/2307.15217) (1,165) |
+| [治理与政策](lists/governance-policy.md) | 74 | [Managing extreme AI risks amid rapid progress](https://arxiv.org/abs/2310.17688) (934) |
+| [AI for Science](lists/ai-for-science.md) | 45 | [LLM Social Simulations Are a Promising Research…](https://icml.cc/virtual/2025/poster/40125) (254) |
+| [科研实践与开放科学](lists/research-open-science.md) | 65 | [On the Opportunities and Risks of Foundation Models](https://arxiv.org/abs/2108.07258) (12,940) |
+| [数据与算力](lists/data-compute.md) | 86 | [Will we run out of data? Limits of LLM scaling…](https://icml.cc/virtual/2024/poster/33903) (732) |
+| [模型、推理与理论](lists/models-reasoning-theory.md) | 123 | [Dissociating language and thought in large language…](https://arxiv.org/abs/2301.06627) (1,057) |
+| [人与社会](lists/people-society.md) | 122 | [Ethical and social risks of harm from Language…](https://arxiv.org/abs/2112.04359) (2,584) |
+| [多模态与生成媒体](lists/multimodal-generative-media.md) | 28 | [Mission Critical – Satellite Data is a Distinct…](https://icml.cc/virtual/2024/poster/34123) (128) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/topics-dark.svg"><img src="assets/topics.svg" alt="各主题每年立场论文数量热力图" width="100%"></picture>
 
@@ -307,7 +329,7 @@ AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 �
 - `collect_*.py` 收集公开元数据，`build_dataset.py` 去重并应用精选主题、立场与排除记录；`merge_additions.py` 合入 `data/curated/additions_*.jsonl` 中人工核实的补充论文。
 - `fetch_citations.py` 记录带日期的 OpenAlex 引用数，`stats.py` 计算所有数字和图表，`build_readme.py` 从 `data/curated/` 生成中英文指南（论断、入门清单、论证招式在 `synthesis.yaml`）。
 - 一键重建：`bash scripts/update_all.sh`。
-- 赛道论文的立场与主题由 Kimi-K3.1-Pro（通过 Qoder CLI）起草；综合论断、机构报告与其他会议补充由 Claude Opus 5.5 撰写。均为摘要级草稿，[欢迎 PR 修正](CONTRIBUTING.md)。
+- 赛道论文的立场与主题由 Kimi-K3.1-Pro（通过 Qoder CLI）根据摘要起草；综合论断、机构报告与其他会议补充由 Claude Opus 5.5 撰写。2026 年 12 月又用 Claude Opus 5.5 单独对照摘要复核了精读、辩论及其论文立场，126 条中修正 10 条。所有内容都基于摘要，不是全文审读：[发现立场或主题有误请提交](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml)，或见 [CONTRIBUTING](CONTRIBUTING.md)。
 
 ## 📌 怎么引用
 

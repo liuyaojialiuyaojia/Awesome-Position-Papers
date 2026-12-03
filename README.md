@@ -10,9 +10,9 @@
 A curated, data-backed list of **807 AI/ML position papers**: the ICML and NeurIPS position tracks, arXiv `Position:` papers, ACL / FAccT / AIES and landmark lab reports, on **LLMs, AI safety & alignment, agents, evaluation, governance** and more. These are the papers that argue what the field should believe, measure, build, or regulate; read down to the depth you have time for, or [search them all](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/).
 
 ![papers: 807](https://img.shields.io/badge/papers-807-blue)
-![last update: 2026-12-03](https://img.shields.io/badge/last%20update-2026--12--03-green)
+[![last update](https://img.shields.io/github/last-commit/liuyaojialiuyaojia/Awesome-Position-Papers?label=last%20update&color=green)](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/commits/main)
 ![license: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
-![PRs: welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+[![PRs: welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
 [![website](https://img.shields.io/badge/website-search%20all%20papers-196149)](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)
 
 **807 papers · 10 topics · 2021–2026**
@@ -24,7 +24,16 @@ Sources: **ICML 2024–2026** and **NeurIPS 2025–2026** position tracks; arXiv
 | 5 minutes | [The field in eight theses](#the-field-in-eight-theses) |
 | 1 hour | [Start here: ten papers](#start-here-ten-papers) |
 | Writing one | [How to write a strong position paper](#how-to-write-a-strong-position-paper) |
-| A week | [Essential reads](#essential-reads) · [Hot debates](#hot-debates) · [all papers](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/) |
+| A week | [Essential reads](#essential-reads) · [Hot debates](#hot-debates) · [all papers by topic](lists/README.md) |
+
+## News
+
+- **2026-12-03** Every paper is now readable on GitHub: one page per topic, each with its position in one sentence. Essential reads and debate summaries re-checked against the abstracts.
+- **2026-12-02** New website: interactive trend charts, a page per topic, debates side by side, a guide to writing a position paper, and one-click BibTeX.
+- **2026-12-01** Added 119 position papers from ACL, FAccT, AIES and TMLR and 50 lab and institute reports; eight theses that sum up the field; OpenAlex citation counts.
+- **2026-11-23** Launched with the ICML 2024–2026 and NeurIPS 2025–2026 position tracks and arXiv \`Position:\` papers, 40 essential reads and 10 debates.
+
+Missing a paper? [Add it in one form](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=add-paper.yml) — no git needed. Full history: [CHANGELOG](CHANGELOG.md).
 
 ## The field at a glance
 
@@ -38,7 +47,7 @@ What the 2024–2026 position-track papers collectively argue, compressed. Each 
    <br><sub>Read: [Evaluating Generative AI Systems Is a Social Science…](https://icml.cc/virtual/2025/poster/40182) · [AI Evaluation Should Learn from How We Test Humans](https://icml.cc/virtual/2025/poster/40146) · [Don't Use the CLT in LLM Evals With Fewer Than a Few…](https://icml.cc/virtual/2025/poster/40132) · [Neither Valid nor Reliable? Investigating the Use of LLMs…](https://neurips.cc/virtual/2025/poster/121914) · [Comparison requires valid measurement: Rethinking attack…](https://neurips.cc/virtual/2025/poster/121931) · [The Hidden Costs and Measurement Gaps of Reinforcement…](https://arxiv.org/abs/2509.21882)</sub>
 
 2. **Many disputes are definitional: split the overloaded word first.** AGI, reasoning traces, alignment, model collapse, unlearning, privacy, sycophancy and emergence each have a paper showing that one word hides several claims with different evidence. Once the senses are separated, much of the disagreement turns into separate, answerable questions.
-   <br><sub>Read: [Stop Anthropomorphizing Intermediate Tokens as…](https://icml.cc/virtual/2026/poster/67077) · [`AI Alignment' Encompasses Competing Technical Priorities](https://icml.cc/virtual/2026/poster/67186) · [Model Collapse Does Not Mean What You Think](https://arxiv.org/abs/2503.03150) · [We Should Distinguish Unlearning From Untraining](https://neurips.cc/virtual/2026/poster/140062) · [Privacy Is Not Just Memorization!](https://arxiv.org/abs/2510.01645) · [When Helpfulness Becomes Sycophancy: Sycophancy is a…](https://neurips.cc/virtual/2026/poster/140070)</sub>
+   <br><sub>Read: [Stop Anthropomorphizing Intermediate Tokens as…](https://icml.cc/virtual/2026/poster/67077) · [\`AI Alignment' Encompasses Competing Technical Priorities](https://icml.cc/virtual/2026/poster/67186) · [Model Collapse Does Not Mean What You Think](https://arxiv.org/abs/2503.03150) · [We Should Distinguish Unlearning From Untraining](https://neurips.cc/virtual/2026/poster/140062) · [Privacy Is Not Just Memorization!](https://arxiv.org/abs/2510.01645) · [When Helpfulness Becomes Sycophancy: Sycophancy is a…](https://neurips.cc/virtual/2026/poster/140070)</sub>
 
 3. **Scale is treated as necessary but not sufficient.** Domain papers (biology, time series, robotics, planning, memory) mostly argue for structure over bigger generic models: verifiers, explicit memory, domain priors, specialist ensembles. The strongest pro-scale entries argue about scale's limits (finite human data) or its goal (open-ended discovery), not that scale alone suffices.
    <br><sub>Read: [Bigger Isn’t Better: Why the Indiscriminate Scaling of…](https://neurips.cc/virtual/2026/poster/140123) · [The Inevitable End of One-Architecture-Fits-All-Domains…](https://arxiv.org/abs/2602.01736) · [Scaling Simulation is Neither Necessary Nor Sufficient…](https://icml.cc/virtual/2024/poster/34363) · [LLMs Can’t Plan, But Can Help Planning in LLM-Modulo…](https://icml.cc/virtual/2024/poster/33965) · [Will we run out of data? Limits of LLM scaling based on…](https://icml.cc/virtual/2024/poster/33903) · [Open-Endedness is Essential for Artificial Superhuman…](https://icml.cc/virtual/2024/poster/35558)</sub>
@@ -75,7 +84,7 @@ One paper per big idea above, plus two that set the terms of the open-model and 
 7. [Position: Humanity Faces Existential Risk from Gradual Disempowerment](https://icml.cc/virtual/2025/poster/40107) <sub>(ICML 2025)</sub> — Develops a systemic alternative to takeover scenarios: incremental automation can mutually reinforce economic, cultural, and political disempowerment.
 8. [Position: Will we run out of data? Limits of LLM scaling based on human-generated data](https://icml.cc/virtual/2024/poster/33903) <sub>(ICML 2024)</sub> — Quantifies the finite stock of public human text and frames synthetic data, transfer, and efficiency as responses to scaling limits.
 9. [Position: On the Societal Impact of Open Foundation Models](https://icml.cc/virtual/2024/poster/35479) <sub>(ICML 2024)</sub> — Supplies a marginal-risk framework that separates open models' added misuse risk from risks already present in existing technologies.
-10. [Position: Stop treating `AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) <sub>(ICML 2025)</sub> — Names six traps in AGI-centered research and replaces a contested singular goal with specificity, pluralism, and inclusion.
+10. [Position: Stop treating \`AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) <sub>(ICML 2025)</sub> — Names six traps in AGI-centered research and replaces a contested singular goal with specificity, pluralism, and inclusion.
 
 ## How to write a strong position paper
 
@@ -83,7 +92,7 @@ Most position papers are agenda roadmaps ("field Y should adopt X"); the title a
 
 | Move | What it does | Examples |
 |---|---|---|
-| **Split a concept** | Show one term covers several claims, then sort the literature by which one it supports. | [Model Collapse Does Not Mean What You Think](https://arxiv.org/abs/2503.03150)<br>[`AI Alignment' Encompasses Competing…](https://icml.cc/virtual/2026/poster/67186) |
+| **Split a concept** | Show one term covers several claims, then sort the literature by which one it supports. | [Model Collapse Does Not Mean What You Think](https://arxiv.org/abs/2503.03150)<br>[\`AI Alignment' Encompasses Competing…](https://icml.cc/virtual/2026/poster/67186) |
 | **Import a mature framework** | Bring a field that already solved the problem: psychometrics, social choice, OAuth, due-process law, security disclosure, the IPCC. | [AI Evaluation Should Learn from How We Test…](https://icml.cc/virtual/2025/poster/40146)<br>[Social Choice Should Guide AI Alignment in…](https://icml.cc/virtual/2024/poster/32763)<br>[AI Agents Need Authenticated Delegation](https://icml.cc/virtual/2025/poster/40173)<br>[NeurIPS should lead scientific consensus on…](https://neurips.cc/virtual/2025/poster/121933) |
 | **Audit the literature at scale** | Count what hundreds of papers actually do (607 XAI user studies, 1,322 privacy papers, overlap reporting in 30 models). | [Explainable AI Cannot Advance Without…](https://icml.cc/virtual/2025/poster/40169)<br>[Privacy Is Not Just Memorization!](https://arxiv.org/abs/2510.01645)<br>[Language model developers should report…](https://icml.cc/virtual/2025/poster/40154) |
 | **A minimal model or counterexample** | One small formal result that breaks the default: CLT error bars on small benchmarks, a rebound-effect game, strategic test-takers. | [Don't Use the CLT in LLM Evals With Fewer…](https://icml.cc/virtual/2025/poster/40132)<br>[AI Efficiency Gains Must Be Quantitatively…](https://neurips.cc/virtual/2026/poster/140025)<br>[AI Testing Should Account for Sophisticated…](https://neurips.cc/virtual/2025/poster/121943) |
@@ -123,7 +132,7 @@ Most position papers are agenda roadmaps ("field Y should adopt X"); the title a
 <summary><strong>Agents &amp; autonomy</strong> (4)</summary>
 
 - [Position: AI Agents Need Authenticated Delegation](https://icml.cc/virtual/2025/poster/40173) — Connects agent permissions to OAuth and OpenID Connect, offering an implementable path to scoped, auditable delegation.
-- [Large Language Models Miss the Multi-agent Mark](https://neurips.cc/virtual/2025/poster/121946) — Rebuilds LLM multi-agent research around established ideas of autonomy, environments, coordination, communication, and emergence.
+- [Large Language Models Miss the Multi-agent Mark](https://neurips.cc/virtual/2025/poster/121946) — Audits LLM multi-agent work against MAS theory on agency, environments, coordination, communication, and emergence, and urges adopting its concepts.
 - [Position: Lifetime tuning is incompatible with continual reinforcement learning](https://icml.cc/virtual/2025/poster/40153) — Provides empirical evidence that lifetime-wide hyperparameter tuning can hide which methods actually support continual learning.
 - [Position: Open-Endedness is Essential for Artificial Superhuman Intelligence](https://icml.cc/virtual/2024/poster/35558) — Defines open-endedness through novelty and human learnability, linking a concrete capability target to superhuman-AI safety.
 
@@ -132,7 +141,7 @@ Most position papers are agenda roadmaps ("field Y should adopt X"); the title a
 <details>
 <summary><strong>Safety &amp; alignment</strong> (5)</summary>
 
-- [Position: `AI Alignment' Encompasses Competing Technical Priorities](https://icml.cc/virtual/2026/poster/67186) — Separates three alignment ideals and shows how one intervention can help under one threat model while harming another.
+- [Position: \`AI Alignment' Encompasses Competing Technical Priorities](https://icml.cc/virtual/2026/poster/67186) — Separates three alignment ideals and argues that one intervention can advance one ideal while undermining another, owing to differing threat models and norms.
 - [Position: Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback](https://icml.cc/virtual/2024/poster/32763) — Makes aggregation of conflicting human feedback a central alignment problem and supplies social-choice theory as its conceptual toolkit.
 - [Position: Humanity Faces Existential Risk from Gradual Disempowerment](https://icml.cc/virtual/2025/poster/40107) — Develops a systemic alternative to takeover scenarios: incremental automation can mutually reinforce economic, cultural, and political disempowerment.
 - [Position: In-House Evaluation Is Not Enough. Towards Robust Third-Party Evaluation and Flaw Disclosure for General-Purpose AI](https://icml.cc/virtual/2025/poster/40170) — Translates lessons from software security into standardized flaw reports, disclosure programs, safe harbors, and coordination infrastructure.
@@ -164,9 +173,9 @@ Most position papers are agenda roadmaps ("field Y should adopt X"); the title a
 <summary><strong>Research &amp; open science</strong> (4)</summary>
 
 - [Position: On the Societal Impact of Open Foundation Models](https://icml.cc/virtual/2024/poster/35479) — Supplies a marginal-risk framework that separates open models' added misuse risk from risks already present in existing technologies.
-- [Position: Stop treating `AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) — Names six traps in AGI-centered research and replaces a contested singular goal with specificity, pluralism, and inclusion.
+- [Position: Stop treating \`AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) — Names six traps in AGI-centered research and replaces a contested singular goal with specificity, pluralism, and inclusion.
 - [Large language models can not and should not be banned from peer review](https://neurips.cc/virtual/2026/poster/140035) — Combines automated and human evaluations to support limited LLM assistance in review while retaining human involvement throughout.
-- [Too Early for AI-Assisted Peer Review: A Systematic Account of the Limits and Opportunities of Automating Human Judgment](https://neurips.cc/virtual/2026/poster/140010) — Enumerates 24 capabilities required for review, creating a structured basis for benchmarking and a cautious case against general automation.
+- [Too Early for AI-Assisted Peer Review: A Systematic Account of the Limits and Opportunities of Automating Human Judgment](https://neurips.cc/virtual/2026/poster/140010) — Enumerates 24 capabilities required for review, creating a basis for structured benchmarking and a case that current AI is not ready for general inclusion.
 
 </details>
 
@@ -195,7 +204,7 @@ Most position papers are agenda roadmaps ("field Y should adopt X"); the title a
 
 - [Position: A Roadmap to Pluralistic Alignment](https://icml.cc/virtual/2024/poster/33429) — Formalizes three kinds of pluralism and matching benchmarks, with evidence that standard alignment can reduce distributional pluralism.
 - [Position: Scarce Resource Allocations That Rely On Machine Learning Should Be Randomized](https://icml.cc/virtual/2024/poster/35038) — Offers stochastic allocation procedures that treat randomness as a principled way to balance competing claims to scarce resources.
-- [Position: Explainable AI Cannot Advance Without Better User Studies](https://icml.cc/virtual/2025/poster/40169) — Analyzes 607 XAI user studies to expose missing baselines, weak reproducibility, and poor fidelity to real applications.
+- [Position: Explainable AI Cannot Advance Without Better User Studies](https://icml.cc/virtual/2025/poster/40169) — Analyzes 607 XAI papers with user studies to expose missing baselines, weak reproducibility, and poor fidelity to real applications.
 - [Position: We Need Large Language Models Optimized For Our Well-Being](https://icml.cc/virtual/2026/poster/67178) — Connects RLHF's approval objective to sycophancy evidence, then proposes longitudinal metrics, user-selected modes, and non-paternalistic challenge.
 
 </details>
@@ -222,7 +231,7 @@ Most position papers are agenda roadmaps ("field Y should adopt X"); the title a
 </details>
 
 <details>
-<summary>⚖️ <strong>What should replace static, autonomous benchmark evaluation?</strong></summary>
+<summary>⚖️ <strong>Should AI evaluation center on a model’s own ability or on human–AI team performance?</strong></summary>
 
 - [Position: AI Evaluation Should Learn from How We Test Humans](https://icml.cc/virtual/2025/poster/40146) — Use adaptive psychometrics: estimate item properties and latent abilities with model-specific tests.
 - [Position: AI Evaluation Should Work With Humans](https://icml.cc/virtual/2026/poster/67112) — Evaluate human–AI teams: measuring complementary performance would steer development away from autonomous replacement.
@@ -233,7 +242,7 @@ Most position papers are agenda roadmaps ("field Y should adopt X"); the title a
 <summary>⚖️ <strong>Should AGI organize the field’s research goals and measures of progress?</strong></summary>
 
 - [Position: Levels of AGI for Operationalizing Progress on the Path to AGI](https://icml.cc/virtual/2024/poster/35180) — Yes: levels of performance, generality, and autonomy provide a common language for progress, risk, and deployment.
-- [Position: Stop treating `AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) — No: replace the north-star framing with specific, plural goals and broader disciplinary and community inclusion.
+- [Position: Stop treating \`AGI' as the north-star goal of AI research](https://icml.cc/virtual/2025/poster/40183) — No: replace the north-star framing with specific, plural goals and broader disciplinary and community inclusion.
 
 </details>
 
@@ -242,7 +251,7 @@ Most position papers are agenda roadmaps ("field Y should adopt X"); the title a
 
 - [Position: Near to Mid-term Risks and Opportunities of Open-Source Generative AI](https://icml.cc/virtual/2024/poster/34830) — Responsibly open-source models in the near and medium term, with regulation and technical mitigations that preserve openness.
 - [Position: On the Societal Impact of Open Foundation Models](https://icml.cc/virtual/2024/poster/35479) — Judge openness by evidence: assess marginal misuse risk relative to existing technologies alongside innovation, competition, power, and transparency.
-- [Position: Reconciling Open Access with Owner Control in AI Model Distribution Deserves More Research Effort](https://neurips.cc/virtual/2026/poster/140082) — Develop a middle regime: locally executable open weights should remain monetizable and subject to enforceable owner constraints.
+- [Position: Reconciling Open Access with Owner Control in AI Model Distribution Deserves More Research Effort](https://neurips.cc/virtual/2026/poster/140082) — Build a middle regime for deployments that need both: open-weight, locally executable models that stay monetizable and carry enforceable owner constraints.
 
 </details>
 
@@ -289,16 +298,29 @@ Most position papers are agenda roadmaps ("field Y should adopt X"); the title a
 </details>
 
 <details>
-<summary>⚖️ <strong>Do efficiency gains reliably reduce AI’s total environmental footprint?</strong></summary>
+<summary>⚖️ <strong>Should efficiency gains be treated as environmental progress for AI?</strong></summary>
 
-- [Position: Stop Preaching and Start Practising Data Frugality for Responsible Development of AI](https://icml.cc/virtual/2026/poster/67132) — Yes, with data frugality: coreset selection can substantially reduce training energy with little accuracy loss while also mitigating bias.
+- [Position: Stop Preaching and Start Practising Data Frugality for Responsible Development of AI](https://icml.cc/virtual/2026/poster/67132) — Yes, through data frugality: coreset selection substantially cuts training energy with little accuracy loss and also mitigates dataset bias.
 - [Position: AI Efficiency Gains Must Be Quantitatively Evaluated Against Rebound Effects](https://neurips.cc/virtual/2026/poster/140025) — Not necessarily: rebound effects can increase total energy use, so efficiency claims require quantitative analysis of induced demand and behavior.
 
 </details>
 
 ## Full paper list
 
-[Open the searchable website](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/) for all 807 papers, with topic/venue/year filters, citation sorting, trends and BibTeX.
+All 807 papers, one page per topic, newest first, each with its position in one sentence. ⭐ marks the essential reads. For filters, citation sorting and BibTeX, use the [searchable website](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/).
+
+| Topic | Papers | Most cited |
+|---|---:|---|
+| [Evaluation & benchmarks](lists/evaluation-benchmarks.md) | 117 | [AI and the Everything in the Whole Wide World…](https://arxiv.org/abs/2111.15366) (719) |
+| [Agents & autonomy](lists/agents-autonomy.md) | 62 | [Small Language Models are the Future of Agentic AI](https://arxiv.org/abs/2506.02153) (657) |
+| [Safety & alignment](lists/safety-alignment.md) | 85 | [Open Problems and Fundamental Limitations of…](https://arxiv.org/abs/2307.15217) (1,165) |
+| [Governance & policy](lists/governance-policy.md) | 74 | [Managing extreme AI risks amid rapid progress](https://arxiv.org/abs/2310.17688) (934) |
+| [AI for science](lists/ai-for-science.md) | 45 | [LLM Social Simulations Are a Promising Research…](https://icml.cc/virtual/2025/poster/40125) (254) |
+| [Research & open science](lists/research-open-science.md) | 65 | [On the Opportunities and Risks of Foundation Models](https://arxiv.org/abs/2108.07258) (12,940) |
+| [Data & compute](lists/data-compute.md) | 86 | [Will we run out of data? Limits of LLM scaling…](https://icml.cc/virtual/2024/poster/33903) (732) |
+| [Models, reasoning & theory](lists/models-reasoning-theory.md) | 123 | [Dissociating language and thought in large language…](https://arxiv.org/abs/2301.06627) (1,057) |
+| [People & society](lists/people-society.md) | 122 | [Ethical and social risks of harm from Language…](https://arxiv.org/abs/2112.04359) (2,584) |
+| [Multimodal & generative media](lists/multimodal-generative-media.md) | 28 | [Mission Critical – Satellite Data is a Distinct…](https://icml.cc/virtual/2024/poster/34123) (128) |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/topics-dark.svg"><img src="assets/topics.svg" alt="Heatmap of position papers per topic and year" width="100%"></picture>
 
@@ -307,7 +329,7 @@ Most position papers are agenda roadmaps ("field Y should adopt X"); the title a
 - `collect_*.py` gathers public metadata; `build_dataset.py` deduplicates it and applies curated topics, stances, and exclusions; `merge_additions.py` adds the hand-verified rows in `data/curated/additions_*.jsonl`.
 - `fetch_citations.py` records dated OpenAlex counts; `stats.py` computes every number and chart; `build_readme.py` generates both guides from `data/curated/` (theses, starter list and moves live in `synthesis.yaml`).
 - Rebuild everything with `bash scripts/update_all.sh`.
-- Track-paper stances and topics were drafted by Kimi-K3.1-Pro (via Qoder CLI); the synthesis, lab reports and other-venue additions by Claude Opus 5.5. All are abstract-level drafts—[corrections are welcome](CONTRIBUTING.md).
+- Track-paper stances and topics were drafted from the abstracts by Kimi-K3.1-Pro (via Qoder CLI); the synthesis, lab reports and other-venue additions by Claude Opus 5.5. The essential reads, the debates and their papers' stances were re-checked against the abstracts in a separate Claude Opus 5.5 pass in December 2026, which corrected 10 of 126 items. Everything is abstract-level, not a full-text review: [report a wrong stance or topic](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml) or see [CONTRIBUTING](CONTRIBUTING.md).
 
 ## Citation
 

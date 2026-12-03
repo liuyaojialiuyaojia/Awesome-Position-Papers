@@ -1,5 +1,7 @@
 # Report — Task v1
 
+> **Historical record.** This file describes the first data build (2026-11-22/23): its counts, methods and known gaps as of then. Current numbers are in [`data/stats.json`](data/stats.json) and the [README](README.md); later changes are in [CHANGELOG.md](CHANGELOG.md). In particular, the extractive stance drafts described below were replaced by model-written one-sentence stances (`data/curated/stances.jsonl`), and the dataset has grown from 638 to 807 public papers.
+
 This file documents the first full build of the dataset: what was collected,
 how many papers each source produced, which sources failed, known gaps, and
 the exact commands to rerun everything.

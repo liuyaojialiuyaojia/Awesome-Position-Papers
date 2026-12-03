@@ -14,8 +14,8 @@ debates:
         side: "Wait: current systems are too unreliable, insufficiently tested, and exposed to security and ethical problems for general inclusion."
 
   - id: evaluation-beyond-static-benchmarks
-    question: "What should replace static, autonomous benchmark evaluation?"
-    context: "Both reject fixed test-set averages as sufficient, but optimize for different objects: latent model ability or human–AI team performance."
+    question: "Should AI evaluation center on a model’s own ability or on human–AI team performance?"
+    context: "One paper refines how to measure a model’s latent ability; the other argues that measuring models in isolation steers development toward replacing humans."
     papers:
       - id: "2306.10512"
         side: "Use adaptive psychometrics: estimate item properties and latent abilities with model-specific tests."
@@ -33,14 +33,14 @@ debates:
 
   - id: foundation-model-access
     question: "How openly should foundation models be distributed?"
-    context: "The disagreement concerns not only benefits and risks, but whether unrestricted weights or an owner-controlled middle regime is the right default."
+    context: "The papers differ on what should decide release: a presumption of responsible open-sourcing, case-by-case evidence of marginal risk, or a new middle regime for deployments needing both local execution and owner control."
     papers:
       - id: "2404.17047"
         side: "Responsibly open-source models in the near and medium term, with regulation and technical mitigations that preserve openness."
       - id: "2403.07918"
         side: "Judge openness by evidence: assess marginal misuse risk relative to existing technologies alongside innovation, competition, power, and transparency."
       - id: "x8e6a2bd7c1a2"
-        side: "Develop a middle regime: locally executable open weights should remain monetizable and subject to enforceable owner constraints."
+        side: "Build a middle regime for deployments that need both: open-weight, locally executable models that stay monetizable and carry enforceable owner constraints."
 
   - id: alignment-with-conflicting-values
     question: "How should alignment handle conflicting human values?"
@@ -84,7 +84,7 @@ debates:
 
   - id: model-collapse-threat
     question: "How serious is the threat of model collapse from synthetic training data?"
-    context: "The papers agree the phenomenon matters but dispute whether catastrophic narratives obscure realistic risks or neglect marginalized communities."
+    context: "Both treat collapse as worth studying, but one argues prominent collapse scenarios rest on unrealistic, avoidable conditions while the other argues collapse already threatens low-resource communities."
     papers:
       - id: "2503.03150"
         side: "Do not treat collapse as an inevitable catastrophe: several prominent scenarios depend on unrealistic, avoidable conditions."
@@ -92,10 +92,10 @@ debates:
         side: "Treat it as a democratization threat: tail-data degradation and lower training efficiency disproportionately harm low-resource communities."
 
   - id: efficiency-and-rebound
-    question: "Do efficiency gains reliably reduce AI’s total environmental footprint?"
-    context: "Reducing training resources can cut measured energy use, but cheaper computation can also induce more demand and more intensive execution."
+    question: "Should efficiency gains be treated as environmental progress for AI?"
+    context: "One paper shows that data frugality cuts training energy at little accuracy cost; the other warns that cheaper computation can induce more demand, so efficiency alone is not progress."
     papers:
       - id: "2602.19789"
-        side: "Yes, with data frugality: coreset selection can substantially reduce training energy with little accuracy loss while also mitigating bias."
+        side: "Yes, through data frugality: coreset selection substantially cuts training energy with little accuracy loss and also mitigates dataset bias."
       - id: "xfa7efb61b6d2"
         side: "Not necessarily: rebound effects can increase total energy use, so efficiency claims require quantitative analysis of induced demand and behavior."

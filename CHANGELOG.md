@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-03 — Full list on GitHub, quality pass
+
+- Every public paper is now readable on GitHub: `build_readme.py` writes `lists/<topic>.md` (one page per topic, newest first; within a year essential reads, then most cited) and `lists/README.md`. Each entry shows the title, its one-sentence stance, venue/year/track, OpenAlex citations and an arXiv link. Both READMEs gain a topic table pointing there; file names match the site's `docs/topics/<slug>.html`.
+- Reader-facing "News" section at the top of both READMEs, generated from the new `data/curated/news.yaml`; the build-time date badge is replaced by a live last-commit badge.
+- Issue forms for suggesting a paper and fixing an entry (`.github/ISSUE_TEMPLATE/`), a PR template, and a no-git route at the top of CONTRIBUTING.md.
+- Re-checked the 40 essential-read notes, the 10 debates (questions, contexts, 23 sides) and those papers' stances against their abstracts: 10 of 126 items corrected (four notes that overclaimed or miscounted, two debate questions reframed so the sides genuinely disagree, three contexts, one stance).
+- `md_text` escapes backticks and `<` in titles. REPORT.md is marked as the historical record of the first build; CONTRIBUTING.md no longer mentions matplotlib.
+
 ## 2026-12-02 — Charts, site redesign, discoverability
 
 - README: a banner (`assets/banner.png`, also the social card `docs/og.png`) and three SVG charts with light and dark versions (`assets/{growth,critical,topics}{,-dark}.svg`): papers per year by source, the share of titles that push back, and topic × year. `scripts/viz.py` draws them once for both the README and the site; the palette passes a colour-blindness check in both modes. The old PNG chart and the matplotlib dependency are gone.

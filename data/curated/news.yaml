@@ -1,0 +1,15 @@
+# Reader-facing updates shown at the top of both READMEs (newest first; the
+# README shows the latest four). Developer-level detail goes in CHANGELOG.md.
+news:
+  - date: "2026-12-03"
+    text: "Every paper is now readable on GitHub: one page per topic, each with its position in one sentence. Essential reads and debate summaries re-checked against the abstracts."
+    text_zh: "全部论文现在可以直接在 GitHub 上按主题浏览，每篇附一句话立场；精读与辩论摘要已对照摘要重新核对。"
+  - date: "2026-12-02"
+    text: "New website: interactive trend charts, a page per topic, debates side by side, a guide to writing a position paper, and one-click BibTeX."
+    text_zh: "网站改版：可交互的趋势图、每个主题一页、正反方并排的辩论页、立场论文写作指南，以及一键复制 BibTeX。"
+  - date: "2026-12-01"
+    text: "Added 119 position papers from ACL, FAccT, AIES and TMLR and 50 lab and institute reports; eight theses that sum up the field; OpenAlex citation counts."
+    text_zh: "新增 ACL、FAccT、AIES、TMLR 的 119 篇立场论文和 50 篇实验室/机构报告；八条论断总结整个领域；加入 OpenAlex 引用数。"
+  - date: "2026-11-23"
+    text: "Launched with the ICML 2024–2026 and NeurIPS 2025–2026 position tracks and arXiv `Position:` papers, 40 essential reads and 10 debates."
+    text_zh: "上线：收录 ICML 2024–2026、NeurIPS 2025–2026 立场论文赛道和 arXiv 上的 `Position:` 论文，40 篇精读和 10 组辩论。"

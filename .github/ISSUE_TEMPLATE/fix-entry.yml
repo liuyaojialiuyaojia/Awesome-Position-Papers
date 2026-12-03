@@ -1,0 +1,39 @@
+name: Fix an entry
+description: A stance, topic, venue, link or citation looks wrong. Authors' corrections are especially welcome.
+title: "[Fix] "
+labels: ["fix entry"]
+body:
+  - type: input
+    id: paper
+    attributes:
+      label: Paper title or link
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What is wrong?
+      multiple: true
+      options:
+        - One-line stance misstates the paper
+        - Wrong topic
+        - Wrong venue / year / track
+        - Broken or wrong link
+        - Citation count looks wrong
+        - Duplicate or not a position paper
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix
+      description: For a stance, give the corrected sentence (at most ~30 words).
+    validations:
+      required: true
+  - type: checkboxes
+    id: author
+    attributes:
+      label: Relationship
+      options:
+        - label: I am an author of this paper
