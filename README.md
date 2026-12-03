@@ -10,7 +10,7 @@
 A curated, data-backed list of **807 AI/ML position papers**: the ICML and NeurIPS position tracks, arXiv `Position:` papers, ACL / FAccT / AIES and landmark lab reports, on **LLMs, AI safety & alignment, agents, evaluation, governance** and more. These are the papers that argue what the field should believe, measure, build, or regulate; read down to the depth you have time for, or [search them all](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/).
 
 ![papers: 807](https://img.shields.io/badge/papers-807-blue)
-![last update: 2026-12-02](https://img.shields.io/badge/last%20update-2026--12--02-green)
+![last update: 2026-12-03](https://img.shields.io/badge/last%20update-2026--12--03-green)
 ![license: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
 ![PRs: welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 [![website](https://img.shields.io/badge/website-search%20all%20papers-196149)](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)

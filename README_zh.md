@@ -10,7 +10,7 @@
 AI 论文不只有「怎么做」，还有「该不该」。这里收录 **807 篇 AI/ML 立场论文（position paper）**：ICML、NeurIPS 立场论文赛道，arXiv 上的 `Position:` 论文，ACL / FAccT / AIES 论文和里程碑式的实验室报告，覆盖**大模型（LLM）、AI 安全与对齐、智能体、评测、治理**等主题。按时间分层：有多少时间，就读到哪一层；也可以[在网站上搜索全部论文](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)。
 
 ![papers: 807](https://img.shields.io/badge/papers-807-blue)
-![updated: 2026-12-02](https://img.shields.io/badge/last%20update-2026--12--02-green)
+![updated: 2026-12-03](https://img.shields.io/badge/last%20update-2026--12--03-green)
 ![license: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 [![website](https://img.shields.io/badge/网站-搜索全部论文-196149)](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)

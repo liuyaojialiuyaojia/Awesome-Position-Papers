@@ -1,6 +1,6 @@
 {
   "source": "OpenAlex",
-  "fetched_at": "2026-12-02",
+  "fetched_at": "2026-12-03",
   "deferred_title_ids": [
     "2104.12871",
     "2308.07120",
@@ -8,161 +8,61 @@
     "2404.08592",
     "2404.09932",
     "2405.02200",
-    "2502.14898",
-    "2502.21009",
-    "2503.05728",
-    "2504.01849",
-    "2504.13959",
-    "2505.00612",
-    "2505.17767",
-    "2505.17861",
-    "2506.17927",
-    "2507.02550",
-    "2507.09135",
-    "2508.04586",
-    "2509.21436",
-    "2510.14053",
-    "2510.22423",
-    "x005dc5d454cc",
-    "x0259f529e4af",
     "x030890fe36c0",
-    "x046e75715e14",
-    "x04dd8688903f",
-    "x056f3dd6bf4a",
     "x073689c7ed1e",
-    "x0aefef1d6cd8",
     "x0d4673cc9325",
-    "x108d8a45a26d",
-    "x10e6ca7be963",
-    "x115cf2c0862e",
-    "x11662864bc1c",
-    "x14aa3a1b7885",
     "x17725a2532ff",
     "x180c06a60a3c",
-    "x1b7ebd4783c4",
     "x1b9119798679",
     "x1c5197e1ef9e",
     "x1cbfbab3d34a",
     "x1daf84a2f5e7",
     "x1fe937bd3616",
-    "x209bc8b2a162",
-    "x21d5d0390c03",
     "x281f0d3203da",
     "x2db3e466c970",
-    "x2de48e6bd856",
-    "x2f994a1b13b0",
     "x3242d107717c",
-    "x391eb975fa6a",
-    "x39543a708c79",
     "x3c258173d97f",
-    "x3d99c592f25b",
-    "x416545b43d0c",
-    "x4424f3ce6b08",
-    "x44afd4e96a32",
-    "x467f0c8a087e",
     "x46eddff6c555",
-    "x4879f5bb638a",
-    "x495fe48057d4",
-    "x4bada8f02e8e",
     "x4c02274984e6",
-    "x4c7d304f03f9",
-    "x4e0089046bad",
     "x4f3f956e5df0",
-    "x50fa92c6a40a",
-    "x511d9b24271b",
     "x5131c142d422",
-    "x51e2a5abc9e5",
     "x52586fb9dbd6",
-    "x53257635e250",
     "x53363f5dd75a",
-    "x55785ddc206c",
-    "x5671a68f3796",
-    "x57cf1e8bf43e",
-    "x5986488d7041",
-    "x5d4e59696d9a",
-    "x643bbd6fbefe",
-    "x64e569128db5",
     "x6657878556a8",
-    "x6bf16974671b",
-    "x70b58aca63a1",
     "x71c2ffad6b7a",
-    "x72bef8c62966",
     "x7890bc31d9c6",
-    "x7b73ec70b149",
     "x7dcb7c60a303",
     "x7eef474eebac",
-    "x7f532addc2f1",
-    "x85e461ac2ec7",
-    "x885d6b08fe14",
-    "x88ece42a5e09",
-    "x896bf7ce3f25",
     "x89fbdb8ee6b6",
-    "x8b720436c405",
-    "x8c87344fd51c",
     "x8d04563fe1f0",
-    "x93d3c0e34a68",
     "x966c57ed219e",
-    "x97a093e6db93",
-    "x97eb48ef848a",
     "x989f96d55efc",
-    "x98afab6aa753",
-    "x9c5b2a872075",
-    "x9cf779de9c98",
-    "x9f71ca148518",
     "xa123e453abb2",
     "xa37e3f8cc57e",
-    "xa383e6a82f08",
-    "xa46a0610ca1a",
     "xa555f3920b36",
-    "xa57542196829",
-    "xa71e7c2e6fb0",
     "xa79633d31a52",
     "xa94eb8948b9b",
-    "xabefc6fb120c",
-    "xad15bf1f3460",
-    "xae6da521b045",
-    "xaff7fa4115e5",
     "xb285c1f378e6",
-    "xb322381e3edf",
     "xb67a66577f9e",
-    "xb9dbc6a91bd1",
-    "xbb70297d769f",
     "xbbf6f5b17546",
-    "xbbf9a4bbad7d",
-    "xbc54fd134bac",
-    "xbd9850f147e8",
     "xbe5422dceead",
-    "xc3e0f54a7c6a",
-    "xc5707cf5cf77",
-    "xc7acf1abd073",
     "xc7e724b27964",
     "xc7f6f36ac822",
     "xca7029edb244",
     "xcb3de8b5f3a0",
     "xcde8d64fc3cb",
-    "xce3b6dda045c",
-    "xcead044c8edd",
     "xcee069025b17",
     "xd057b2d504ee",
-    "xd26fa23447ac",
-    "xd33ea1de8cc9",
-    "xd70ba79b20b7",
     "xd8d532eac6d2",
     "xd9511ae77df3",
     "xde2f501199bb",
-    "xde578a52c615",
     "xdefb42f26604",
-    "xdf07638d84db",
-    "xdf0cef763a9f",
     "xe07d50aab6a2",
     "xe6e030959799",
     "xe73e3382a7df",
-    "xebf07190def0",
     "xeca91ddb1b3b",
     "xf2c48dd243bf",
-    "xf42aa7dd5991",
-    "xf65b1b70b46c",
-    "xf96901acf774"
+    "xf42aa7dd5991"
   ],
   "papers": {
     "2108.07258": {
@@ -1370,6 +1270,11 @@
       "openalex_id": "https://openalex.org/W4417155840",
       "matched_by": "arxiv_doi"
     },
+    "2510.14053": {
+      "citations": 3,
+      "openalex_id": "https://openalex.org/W7196955355",
+      "matched_by": "exact_title"
+    },
     "2510.15280": {
       "citations": 3,
       "openalex_id": "https://openalex.org/W4415877562",
@@ -1404,6 +1309,11 @@
       "citations": 9,
       "openalex_id": "https://openalex.org/W7196986158",
       "matched_by": "arxiv_doi"
+    },
+    "2510.22423": {
+      "citations": 17,
+      "openalex_id": "https://openalex.org/W4415230920",
+      "matched_by": "exact_title"
     },
     "2510.25368": {
       "citations": 6,
@@ -2415,14 +2325,44 @@
       "openalex_id": "https://openalex.org/W7238666641",
       "matched_by": "exact_title"
     },
+    "x005dc5d454cc": {
+      "citations": 17,
+      "openalex_id": "https://openalex.org/W4412886891",
+      "matched_by": "exact_title"
+    },
     "x021811e63809": {
       "citations": 0,
       "openalex_id": "https://openalex.org/W7236327333",
       "matched_by": "exact_title"
     },
+    "x0259f529e4af": {
+      "citations": 2,
+      "openalex_id": "https://openalex.org/W7238711596",
+      "matched_by": "exact_title"
+    },
+    "x046e75715e14": {
+      "citations": 14,
+      "openalex_id": "https://openalex.org/W4415230553",
+      "matched_by": "exact_title"
+    },
+    "x04dd8688903f": {
+      "citations": 3,
+      "openalex_id": "https://openalex.org/W7238614403",
+      "matched_by": "exact_title"
+    },
+    "x056f3dd6bf4a": {
+      "citations": 4,
+      "openalex_id": "https://openalex.org/W4411549914",
+      "matched_by": "exact_title"
+    },
     "x07b63c49c7fb": {
       "citations": 1,
       "openalex_id": "https://openalex.org/W7238613995",
+      "matched_by": "exact_title"
+    },
+    "x0aefef1d6cd8": {
+      "citations": 1,
+      "openalex_id": "https://openalex.org/W7238559182",
       "matched_by": "exact_title"
     },
     "x0afbbffc4d4d": {
@@ -2438,6 +2378,16 @@
     "x0e7234a0b98b": {
       "citations": 0,
       "openalex_id": "https://openalex.org/W7166837678",
+      "matched_by": "exact_title"
+    },
+    "x108d8a45a26d": {
+      "citations": 2,
+      "openalex_id": "https://openalex.org/W7238550802",
+      "matched_by": "exact_title"
+    },
+    "x10e6ca7be963": {
+      "citations": 3,
+      "openalex_id": "https://openalex.org/W7196963581",
       "matched_by": "exact_title"
     },
     "x10f1d303d0f8": {
@@ -2480,9 +2430,19 @@
       "openalex_id": "https://openalex.org/W7134919366",
       "matched_by": "exact_title"
     },
+    "x209bc8b2a162": {
+      "citations": 6,
+      "openalex_id": "https://openalex.org/W7171638475",
+      "matched_by": "exact_title"
+    },
     "x2159482007f6": {
       "citations": 33,
       "openalex_id": "https://openalex.org/W4407571898",
+      "matched_by": "exact_title"
+    },
+    "x21d5d0390c03": {
+      "citations": 21,
+      "openalex_id": "https://openalex.org/W4416034247",
       "matched_by": "exact_title"
     },
     "x23291d9f7dcf": {
@@ -2510,14 +2470,29 @@
       "openalex_id": "https://openalex.org/W7238553581",
       "matched_by": "exact_title"
     },
+    "x391eb975fa6a": {
+      "citations": 13,
+      "openalex_id": "https://openalex.org/W4416034652",
+      "matched_by": "exact_title"
+    },
     "x395352134bea": {
       "citations": 0,
       "openalex_id": "https://openalex.org/W7238614560",
       "matched_by": "exact_title"
     },
+    "x39543a708c79": {
+      "citations": 34,
+      "openalex_id": "https://openalex.org/W4404518498",
+      "matched_by": "exact_title"
+    },
     "x3a6c17dfb2c8": {
       "citations": 0,
       "openalex_id": "https://openalex.org/W7138903345",
+      "matched_by": "exact_title"
+    },
+    "x3d99c592f25b": {
+      "citations": 12,
+      "openalex_id": "https://openalex.org/W4411550093",
       "matched_by": "exact_title"
     },
     "x435729536a76": {
@@ -2530,6 +2505,11 @@
       "openalex_id": "https://openalex.org/W7238650914",
       "matched_by": "exact_title"
     },
+    "x467f0c8a087e": {
+      "citations": 19,
+      "openalex_id": "https://openalex.org/W7238684851",
+      "matched_by": "exact_title"
+    },
     "x48f68ae510cd": {
       "citations": 0,
       "openalex_id": "https://openalex.org/W7238634146",
@@ -2538,6 +2518,11 @@
     "x495c9b382bc1": {
       "citations": 3,
       "openalex_id": "https://openalex.org/W7134915216",
+      "matched_by": "exact_title"
+    },
+    "x495fe48057d4": {
+      "citations": 11,
+      "openalex_id": "https://openalex.org/W4402670351",
       "matched_by": "exact_title"
     },
     "x4a894b3bb821": {
@@ -2560,14 +2545,54 @@
       "openalex_id": "https://openalex.org/W7166870074",
       "matched_by": "exact_title"
     },
+    "x4bada8f02e8e": {
+      "citations": 0,
+      "openalex_id": "https://openalex.org/W7236292420",
+      "matched_by": "exact_title"
+    },
     "x4befbc0ba277": {
       "citations": 0,
       "openalex_id": "https://openalex.org/W7224218271",
       "matched_by": "exact_title"
     },
+    "x4c7d304f03f9": {
+      "citations": 94,
+      "openalex_id": "https://openalex.org/W4402671934",
+      "matched_by": "exact_title"
+    },
+    "x4e0089046bad": {
+      "citations": 2,
+      "openalex_id": "https://openalex.org/W4402670190",
+      "matched_by": "exact_title"
+    },
+    "x50fa92c6a40a": {
+      "citations": 5,
+      "openalex_id": "https://openalex.org/W7238676319",
+      "matched_by": "exact_title"
+    },
+    "x511d9b24271b": {
+      "citations": 22,
+      "openalex_id": "https://openalex.org/W4411119868",
+      "matched_by": "exact_title"
+    },
+    "x53257635e250": {
+      "citations": 5,
+      "openalex_id": "https://openalex.org/W7197041386",
+      "matched_by": "exact_title"
+    },
     "x54cd4165a6fc": {
       "citations": 0,
       "openalex_id": "https://openalex.org/W7221467105",
+      "matched_by": "exact_title"
+    },
+    "x57cf1e8bf43e": {
+      "citations": 8,
+      "openalex_id": "https://openalex.org/W4415231051",
+      "matched_by": "exact_title"
+    },
+    "x5d4e59696d9a": {
+      "citations": 4,
+      "openalex_id": "https://openalex.org/W7197019214",
       "matched_by": "exact_title"
     },
     "x5ec7964732a8": {
@@ -2605,9 +2630,19 @@
       "openalex_id": "https://openalex.org/W7238701834",
       "matched_by": "exact_title"
     },
+    "x643bbd6fbefe": {
+      "citations": 32,
+      "openalex_id": "https://openalex.org/W7238626643",
+      "matched_by": "exact_title"
+    },
     "x6442843927d1": {
       "citations": 4,
       "openalex_id": "https://openalex.org/W7126019501",
+      "matched_by": "exact_title"
+    },
+    "x64e569128db5": {
+      "citations": 0,
+      "openalex_id": "https://openalex.org/W4416033984",
       "matched_by": "exact_title"
     },
     "x66193ac09e3f": {
@@ -2638,6 +2673,11 @@
     "x714bf3c18ae0": {
       "citations": 4,
       "openalex_id": "https://openalex.org/W7166886272",
+      "matched_by": "exact_title"
+    },
+    "x72bef8c62966": {
+      "citations": 7,
+      "openalex_id": "https://openalex.org/W4415230375",
       "matched_by": "exact_title"
     },
     "x735e162a87b9": {
@@ -2685,6 +2725,16 @@
       "openalex_id": "https://openalex.org/W7238624415",
       "matched_by": "exact_title"
     },
+    "x85e461ac2ec7": {
+      "citations": 4,
+      "openalex_id": "https://openalex.org/W4404518538",
+      "matched_by": "exact_title"
+    },
+    "x8c87344fd51c": {
+      "citations": 194,
+      "openalex_id": "https://openalex.org/W4408399347",
+      "matched_by": "exact_title"
+    },
     "x8eace02f6580": {
       "citations": 1,
       "openalex_id": "https://openalex.org/W7160067725",
@@ -2705,6 +2755,21 @@
       "openalex_id": "https://openalex.org/W7203481876",
       "matched_by": "arxiv_doi"
     },
+    "x93d3c0e34a68": {
+      "citations": 6,
+      "openalex_id": "https://openalex.org/W7196958287",
+      "matched_by": "exact_title"
+    },
+    "x97a093e6db93": {
+      "citations": 23,
+      "openalex_id": "https://openalex.org/W7112097928",
+      "matched_by": "exact_title"
+    },
+    "x97eb48ef848a": {
+      "citations": 28,
+      "openalex_id": "https://openalex.org/W4404518546",
+      "matched_by": "exact_title"
+    },
     "x9817739e29b0": {
       "citations": 8,
       "openalex_id": "https://openalex.org/W7140113401",
@@ -2720,6 +2785,16 @@
       "openalex_id": "https://openalex.org/W7130710347",
       "matched_by": "arxiv_doi"
     },
+    "x9c5b2a872075": {
+      "citations": 76,
+      "openalex_id": "https://openalex.org/W4412889961",
+      "matched_by": "exact_title"
+    },
+    "x9cf779de9c98": {
+      "citations": 1,
+      "openalex_id": "https://openalex.org/W7238568856",
+      "matched_by": "exact_title"
+    },
     "xa0ed30e67aa8": {
       "citations": 9,
       "openalex_id": "https://openalex.org/W7201849166",
@@ -2730,9 +2805,24 @@
       "openalex_id": "https://openalex.org/W7214263743",
       "matched_by": "exact_title"
     },
+    "xa57542196829": {
+      "citations": 8,
+      "openalex_id": "https://openalex.org/W7203955119",
+      "matched_by": "exact_title"
+    },
+    "xa71e7c2e6fb0": {
+      "citations": 1,
+      "openalex_id": "https://openalex.org/W7196989004",
+      "matched_by": "exact_title"
+    },
     "xa87c382380cc": {
       "citations": 1,
       "openalex_id": "https://openalex.org/W7224497655",
+      "matched_by": "exact_title"
+    },
+    "xabefc6fb120c": {
+      "citations": 12,
+      "openalex_id": "https://openalex.org/W4402683733",
       "matched_by": "exact_title"
     },
     "xac134123618a": {
@@ -2740,9 +2830,24 @@
       "openalex_id": "https://openalex.org/W7238631871",
       "matched_by": "exact_title"
     },
+    "xad15bf1f3460": {
+      "citations": 24,
+      "openalex_id": "https://openalex.org/W4416036307",
+      "matched_by": "exact_title"
+    },
+    "xae6da521b045": {
+      "citations": 9,
+      "openalex_id": "https://openalex.org/W7238670443",
+      "matched_by": "exact_title"
+    },
     "xaea5a8d84a4a": {
       "citations": 6,
       "openalex_id": "https://openalex.org/W7166836467",
+      "matched_by": "exact_title"
+    },
+    "xaff7fa4115e5": {
+      "citations": 12,
+      "openalex_id": "https://openalex.org/W4411549899",
       "matched_by": "exact_title"
     },
     "xb15d03211419": {
@@ -2755,6 +2860,11 @@
       "openalex_id": "https://openalex.org/W7221454350",
       "matched_by": "exact_title"
     },
+    "xb322381e3edf": {
+      "citations": 3,
+      "openalex_id": "https://openalex.org/W4415230442",
+      "matched_by": "exact_title"
+    },
     "xb35d0ae3ae0e": {
       "citations": 9,
       "openalex_id": "https://openalex.org/W7128740621",
@@ -2765,14 +2875,39 @@
       "openalex_id": "https://openalex.org/W7238610935",
       "matched_by": "exact_title"
     },
+    "xb9dbc6a91bd1": {
+      "citations": 0,
+      "openalex_id": "https://openalex.org/W4416034446",
+      "matched_by": "exact_title"
+    },
     "xbb4f8e593504": {
       "citations": 2,
       "openalex_id": "https://openalex.org/W7238649127",
       "matched_by": "exact_title"
     },
+    "xbb70297d769f": {
+      "citations": 112,
+      "openalex_id": "https://openalex.org/W4408929481",
+      "matched_by": "exact_title"
+    },
+    "xbbf9a4bbad7d": {
+      "citations": 8,
+      "openalex_id": "https://openalex.org/W4416036642",
+      "matched_by": "exact_title"
+    },
     "xbc1bc1bb6d66": {
       "citations": 1,
       "openalex_id": "https://openalex.org/W7221439441",
+      "matched_by": "exact_title"
+    },
+    "xbc54fd134bac": {
+      "citations": 10,
+      "openalex_id": "https://openalex.org/W4404518324",
+      "matched_by": "exact_title"
+    },
+    "xbd9850f147e8": {
+      "citations": 1,
+      "openalex_id": "https://openalex.org/W7238603018",
       "matched_by": "exact_title"
     },
     "xbe50c9723331": {
@@ -2785,9 +2920,19 @@
       "openalex_id": "https://openalex.org/W7238693671",
       "matched_by": "exact_title"
     },
+    "xc5707cf5cf77": {
+      "citations": 6,
+      "openalex_id": "https://openalex.org/W4411542051",
+      "matched_by": "exact_title"
+    },
     "xc59d1e0c2bba": {
       "citations": 7,
       "openalex_id": "https://openalex.org/W7238634537",
+      "matched_by": "exact_title"
+    },
+    "xc7acf1abd073": {
+      "citations": 13,
+      "openalex_id": "https://openalex.org/W7133387887",
       "matched_by": "exact_title"
     },
     "xc8e794c6354e": {
@@ -2795,9 +2940,19 @@
       "openalex_id": "https://openalex.org/W7238680339",
       "matched_by": "exact_title"
     },
+    "xce3b6dda045c": {
+      "citations": 16,
+      "openalex_id": "https://openalex.org/W4412944492",
+      "matched_by": "exact_title"
+    },
     "xd1899f2b14b4": {
       "citations": 0,
       "openalex_id": "https://openalex.org/W7238693885",
+      "matched_by": "exact_title"
+    },
+    "xd26fa23447ac": {
+      "citations": 6,
+      "openalex_id": "https://openalex.org/W7197021540",
       "matched_by": "exact_title"
     },
     "xd38326514028": {
@@ -2808,6 +2963,11 @@
     "xd3ed3cd06b01": {
       "citations": 1,
       "openalex_id": "https://openalex.org/W7163483298",
+      "matched_by": "exact_title"
+    },
+    "xd70ba79b20b7": {
+      "citations": 2,
+      "openalex_id": "https://openalex.org/W4415231224",
       "matched_by": "exact_title"
     },
     "xd70f5d44fd54": {
@@ -2830,6 +2990,21 @@
       "openalex_id": "https://openalex.org/W7238563853",
       "matched_by": "exact_title"
     },
+    "xde578a52c615": {
+      "citations": 6,
+      "openalex_id": "https://openalex.org/W4415231101",
+      "matched_by": "exact_title"
+    },
+    "xdf07638d84db": {
+      "citations": 5,
+      "openalex_id": "https://openalex.org/W4411550431",
+      "matched_by": "exact_title"
+    },
+    "xdf0cef763a9f": {
+      "citations": 8,
+      "openalex_id": "https://openalex.org/W4416036765",
+      "matched_by": "exact_title"
+    },
     "xe038416eba5d": {
       "citations": 0,
       "openalex_id": "https://openalex.org/W7238652970",
@@ -2850,6 +3025,11 @@
       "openalex_id": "https://openalex.org/W7238691102",
       "matched_by": "exact_title"
     },
+    "xebf07190def0": {
+      "citations": 4,
+      "openalex_id": "https://openalex.org/W7238596860",
+      "matched_by": "exact_title"
+    },
     "xef137e9ea61e": {
       "citations": 0,
       "openalex_id": "https://openalex.org/W7221461669",
@@ -2860,9 +3040,19 @@
       "openalex_id": "https://openalex.org/W7162221168",
       "matched_by": "exact_title"
     },
+    "xf65b1b70b46c": {
+      "citations": 6,
+      "openalex_id": "https://openalex.org/W4415621194",
+      "matched_by": "exact_title"
+    },
     "xf80b830e25fb": {
       "citations": 0,
       "openalex_id": "https://openalex.org/W7238660929",
+      "matched_by": "exact_title"
+    },
+    "xf96901acf774": {
+      "citations": 4,
+      "openalex_id": "https://openalex.org/W4404518404",
       "matched_by": "exact_title"
     },
     "xfb45ccf2ee4f": {
