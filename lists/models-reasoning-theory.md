@@ -6,7 +6,7 @@
 
 Model behaviour and conceptual foundations: reasoning, retrieval, learning theory, causality, and formal guarantees.
 
-Newest first. Within a year, ⭐ essential reads come first, then the most cited (OpenAlex, 2026-12-03). The line under each title is the paper's position in one sentence, drafted from its abstract; [report a wrong stance or topic](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml).
+Newest first. Within a year, ⭐ essential reads come first, then the most cited (OpenAlex, 2026-12-04). The line under each title is the paper's position in one sentence, drafted from its abstract; [report a wrong stance or topic](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml).
 
 **Jump to:** [2026](#2026-68) · [2025](#2025-26) · [2024](#2024-21) · [2023](#2023-3) · [2022](#2022-3) · [2021](#2021-2)
 
@@ -137,8 +137,8 @@ Newest first. Within a year, ⭐ essential reads come first, then the most cited
 ## 2023 (3)
 
 - [Dissociating language and thought in large language models](https://arxiv.org/abs/2301.06627)<br>LLMs master formal linguistic competence but not functional competence; language ability should not be conflated with thought.<br><sub>Trends in Cognitive Sciences 2023 · MIT, UT Austin · 1,057 citations</sub>
+- [Large Language Models: The Need for Nuance in Current Debates and a Pragmatic Perspective on Understanding](https://aclanthology.org/2023.emnlp-main.779/)<br>Debates on LLM capacities need nuance; common critiques are overstated and a pragmatic view of understanding is warranted.<br><sub>EMNLP 2023 · 58 citations</sub>
 - [Position Paper: Bridging the Gap Between Machine Learning and Sensitivity Analysis](https://arxiv.org/abs/2312.13234)<br>ML interpretation should be unified with sensitivity analysis, formally connecting model explanations to established methods across disciplines.<br><sub>arXiv 2023 · 24 citations</sub>
-- [Large Language Models: The Need for Nuance in Current Debates and a Pragmatic Perspective on Understanding](https://aclanthology.org/2023.emnlp-main.779/)<br>Debates on LLM capacities need nuance; common critiques are overstated and a pragmatic view of understanding is warranted.<br><sub>EMNLP 2023</sub>
 
 ## 2022 (3)
 
@@ -148,5 +148,5 @@ Newest first. Within a year, ⭐ essential reads come first, then the most cited
 
 ## 2021 (2)
 
-- [Reward is enough](https://doi.org/10.1016/j.artint.2021.103535)<br>Maximizing reward in a rich environment is sufficient to produce all abilities associated with intelligence, including perception, language and social skill.<br><sub>Artificial Intelligence 2021 · DeepMind</sub>
+- [Reward is enough](https://doi.org/10.1016/j.artint.2021.103535)<br>Maximizing reward in a rich environment is sufficient to produce all abilities associated with intelligence, including perception, language and social skill.<br><sub>Artificial Intelligence 2021 · DeepMind · 806 citations</sub>
 - [Why AI is Harder Than We Think](https://arxiv.org/abs/2104.12871)<br>AI progress is repeatedly overestimated because of four fallacies about intelligence, including that narrow successes lie on a continuum to general AI.<br><sub>arXiv 2021 · Santa Fe Institute</sub>

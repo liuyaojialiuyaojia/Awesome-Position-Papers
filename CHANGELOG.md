@@ -23,7 +23,7 @@
 - Added 50 verified lab and institute position reports outside the tracks (`data/curated/additions_orgs.jsonl`, 12 marked landmark), merged by the new `scripts/merge_additions.py`, which skips anything already present by title or arXiv id. `common.COLUMNS` gains `org` and `influence`.
 - Added 119 self-described position papers from other peer-reviewed venues (`data/curated/additions_venues.jsonl`): ACL Anthology 59, AIES 34, FAccT 22, TMLR 4. Public total: 807 papers.
 - Restructured both READMEs by reading time (5 minutes → 1 hour → writing one → a week); essential reads now collapse per topic.
-- Refreshed OpenAlex citations (2026-12-01, filled further on 2026-12-02 and 2026-12-03): 590 of 807 public papers now have a count (was 400 of 638). OpenAlex's keyless daily quota limits each run, so 61 exact-title searches are still deferred (listed in `data/citations.json`); rerun `fetch_citations.py` on a later day to fill them.
+- Refreshed OpenAlex citations (2026-12-01, filled further on 2026-12-02, 2026-12-03 and 2026-12-04): 630 of 807 public papers now have a count (was 400 of 638). All deferred exact-title searches are now filled; the remaining papers have no OpenAlex match.
 - `needs_curation.py` no longer lists rows merged from `data/curated/additions_*.jsonl`, which carry their own stance.
 - Known gaps: ACL Anthology rows lack arXiv ids; COLM, CHI/CSCW and Nature MI perspectives are not yet harvested; FAccT/AIES rows include a few argument essays that do not call themselves position papers; venue labels for a few lab reports (TMLR/FAccT/journal) come from the curator, not the source record.
 

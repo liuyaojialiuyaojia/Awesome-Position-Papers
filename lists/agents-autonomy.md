@@ -6,7 +6,7 @@
 
 LLM agents, tool use, multi-agent systems, embodied agents, autonomy and delegation.
 
-Newest first. Within a year, ⭐ essential reads come first, then the most cited (OpenAlex, 2026-12-03). The line under each title is the paper's position in one sentence, drafted from its abstract; [report a wrong stance or topic](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml).
+Newest first. Within a year, ⭐ essential reads come first, then the most cited (OpenAlex, 2026-12-04). The line under each title is the paper's position in one sentence, drafted from its abstract; [report a wrong stance or topic](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml).
 
 **Jump to:** [2026](#2026-36) · [2025](#2025-16) · [2024](#2024-9) · [2023](#2023-1)
 
@@ -72,13 +72,13 @@ Newest first. Within a year, ⭐ essential reads come first, then the most cited
 
 - ⭐ [Position: Open-Endedness is Essential for Artificial Superhuman Intelligence](https://icml.cc/virtual/2024/poster/35558)<br>Open-endedness producing novel, human-learnable discoveries should be treated as essential to artificial superhuman intelligence and its safety research.<br><sub>ICML 2024 position track · 144 citations · [arXiv](https://arxiv.org/abs/2406.04268)</sub>
 - [Visibility into AI Agents](https://arxiv.org/abs/2401.13138)<br>Governing AI agents requires visibility: agent identifiers, real-time monitoring and activity logging deployed across the ecosystem.<br><sub>FAccT 2024 · GovAI, Mila et al. · 319 citations</sub>
+- [Advancing Social Intelligence in AI Agents: Technical Challenges and Open Questions](https://aclanthology.org/2024.emnlp-main.1143/)<br>Advancing social intelligence in AI agents requires tackling specific technical challenges across computing communities.<br><sub>EMNLP 2024 · 95 citations</sub>
 - [Position Paper: Agent AI Towards a Holistic Intelligence](https://arxiv.org/abs/2403.00833)<br>AI research should pursue holistic embodied agent systems integrating foundation models with action rather than excessive reductionism.<br><sub>arXiv 2024 · 63 citations</sub>
 - [Position: Towards Unified Alignment Between Agents, Humans, and Environment](https://icml.cc/virtual/2024/poster/34602)<br>Agents should simultaneously align with human intentions, environmental dynamics, and operational self-constraints such as budgets.<br><sub>ICML 2024 position track · 30 citations · [arXiv](https://arxiv.org/abs/2402.07744)</sub>
 - [Position: Foundation Agents as the Paradigm Shift for Decision Making](https://icml.cc/virtual/2024/poster/33278)<br>Decision-making agents should adopt foundation-agent pretraining and adaptation to improve sample efficiency and generalization across tasks.<br><sub>ICML 2024 position track · 12 citations · [arXiv](https://arxiv.org/abs/2405.17009)</sub>
 - [Position: Automatic Environment Shaping is the Next Frontier in RL](https://icml.cc/virtual/2024/poster/35495)<br>RL robotics should prioritize automating environment shaping, including observations, actions, rewards, and dynamics, over policy optimization alone.<br><sub>ICML 2024 position track · 5 citations · [arXiv](https://arxiv.org/abs/2407.16186)</sub>
-- [Advancing Social Intelligence in AI Agents: Technical Challenges and Open Questions](https://aclanthology.org/2024.emnlp-main.1143/)<br>Advancing social intelligence in AI agents requires tackling specific technical challenges across computing communities.<br><sub>EMNLP 2024</sub>
+- [Position: Scaling Simulation is Neither Necessary Nor Sufficient for In-the-Wild Robot Manipulation](https://icml.cc/virtual/2024/poster/34363)<br>Robot-manipulation research should not assume simulation scaling is necessary or sufficient for diverse real-world deployment and human-preference compliance.<br><sub>ICML 2024 position track · 4 citations</sub>
 - [Position: A Call for Embodied AI](https://icml.cc/virtual/2024/poster/33518)<br>AGI research should prioritize embodied agents integrating perception, action, memory, learning, and active inference within real-world environments.<br><sub>ICML 2024 position track</sub>
-- [Position: Scaling Simulation is Neither Necessary Nor Sufficient for In-the-Wild Robot Manipulation](https://icml.cc/virtual/2024/poster/34363)<br>Robot-manipulation research should not assume simulation scaling is necessary or sufficient for diverse real-world deployment and human-preference compliance.<br><sub>ICML 2024 position track</sub>
 
 ## 2023 (1)
 

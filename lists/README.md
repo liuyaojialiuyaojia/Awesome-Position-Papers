@@ -4,7 +4,7 @@
 
 [Main guide](../README.md) · [Search all 807 on the website](https://liuyaojialiuyaojia.github.io/Awesome-Position-Papers/)
 
-Every public paper in `data/papers.csv`, one page per topic. Each entry gives the title, the paper's position in one sentence, venue, year and OpenAlex citations (2026-12-03). ⭐ marks the 40 essential reads.
+Every public paper in `data/papers.csv`, one page per topic. Each entry gives the title, the paper's position in one sentence, venue, year and OpenAlex citations (2026-12-04). ⭐ marks the 40 essential reads.
 
 | Topic | Papers | Most cited |
 |---|---:|---|
@@ -12,9 +12,9 @@ Every public paper in `data/papers.csv`, one page per topic. Each entry gives th
 | [Agents & autonomy](agents-autonomy.md) | 62 | [Small Language Models are the Future of Agentic AI](https://arxiv.org/abs/2506.02153) (657) |
 | [Safety & alignment](safety-alignment.md) | 85 | [Open Problems and Fundamental Limitations of…](https://arxiv.org/abs/2307.15217) (1,165) |
 | [Governance & policy](governance-policy.md) | 74 | [Managing extreme AI risks amid rapid progress](https://arxiv.org/abs/2310.17688) (934) |
-| [AI for science](ai-for-science.md) | 45 | [LLM Social Simulations Are a Promising Research…](https://icml.cc/virtual/2025/poster/40125) (254) |
+| [AI for science](ai-for-science.md) | 45 | [Foundation models for generalist medical artificial…](https://doi.org/10.1038/s41586-023-05881-4) (3,276) |
 | [Research & open science](research-open-science.md) | 65 | [On the Opportunities and Risks of Foundation Models](https://arxiv.org/abs/2108.07258) (12,940) |
 | [Data & compute](data-compute.md) | 86 | [Will we run out of data? Limits of LLM scaling…](https://icml.cc/virtual/2024/poster/33903) (732) |
 | [Models, reasoning & theory](models-reasoning-theory.md) | 123 | [Dissociating language and thought in large language…](https://arxiv.org/abs/2301.06627) (1,057) |
-| [People & society](people-society.md) | 122 | [Ethical and social risks of harm from Language…](https://arxiv.org/abs/2112.04359) (2,584) |
+| [People & society](people-society.md) | 122 | [On the Dangers of Stochastic Parrots: Can Language…](https://doi.org/10.1145/3442188.3445922) (15,963) |
 | [Multimodal & generative media](multimodal-generative-media.md) | 28 | [Mission Critical – Satellite Data is a Distinct…](https://icml.cc/virtual/2024/poster/34123) (128) |

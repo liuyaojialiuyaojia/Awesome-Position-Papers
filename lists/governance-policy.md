@@ -6,7 +6,7 @@
 
 Law, regulation, standards, institutions and public policy for AI/ML.
 
-Newest first. Within a year, ⭐ essential reads come first, then the most cited (OpenAlex, 2026-12-03). The line under each title is the paper's position in one sentence, drafted from its abstract; [report a wrong stance or topic](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml).
+Newest first. Within a year, ⭐ essential reads come first, then the most cited (OpenAlex, 2026-12-04). The line under each title is the paper's position in one sentence, drafted from its abstract; [report a wrong stance or topic](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml).
 
 **Jump to:** [2026](#2026-33) · [2025](#2025-20) · [2024](#2024-14) · [2023](#2023-6) · [2022](#2022-1)
 
@@ -78,13 +78,13 @@ Newest first. Within a year, ⭐ essential reads come first, then the most cited
 - [Position: AI-Powered Autonomous Weapons Risk Geopolitical Instability and Threaten AI Research](https://icml.cc/virtual/2024/poster/35510)<br>Autonomous-weapons development needs transparency, caution, and regulation because reduced political costs of war can destabilize geopolitics and restrict research.<br><sub>ICML 2024 position track · 46 citations · [arXiv](https://arxiv.org/abs/2405.01859)</sub>
 - [Position: Technical Research and Talent is Needed for Effective AI Governance](https://icml.cc/virtual/2024/poster/35556)<br>Effective AI governance requires technical research aligned with policy requirements and greater ML expertise inside governing institutions.<br><sub>ICML 2024 position track · 30 citations · [arXiv](https://arxiv.org/abs/2406.06987)</sub>
 - [Beyond Participatory AI](https://doi.org/10.1609/aies.v7i1.31693)<br>Participatory AI lacks the legal, economic and political arrangements needed for a genuine redistribution of power.<br><sub>AIES 2024 · 28 citations</sub>
+- [D-hacking](https://doi.org/10.1145/3630106.3658928)<br>Fairness regulations neglect robust bias measurement, enabling 'd-hacking'; frameworks must require rigorous measurement.<br><sub>FAccT 2024 · 25 citations</sub>
+- [The Ethics of Automating Legal Actors](https://aclanthology.org/2024.tacl-1.39/)<br>Automating judges raises serious ethical problems, especially in common law systems, and should not be pursued lightly.<br><sub>TACL 2024 · 10 citations</sub>
 - [A Relational Justification of AI Democratization](https://doi.org/10.1609/aies.v7i1.31747)<br>AI democratization should be justified relationally, by equal standing, rather than by expected outcomes alone.<br><sub>AIES 2024 · 4 citations</sub>
 - [Position: How Regulation Will Change Software Security Research](https://arxiv.org/abs/2406.04152)<br>Software-security research should collaborate with legal scholars to translate regulation into practical, efficient code-level compliance tools.<br><sub>arXiv 2024 · 2 citations</sub>
-- [D-hacking](https://doi.org/10.1145/3630106.3658928)<br>Fairness regulations neglect robust bias measurement, enabling 'd-hacking'; frameworks must require rigorous measurement.<br><sub>FAccT 2024</sub>
 - [Position: Machine Learning-powered Assessments of the EU Digital Services Act Aid Quantify Policy Impacts on Online Harms](https://icml.cc/virtual/2024/poster/33384)<br>ML should quantify Digital Services Act impacts on online harms through better data access, causal isolation, and cross-context generalization.<br><sub>ICML 2024 position track</sub>
 - [Position: Social Environment Design Should be Further Developed for AI-based Policy-Making](https://icml.cc/virtual/2024/poster/34026)<br>AI-based policymaking should develop social environment design integrating economic simulation, voting on objectives, and systematic welfare analysis.<br><sub>ICML 2024 position track</sub>
 - [Position: The Reasonable Person Standard for AI](https://icml.cc/virtual/2024/poster/34122)<br>AI alignment and governance should use the reasonable-person legal standard to define, probe, and stress-test contextually appropriate model behavior.<br><sub>ICML 2024 position track</sub>
-- [The Ethics of Automating Legal Actors](https://aclanthology.org/2024.tacl-1.39/)<br>Automating judges raises serious ethical problems, especially in common law systems, and should not be pursued lightly.<br><sub>TACL 2024</sub>
 
 ## 2023 (6)
 

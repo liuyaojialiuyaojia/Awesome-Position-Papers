@@ -6,7 +6,7 @@
 
 Research goals and norms, peer review, publishing, open access, research incentives, and who gets to do ML.
 
-Newest first. Within a year, ⭐ essential reads come first, then the most cited (OpenAlex, 2026-12-03). The line under each title is the paper's position in one sentence, drafted from its abstract; [report a wrong stance or topic](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml).
+Newest first. Within a year, ⭐ essential reads come first, then the most cited (OpenAlex, 2026-12-04). The line under each title is the paper's position in one sentence, drafted from its abstract; [report a wrong stance or topic](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml).
 
 **Jump to:** [2026](#2026-37) · [2025](#2025-15) · [2024](#2024-6) · [2023](#2023-6) · [2021](#2021-1)
 
@@ -79,12 +79,12 @@ Newest first. Within a year, ⭐ essential reads come first, then the most cited
 
 ## 2023 (6)
 
-- [Linear Classifier: An Often-Forgotten Baseline for Text Classification](https://aclanthology.org/2023.acl-short.160/)<br>Simple linear classifiers remain strong text-classification baselines and should be reported before costly pre-trained models.<br><sub>ACL 2023</sub>
-- [On "Scientific Debt" in NLP: A Case for More Rigour in Language Model Pre-Training Research](https://aclanthology.org/2023.acl-long.477/)<br>LM pre-training research accrues 'scientific debt' through confounded comparisons and needs more rigorous, controlled practices.<br><sub>ACL 2023</sub>
-- [On the Limitations of Simulating Active Learning](https://aclanthology.org/2023.findings-acl.269/)<br>Simulated active learning experiments misrepresent real annotation settings, and research practice must change to reflect this.<br><sub>ACL Findings 2023</sub>
-- [Striving for Affirmative Algorithmic Futures: How the Social Sciences can Promote more Equitable and Just Algorithmic System Design](https://doi.org/10.1145/3593013.3594022)<br>Closer ties between social sciences and algorithm design are needed to steer toward equitable and just algorithmic futures.<br><sub>FAccT 2023</sub>
-- [The Law and NLP: Bridging Disciplinary Disconnects](https://aclanthology.org/2023.findings-emnlp.224/)<br>NLP research is disconnected from legal practice and should realign with the needs of the legal community.<br><sub>EMNLP Findings 2023</sub>
-- [Theory-Grounded Computational Text Analysis](https://aclanthology.org/2023.acl-short.136/)<br>Computational text analysis lacks organizing principles and should be grounded in social science theory.<br><sub>ACL 2023</sub>
+- [Linear Classifier: An Often-Forgotten Baseline for Text Classification](https://aclanthology.org/2023.acl-short.160/)<br>Simple linear classifiers remain strong text-classification baselines and should be reported before costly pre-trained models.<br><sub>ACL 2023 · 49 citations</sub>
+- [The Law and NLP: Bridging Disciplinary Disconnects](https://aclanthology.org/2023.findings-emnlp.224/)<br>NLP research is disconnected from legal practice and should realign with the needs of the legal community.<br><sub>EMNLP Findings 2023 · 22 citations</sub>
+- [On the Limitations of Simulating Active Learning](https://aclanthology.org/2023.findings-acl.269/)<br>Simulated active learning experiments misrepresent real annotation settings, and research practice must change to reflect this.<br><sub>ACL Findings 2023 · 20 citations</sub>
+- [On "Scientific Debt" in NLP: A Case for More Rigour in Language Model Pre-Training Research](https://aclanthology.org/2023.acl-long.477/)<br>LM pre-training research accrues 'scientific debt' through confounded comparisons and needs more rigorous, controlled practices.<br><sub>ACL 2023 · 13 citations</sub>
+- [Striving for Affirmative Algorithmic Futures: How the Social Sciences can Promote more Equitable and Just Algorithmic System Design](https://doi.org/10.1145/3593013.3594022)<br>Closer ties between social sciences and algorithm design are needed to steer toward equitable and just algorithmic futures.<br><sub>FAccT 2023 · 9 citations</sub>
+- [Theory-Grounded Computational Text Analysis](https://aclanthology.org/2023.acl-short.136/)<br>Computational text analysis lacks organizing principles and should be grounded in social science theory.<br><sub>ACL 2023 · 7 citations</sub>
 
 ## 2021 (1)
 

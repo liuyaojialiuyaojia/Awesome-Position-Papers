@@ -6,7 +6,7 @@
 
 Images, video, audio, 3D and generative media, including watermarking and synthetic-content detection.
 
-Newest first. Within a year, ⭐ essential reads come first, then the most cited (OpenAlex, 2026-12-03). The line under each title is the paper's position in one sentence, drafted from its abstract; [report a wrong stance or topic](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml).
+Newest first. Within a year, ⭐ essential reads come first, then the most cited (OpenAlex, 2026-12-04). The line under each title is the paper's position in one sentence, drafted from its abstract; [report a wrong stance or topic](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml).
 
 **Jump to:** [2026](#2026-15) · [2025](#2025-5) · [2024](#2024-7) · [2023](#2023-1)
 
@@ -48,4 +48,4 @@ Newest first. Within a year, ⭐ essential reads come first, then the most cited
 
 ## 2023 (1)
 
-- [Dealing with Semantic Underspecification in Multimodal NLP](https://aclanthology.org/2023.acl-long.675/)<br>Multimodal NLP must account for semantic underspecification in language to interact successfully with humans.<br><sub>ACL 2023</sub>
+- [Dealing with Semantic Underspecification in Multimodal NLP](https://aclanthology.org/2023.acl-long.675/)<br>Multimodal NLP must account for semantic underspecification in language to interact successfully with humans.<br><sub>ACL 2023 · 34 citations</sub>

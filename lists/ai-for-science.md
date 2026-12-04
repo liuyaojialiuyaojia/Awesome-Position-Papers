@@ -6,7 +6,7 @@
 
 ML as a tool for science: foundation models for molecules, proteins, physics, climate, and the epistemics of that shift.
 
-Newest first. Within a year, ⭐ essential reads come first, then the most cited (OpenAlex, 2026-12-03). The line under each title is the paper's position in one sentence, drafted from its abstract; [report a wrong stance or topic](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml).
+Newest first. Within a year, ⭐ essential reads come first, then the most cited (OpenAlex, 2026-12-04). The line under each title is the paper's position in one sentence, drafted from its abstract; [report a wrong stance or topic](https://github.com/liuyaojialiuyaojia/Awesome-Position-Papers/issues/new?template=fix-entry.yml).
 
 **Jump to:** [2026](#2026-27) · [2025](#2025-11) · [2024](#2024-5) · [2023](#2023-2)
 
@@ -59,10 +59,10 @@ Newest first. Within a year, ⭐ essential reads come first, then the most cited
 - ⭐ [Position: Is machine learning good or bad for the natural sciences?](https://icml.cc/virtual/2024/poster/32948)<br>Natural scientists should assess where ML’s data-centric assumptions add value and where emulation or generated labels introduce uncontrolled bias.<br><sub>ICML 2024 position track · 25 citations · [arXiv](https://arxiv.org/abs/2405.18095)</sub>
 - [Position: Optimization in SciML Should Employ the Function Space Geometry](https://icml.cc/virtual/2024/poster/34242)<br>Scientific ML optimization should choose infinite-dimensional function-space algorithms before discretization rather than designing directly in finite dimensions.<br><sub>ICML 2024 position track · 29 citations · [arXiv](https://arxiv.org/abs/2402.07318)</sub>
 - [Position: Reinforcement Learning in Dynamic Treatment Regimes Needs Critical Reexamination](https://icml.cc/virtual/2024/poster/32690)<br>RL-based dynamic treatment regimes need reevaluation across metrics, MDP formulations, and naive baselines before claims of clinical improvement.<br><sub>ICML 2024 position track · 27 citations · [arXiv](https://arxiv.org/abs/2405.18556)</sub>
-- [Position: Data-driven Discovery with Large Generative Models](https://icml.cc/virtual/2024/poster/34977)<br>Data-driven discovery should combine generative models with reliable tools and active user feedback rather than expect fully autonomous end-to-end discovery.<br><sub>ICML 2024 position track</sub>
-- [Position: Opportunities Exist for Machine Learning in Magnetic Fusion Energy](https://icml.cc/virtual/2024/poster/35509)<br>ML should prioritize fusion challenges in disruption prediction, dynamics, partial observation, control, experiment design, and materials discovery.<br><sub>ICML 2024 position track</sub>
+- [Position: Data-driven Discovery with Large Generative Models](https://icml.cc/virtual/2024/poster/34977)<br>Data-driven discovery should combine generative models with reliable tools and active user feedback rather than expect fully autonomous end-to-end discovery.<br><sub>ICML 2024 position track · 15 citations</sub>
+- [Position: Opportunities Exist for Machine Learning in Magnetic Fusion Energy](https://icml.cc/virtual/2024/poster/35509)<br>ML should prioritize fusion challenges in disruption prediction, dynamics, partial observation, control, experiment design, and materials discovery.<br><sub>ICML 2024 position track · 1 citations</sub>
 
 ## 2023 (2)
 
-- [Foundation models for generalist medical artificial intelligence](https://doi.org/10.1038/s41586-023-05881-4)<br>Medicine should move from task-specific models to generalist medical AI that flexibly handles multimodal data and tasks.<br><sub>Nature 2023 · Stanford, Harvard, Yale, Scripps</sub>
-- [Scientific discovery in the age of artificial intelligence](https://doi.org/10.1038/s41586-023-06221-2)<br>AI can transform each stage of the scientific process, but realizing it requires addressing data quality, generalization and interpretability gaps.<br><sub>Nature 2023 · Stanford, Harvard, MIT et al.</sub>
+- [Foundation models for generalist medical artificial intelligence](https://doi.org/10.1038/s41586-023-05881-4)<br>Medicine should move from task-specific models to generalist medical AI that flexibly handles multimodal data and tasks.<br><sub>Nature 2023 · Stanford, Harvard, Yale, Scripps · 3,276 citations</sub>
+- [Scientific discovery in the age of artificial intelligence](https://doi.org/10.1038/s41586-023-06221-2)<br>AI can transform each stage of the scientific process, but realizing it requires addressing data quality, generalization and interpretability gaps.<br><sub>Nature 2023 · Stanford, Harvard, MIT et al. · 3,054 citations</sub>
